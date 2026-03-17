@@ -1,0 +1,4916 @@
+Version 3.2   GCC8 Compiled Intermediate Code
+"31 C:\Program Files (x86)\FMD\Compiler\data\include\FT62FCCX.h
+[s S2 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 ]
+[n S2 . CARRY DC ZERO nPD nTO RP FSR_B8 ]
+"40
+[s S3 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 ]
+[n S3 . C HC Z nPF nTF PAGE FSRB8 ]
+"49
+[s S4 :5 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S4 . . PAGE0 PAGE1 ]
+"54
+[s S5 :5 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S5 . . RP0 RP1 ]
+"30
+[u S1 `S2 1 `S3 1 `S4 1 `S5 1 ]
+[n S1 . . . . . ]
+"88
+[s S7 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S7 . RA0 RA1 RA2 RA3 RA4 RA5 RA6 RA7 ]
+"98
+[s S8 :8 `uc 1 ]
+[n S8 . RA ]
+"101
+[s S9 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S9 . PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 ]
+"111
+[s S10 :8 `uc 1 ]
+[n S10 . PA ]
+"87
+[u S6 `S7 1 `S8 1 `S9 1 `S10 1 ]
+[n S6 . . . . . ]
+"140
+[s S12 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S12 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"150
+[s S13 :8 `uc 1 ]
+[n S13 . RB ]
+"153
+[s S14 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S14 . PB0 PB1 PB2 PB3 PB4 PB5 PB6 PB7 ]
+"163
+[s S15 :8 `uc 1 ]
+[n S15 . PB ]
+"139
+[u S11 `S12 1 `S13 1 `S14 1 `S15 1 ]
+[n S11 . . . . . ]
+"191
+[s S17 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S17 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
+"201
+[s S18 :8 `uc 1 ]
+[n S18 . RC ]
+"204
+[s S19 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S19 . PC0 PC1 PC2 PC3 PC4 PC5 PC6 PC7 ]
+"214
+[s S20 :8 `uc 1 ]
+[n S20 . PC ]
+"190
+[u S16 `S17 1 `S18 1 `S19 1 `S20 1 ]
+[n S16 . . . . . ]
+"238
+[s S22 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S22 . RD0 RD1 RD2 RD3 RD4 RD5 ]
+"246
+[s S23 :6 `uc 1 ]
+[n S23 . RD ]
+"249
+[s S24 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S24 . PD0 PD1 PD2 PD3 PD4 PD5 ]
+"257
+[s S25 :6 `uc 1 ]
+[n S25 . PD ]
+"237
+[u S21 `S22 1 `S23 1 `S24 1 `S25 1 ]
+[n S21 . . . . . ]
+"271
+[s S27 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S27 . C0IF C1IF T3IF ]
+"270
+[u S26 `S27 1 ]
+[n S26 . . ]
+"284
+[s S29 :5 `uc 1 ]
+[n S29 . . ]
+"283
+[u S28 `S29 1 ]
+[n S28 . . ]
+"303
+[s S31 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S31 . PAIF INTF T0IF PAIE INTE T0IE PEIE GIE ]
+"302
+[u S30 `S31 1 ]
+[n S30 . . ]
+"331
+[s S33 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S33 . ADCIF TMR2IF OSFIF TMR1IF ACMPIF LVDIF CKMIF EEIF ]
+"330
+[u S32 `S33 1 ]
+[n S32 . . ]
+"407
+[s S35 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S35 . P1ASS0 P1ASS1 P1BSS0 P1BSS1 P1BKS0 P1BKS1 P1BKS2 P1BEVT ]
+"417
+[s S36 :2 `uc 1 :2 `uc 1 :3 `uc 1 ]
+[n S36 . P1ASS P1BSS P1BKS ]
+"406
+[u S34 `S35 1 `S36 1 ]
+[n S34 . . . ]
+"438
+[s S38 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S38 . P1CSS0 P1CSS1 P1C2SS0 P1C2SS1 P1DSS0 P1DSS1 P1D2SS0 P1D2SS1 ]
+"449
+[s S39 :2 `uc 1 :2 `uc 1 :2 `uc 1 :2 `uc 1 ]
+[n S39 . P1CSS P1C2SS P1DSS P1D2SS ]
+"437
+[u S37 `S38 1 `S39 1 ]
+[n S37 . . . ]
+"472
+[s S41 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S41 . P1A0P P1A0NP P1A1P P1A1NP P1A2P P1A2NP P1B0P P1C0P ]
+"471
+[u S40 `S41 1 ]
+[n S40 . . ]
+"497
+[s S43 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S43 . . P1B1P P1C1P . . P1D0P P1D1P P1D2P ]
+"496
+[u S42 `S43 1 ]
+[n S42 . . ]
+"523
+[s S45 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S45 . P1DC0 P1DC1 P1DC2 P1DC3 P1DC4 P1DC5 P1DC6 P1AUE ]
+"533
+[s S46 :7 `uc 1 ]
+[n S46 . P1DC ]
+"522
+[u S44 `S45 1 `S46 1 ]
+[n S44 . . . ]
+"552
+[s S48 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S48 . T2CKPS0 T2CKPS1 TMR2ON TOUTPS0 TOUTPS1 TOUTPS2 TOUTPS3 PR2U ]
+"562
+[s S49 :2 `uc 1 :1 `uc 1 :4 `uc 1 ]
+[n S49 . T2CKPS . TOUTPS ]
+"551
+[u S47 `S48 1 `S49 1 ]
+[n S47 . . . ]
+"582
+[s S51 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S51 . T2CKSRC0 T2CKSRC1 T2CKSRC2 P1BZM P1OS ]
+"589
+[s S52 :3 `uc 1 ]
+[n S52 . T2CKSRC ]
+"581
+[u S50 `S51 1 `S52 1 ]
+[n S50 . . . ]
+"611
+[s S54 :3 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S54 . PS PSA T0SE T0CS INTEDG nPAPU ]
+"619
+[s S55 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S55 . PS0 PS1 PS2 ]
+"610
+[u S53 `S54 1 `S55 1 ]
+[n S53 . . . ]
+"640
+[s S57 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S57 . TRISA0 TRISA1 TRISA2 TRISA3 TRISA4 TRISA5 TRISA6 TRISA7 ]
+"650
+[s S58 :8 `uc 1 ]
+[n S58 . TRISA ]
+"639
+[u S56 `S57 1 `S58 1 ]
+[n S56 . . . ]
+"669
+[s S60 :8 `uc 1 ]
+[n S60 . TRISB ]
+"672
+[s S61 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S61 . TRISB0 TRISB1 TRISB2 TRISB3 TRISB4 TRISB5 TRISB6 TRISB7 ]
+"668
+[u S59 `S60 1 `S61 1 ]
+[n S59 . . . ]
+"698
+[s S63 :8 `uc 1 ]
+[n S63 . TRISC ]
+"701
+[s S64 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S64 . TRISC0 TRISC1 TRISC2 TRISC3 TRISC4 TRISC5 TRISC6 TRISC7 ]
+"697
+[u S62 `S63 1 `S64 1 ]
+[n S62 . . . ]
+"725
+[s S66 :6 `uc 1 ]
+[n S66 . TRISD ]
+"728
+[s S67 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S67 . TRISD0 TRISD1 TRISD2 TRISD3 TRISD4 TRISD5 ]
+"724
+[u S65 `S66 1 `S67 1 ]
+[n S65 . . . ]
+"748
+[s S69 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S69 . C0IE C1IE T3IE ]
+"747
+[u S68 `S69 1 ]
+[n S68 . . ]
+"770
+[s S71 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S71 . ADCIE TMR2IE OSFIE TMR1IE ACMPIE LVDIE CKMIE EEIE ]
+"769
+[u S70 `S71 1 ]
+[n S70 . . ]
+"795
+[s S73 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S73 . P1DF2 P1DF2E P1CF2 P1CF2E P1B2SS0 P1B2SS1 . P1BKM ]
+"794
+[u S72 `S73 1 ]
+[n S72 . . ]
+"821
+[s S75 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :4 `uc 1 ]
+[n S75 . nBOR nPOR LVDW LVDEN LVDL ]
+"829
+[s S76 :4 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S76 . . LVDL0 LVDL1 LVDL2 LVDL3 ]
+"820
+[u S74 `S75 1 `S76 1 ]
+[n S74 . . . ]
+"852
+[s S78 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :3 `uc 1 :1 `uc 1 ]
+[n S78 . SCS LTS HTS OSTS IRCF LFMOD ]
+"860
+[s S79 :4 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S79 . . IRCF0 IRCF1 IRCF2 ]
+"851
+[u S77 `S78 1 `S79 1 ]
+[n S77 . . . ]
+"889
+[s S81 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S81 . UR1EN UR1TXEN UR1RXEN UR1PCEN UR1EVEN UR1MODE UR1STOP UR1HDSEL ]
+"888
+[u S80 `S81 1 ]
+[n S80 . . ]
+"914
+[s S83 :4 `uc 1 :4 `uc 1 ]
+[n S83 . . UR1BRRH ]
+"918
+[s S84 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S84 . UR1TXEIE UR1RXNEIE UR1ERRIE . UR1BRRH0 UR1BRRH1 UR1BRRH2 UR1BRRH3 ]
+"913
+[u S82 `S83 1 `S84 1 ]
+[n S82 . . . ]
+"948
+[s S86 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S86 . UR1TXEF UR1RXNEF UR1FEF UR1RXFULL UR1PEF UR1OVF UR1TXBSY ]
+"947
+[u S85 `S86 1 ]
+[n S85 . . ]
+"975
+[s S88 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S88 . OP0ON OP0FR0 OP0FR1 OP0FR2 OP0NSEL0 OP0NSEL1 OP0PSEL OP0OUT ]
+"985
+[s S89 :1 `uc 1 :3 `uc 1 :2 `uc 1 ]
+[n S89 . . OP0FR OP0NSEL ]
+"974
+[u S87 `S88 1 `S89 1 ]
+[n S87 . . . ]
+"1003
+[s S91 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S91 . OPTOIO OPTODIG . OP0FCAPE IPINSW OPINSW ]
+"1002
+[u S90 `S91 1 ]
+[n S90 . . ]
+"1027
+[s S93 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S93 . IOCA0 IOCA1 IOCA2 IOCA3 IOCA4 IOCA5 IOCA6 IOCA7 ]
+"1037
+[s S94 :8 `uc 1 ]
+[n S94 . IOCA ]
+"1026
+[u S92 `S93 1 `S94 1 ]
+[n S92 . . . ]
+"1055
+[s S96 :1 `uc 1 :4 `uc 1 :2 `uc 1 ]
+[n S96 . . WDTPS WCKSRC ]
+"1060
+[s S97 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S97 . SWDTEN WDTPS0 WDTPS1 WDTPS2 WDTPS3 WCKSRC0 WCKSRC1 ]
+"1054
+[u S95 `S96 1 `S97 1 ]
+[n S95 . . . ]
+"1092
+[s S99 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S99 . RD PONLY WREN1 WRERR WREN2 WREN3 ]
+"1091
+[u S98 `S99 1 ]
+[n S98 . . ]
+"1109
+[s S101 :1 `uc 1 ]
+[n S101 . WR ]
+"1108
+[u S100 `S101 1 ]
+[n S100 . . ]
+"1128
+[s S103 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S103 . P1A0OE P1A0NOE P1A1OE P1A1NOE P1A2OE P1A2NOE P1B0OE P1C0OE ]
+"1127
+[u S102 `S103 1 ]
+[n S102 . . ]
+"1152
+[s S105 :1 `uc 1 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S105 . . P1B1OE P1C1OE . P1D0OE P1D1OE P1D2OE ]
+"1151
+[u S104 `S105 1 ]
+[n S104 . . ]
+"1178
+[s S107 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S107 . HIRCM AUXPGE LVRCKS LVRDEB AUXPGX LVRHYSEN ]
+"1177
+[u S106 `S107 1 ]
+[n S106 . . ]
+"1204
+[s S109 :2 `uc 1 :4 `uc 1 :2 `uc 1 ]
+[n S109 . T0CKSRC . T0DZ ]
+"1209
+[s S110 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S110 . T0CKSRC0 T0CKSRC1 T0CKRUN T0ON P0AOE P0ANOE T0DZ0 T0DZ1 ]
+"1203
+[u S108 `S109 1 `S110 1 ]
+[n S108 . . . ]
+"1236
+[s S112 :2 `uc 1 ]
+[n S112 . T1CKSRC ]
+"1239
+[s S113 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S113 . T1CKSRC0 T1CKSRC1 T1ON T1CKRUN T1CKPSA T1ECKE T1AUSTP ]
+"1235
+[u S111 `S112 1 `S113 1 ]
+[n S111 . . . ]
+"1276
+[s S115 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S115 . T2CKRUN CKCNTI CKMAVG SLVREN CLKOS ROMLPE ]
+"1275
+[u S114 `S115 1 ]
+[n S114 . . ]
+"1300
+[s S117 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S117 . T1EVTS0 T1EVTS1 T1EVTS2 STRTYP0 STRTYP1 CMAUSTR P0AP P0ANP ]
+"1310
+[s S118 :3 `uc 1 :2 `uc 1 ]
+[n S118 . T1EVTS STRTYP ]
+"1299
+[u S116 `S117 1 `S118 1 ]
+[n S116 . . . ]
+"1326
+[s S120 :3 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S120 . . EDGS . LEBCH0 LEBCH1 LEBEN ]
+"1334
+[s S121 :5 `uc 1 :2 `uc 1 ]
+[n S121 . . LEBCH ]
+"1325
+[u S119 `S120 1 `S121 1 ]
+[n S119 . . . ]
+"1371
+[s S123 :3 `uc 1 :5 `uc 1 ]
+[n S123 . . CHS ]
+"1375
+[s S124 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S124 . ADON GO_DONE ADEX CHS0 CHS1 CHS2 CHS3 CHS4 ]
+"1370
+[u S122 `S123 1 `S124 1 ]
+[n S122 . . . ]
+"1401
+[s S126 :2 `uc 1 :2 `uc 1 :3 `uc 1 ]
+[n S126 . ADPREF ADNREF ADCS ]
+"1406
+[s S127 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S127 . ADPREF0 ADPREF1 ADNREF0 ADNREF1 ADCS0 ADCS1 ADCS2 ADFM ]
+"1400
+[u S125 `S126 1 `S127 1 ]
+[n S125 . . . ]
+"1433
+[s S129 :3 `uc 1 :1 `uc 1 :2 `uc 1 :2 `uc 1 ]
+[n S129 . ETGSEL . ETGTYP ADINTREF ]
+"1439
+[s S130 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S130 . ETGSEL0 ETGSEL1 ETGSEL2 ADDLY8 ETGTYP0 ETGTYP1 ADINTREF0 ADINTREF1 ]
+"1432
+[u S128 `S129 1 `S130 1 ]
+[n S128 . . . ]
+"1465
+[s S132 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S132 . CHPCF0 CHPCF1 CHPCKS ADVREFEN ADHSDEN ADCMPE ADCMPP ADFBEN ]
+"1475
+[s S133 :2 `uc 1 ]
+[n S133 . CHPCF ]
+"1464
+[u S131 `S132 1 `S133 1 ]
+[n S131 . . . ]
+"1520
+[s S135 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S135 . T3ON T3CKRUN T3CKSRC0 T3CKSRC1 ]
+"1526
+[s S136 :2 `uc 1 :2 `uc 1 ]
+[n S136 . . T3CKSRC ]
+"1519
+[u S134 `S135 1 `S136 1 ]
+[n S134 . . . ]
+"1554
+[s S138 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S138 . UR0EN UR0TXEN UR0RXEN UR0PCEN UR0EVEN UR0MODE UR0STOP UR0HDSEL ]
+"1553
+[u S137 `S138 1 ]
+[n S137 . . ]
+"1579
+[s S140 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S140 . UR0TXEIE UR0RXNEIE UR0ERRIE . UR0BRRH0 UR0BRRH1 UR0BRRH2 UR0BRRH3 ]
+"1589
+[s S141 :4 `uc 1 :4 `uc 1 ]
+[n S141 . . UR0BRRH ]
+"1578
+[u S139 `S140 1 `S141 1 ]
+[n S139 . . . ]
+"1614
+[s S143 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S143 . SPIEN TXBMT NSSM0 NSSM1 ]
+"1620
+[s S144 :2 `uc 1 :2 `uc 1 ]
+[n S144 . . NSSM ]
+"1613
+[u S142 `S143 1 `S144 1 ]
+[n S142 . . . ]
+"1641
+[s S146 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S146 . RXBMT SRMT NSSVAL SLAS CPOL CPHA MSTEN SPIBUSY ]
+"1640
+[u S145 `S146 1 ]
+[n S145 . . ]
+"1670
+[s S148 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S148 . TXE RXNE RXERR WAKUP ]
+"1669
+[u S147 `S148 1 ]
+[n S147 . . ]
+"1693
+[s S150 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S150 . LSBFIRST CRCEN CRCNXT SSM SSI RXONLY BDOE BDM ]
+"1692
+[u S149 `S150 1 ]
+[n S149 . . ]
+"1718
+[s S152 :1 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S152 . CRCERR WKF . RXOVRN MODF WCOL SPIF ]
+"1717
+[u S151 `S152 1 ]
+[n S151 . . ]
+"1742
+[s S154 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S154 . I2CEN MASTER START WRN STOP ADDRM . STRET ]
+"1741
+[u S153 `S154 1 ]
+[n S153 . . ]
+"1765
+[s S156 :1 `uc 1 :3 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S156 . I2CIE . DUTY NACK STOP I2CADDRH0 I2CADDRH1 ]
+"1764
+[u S155 `S156 1 ]
+[n S155 . . ]
+"1804
+[s S158 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S158 . IICTXEF IICRXNEF BUSERR I2CBUSY NACKF ADDRF STOPF HOLDF ]
+"1814
+[s S159 :2 `uc 1 :1 `uc 1 ]
+[n S159 . . DIRF ]
+"1803
+[u S157 `S158 1 `S159 1 ]
+[n S157 . . . ]
+"1833
+[s S161 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S161 . UR0TXEF UR0RXNEF UR0FEF UR0RXFULL UR0PEF UR0OVF UR0TXBSY ]
+"1832
+[u S160 `S161 1 ]
+[n S160 . . ]
+"1862
+[s S163 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S163 . ODCONA0 ODCONA1 ODCONA2 ODCONA3 ODCONA4 ODCONA5 ODCONA6 ODCONA7 ]
+"1872
+[s S164 :8 `uc 1 ]
+[n S164 . ODCONA ]
+"1861
+[u S162 `S163 1 `S164 1 ]
+[n S162 . . . ]
+"1891
+[s S166 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S166 . ODCONB0 ODCONB1 ODCONB2 ODCONB3 ODCONB4 ODCONB5 ODCONB6 ODCONB7 ]
+"1901
+[s S167 :8 `uc 1 ]
+[n S167 . ODCONB ]
+"1890
+[u S165 `S166 1 `S167 1 ]
+[n S165 . . . ]
+"1920
+[s S169 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S169 . ODCONC0 ODCONC1 ODCONC2 ODCONC3 ODCONC4 ODCONC5 ODCONC6 ODCONC7 ]
+"1930
+[s S170 :8 `uc 1 ]
+[n S170 . ODCONC ]
+"1919
+[u S168 `S169 1 `S170 1 ]
+[n S168 . . . ]
+"1947
+[s S172 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S172 . ODCOND0 ODCOND1 ODCOND2 ODCOND3 ODCOND4 ODCOND5 ]
+"1955
+[s S173 :6 `uc 1 ]
+[n S173 . ODCOND ]
+"1946
+[u S171 `S172 1 `S173 1 ]
+[n S171 . . . ]
+"1968
+[s S175 :1 `uc 1 :1 `uc 1 :5 `uc 1 :1 `uc 1 ]
+[n S175 . . SCKOE . SCKEN ]
+"1967
+[u S174 `S175 1 ]
+[n S174 . . ]
+"1990
+[s S177 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S177 . PSRCAL0 PSRCAL1 PSRCAL2 PSRCAL3 PSRCAL4 PSRCAL5 PSRCAL6 PSRCAL7 ]
+"2000
+[s S178 :8 `uc 1 ]
+[n S178 . PSRCAL ]
+"1989
+[u S176 `S177 1 `S178 1 ]
+[n S176 . . . ]
+"2019
+[s S180 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S180 . PSRCAH0 PSRCAH1 PSRCAH2 PSRCAH3 PSRCAH4 PSRCAH5 PSRCAH6 PSRCAH7 ]
+"2029
+[s S181 :8 `uc 1 ]
+[n S181 . PSRCAH ]
+"2018
+[u S179 `S180 1 `S181 1 ]
+[n S179 . . . ]
+"2049
+[s S183 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S183 . PSRCBL0 PSRCBL1 PSRCBL2 PSRCBL3 PSRCBL4 PSRCBL5 PSRCBL6 PSRCBL7 ]
+"2059
+[s S184 :8 `uc 1 ]
+[n S184 . PSRCBL ]
+"2048
+[u S182 `S183 1 `S184 1 ]
+[n S182 . . . ]
+"2078
+[s S186 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S186 . PSRCBH0 PSRCBH1 PSRCBH2 PSRCBH3 PSRCBH4 PSRCBH5 PSRCBH6 PSRCBH7 ]
+"2088
+[s S187 :8 `uc 1 ]
+[n S187 . PSRCBH ]
+"2077
+[u S185 `S186 1 `S187 1 ]
+[n S185 . . . ]
+"2108
+[s S189 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S189 . PSRCCL0 PSRCCL1 PSRCCL2 PSRCCL3 PSRCCL4 PSRCCL5 PSRCCL6 PSRCCL7 ]
+"2118
+[s S190 :8 `uc 1 ]
+[n S190 . PSRCCL ]
+"2107
+[u S188 `S189 1 `S190 1 ]
+[n S188 . . . ]
+"2137
+[s S192 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S192 . PSRCCH0 PSRCCH1 PSRCCH2 PSRCCH3 PSRCCH4 PSRCCH5 PSRCCH6 PSRCCH7 ]
+"2147
+[s S193 :8 `uc 1 ]
+[n S193 . PSRCCH ]
+"2136
+[u S191 `S192 1 `S193 1 ]
+[n S191 . . . ]
+"2166
+[s S195 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S195 . PSRCCL0 PSRCCL1 PSRCCL2 PSRCCL3 PSRCCL4 PSRCCL5 PSRCCL6 PSRCCL7 ]
+"2176
+[s S196 :8 `uc 1 ]
+[n S196 . PSRCDL ]
+"2165
+[u S194 `S195 1 `S196 1 ]
+[n S194 . . . ]
+"2192
+[s S198 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S198 . PSRCDH0 PSRCDH1 PSRCDH2 PSRCDH3 ]
+"2199
+[s S199 :4 `uc 1 ]
+[n S199 . PSRCDH ]
+"2191
+[u S197 `S198 1 `S199 1 ]
+[n S197 . . . ]
+"2218
+[s S201 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S201 . PSINKA0 PSINKA1 PSINKA2 PSINKA3 PSINKA4 PSINKA5 PSINKA6 PSINKA7 ]
+"2228
+[s S202 :8 `uc 1 ]
+[n S202 . PSINKA ]
+"2217
+[u S200 `S201 1 `S202 1 ]
+[n S200 . . . ]
+"2248
+[s S204 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S204 . PSINKB0 PSINKB1 PSINKB2 PSINKB3 PSINKB4 PSINKB5 PSINKB6 PSINKB7 ]
+"2258
+[s S205 :8 `uc 1 ]
+[n S205 . PSINKB ]
+"2247
+[u S203 `S204 1 `S205 1 ]
+[n S203 . . . ]
+"2277
+[s S207 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S207 . PSINKC0 PSINKC1 PSINKC2 PSINKC3 PSINKC4 PSINKC5 PSINKC6 PSINKC7 ]
+"2287
+[s S208 :8 `uc 1 ]
+[n S208 . PSINKC ]
+"2276
+[u S206 `S207 1 `S208 1 ]
+[n S206 . . . ]
+"2304
+[s S210 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S210 . PSINKD0 PSINKD1 PSINKD2 PSINKD3 PSINKD4 PSINKD5 ]
+"2312
+[s S211 :6 `uc 1 ]
+[n S211 . PSINKD ]
+"2303
+[u S209 `S210 1 `S211 1 ]
+[n S209 . . . ]
+"2339
+[s S213 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S213 . LVDM0 LVDM1 LVDHYSEN LVDDEB LVDP LVDCKS0 LVDCKS1 SYSON ]
+"2349
+[s S214 :2 `uc 1 :3 `uc 1 :2 `uc 1 ]
+[n S214 . LVDM . LVDCKS ]
+"2338
+[u S212 `S213 1 `S214 1 ]
+[n S212 . . . ]
+"2373
+[s S216 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S216 . LVRADJ0 LVRADJ1 LVRADJ2 LVDADJ0 LVDADJ1 LVDADJ2 LVDADJ3 ]
+"2382
+[s S217 :3 `uc 1 :4 `uc 1 ]
+[n S217 . LVRADJ LVDADJ ]
+"2372
+[u S215 `S216 1 `S217 1 ]
+[n S215 . . . ]
+"2407
+[s S219 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S219 . SCLPO0 SCLPO1 SDAPO0 SDAPO1 MISOPO MOSIPO NSSPO SCKPO ]
+"2417
+[s S220 :2 `uc 1 :2 `uc 1 ]
+[n S220 . SCLPO SDAPO ]
+"2406
+[u S218 `S219 1 `S220 1 ]
+[n S218 . . . ]
+"2437
+[s S222 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S222 . RX0PO0 RX0PO1 RX0PO2 TX0PO0 TX0PO1 TX0PO2 INTPO0 INTPO1 ]
+"2447
+[s S223 :3 `uc 1 :3 `uc 1 :2 `uc 1 ]
+[n S223 . RX0PO TX0PO INTPO ]
+"2436
+[u S221 `S222 1 `S223 1 ]
+[n S221 . . . ]
+"2467
+[s S225 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S225 . RX1PO0 RX1PO1 INTFIXB TX1PO0 TX1PO1 . UR0SW UR1SW ]
+"2477
+[s S226 :2 `uc 1 :1 `uc 1 :2 `uc 1 ]
+[n S226 . RX1PO . TX1PO ]
+"2466
+[u S224 `S225 1 `S226 1 ]
+[n S224 . . . ]
+"2502
+[s S228 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S228 . LVDRS0 LVDRS1 LVDRS2 ]
+"2507
+[s S229 :3 `uc 1 ]
+[n S229 . LVDRS ]
+"2501
+[u S227 `S228 1 `S229 1 ]
+[n S227 . . . ]
+"2526
+[s S231 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S231 . WPDA0 WPDA1 WPDA2 WPDA3 WPDA4 WPDA5 WPDA6 WPDA7 ]
+"2536
+[s S232 :8 `uc 1 ]
+[n S232 . WPDA ]
+"2525
+[u S230 `S231 1 `S232 1 ]
+[n S230 . . . ]
+"2555
+[s S234 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S234 . WPDB0 WPDB1 WPDB2 WPDB3 WPDB4 WPDB5 WPDB6 WPDB7 ]
+"2565
+[s S235 :8 `uc 1 ]
+[n S235 . WPDB ]
+"2554
+[u S233 `S234 1 `S235 1 ]
+[n S233 . . . ]
+"2585
+[s S237 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S237 . WPDC0 WPDC1 WPDC2 WPDC3 WPDC4 WPDC5 WPDC6 WPDC7 ]
+"2595
+[s S238 :8 `uc 1 ]
+[n S238 . WPDC ]
+"2584
+[u S236 `S237 1 `S238 1 ]
+[n S236 . . . ]
+"2613
+[s S240 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S240 . WPDD0 WPDD1 WPDD2 WPDD3 WPDD4 WPDD5 ]
+"2621
+[s S241 :6 `uc 1 ]
+[n S241 . WPDD ]
+"2612
+[u S239 `S240 1 `S241 1 ]
+[n S239 . . . ]
+"2641
+[s S243 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S243 . WPUA0 WPUA1 WPUA2 WPUA3 WPUA4 WPUA5 WPUA6 WPUA7 ]
+"2651
+[s S244 :8 `uc 1 ]
+[n S244 . WPUA ]
+"2640
+[u S242 `S243 1 `S244 1 ]
+[n S242 . . . ]
+"2670
+[s S246 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S246 . WPUB0 WPUB1 WPUB2 WPUB3 WPUB4 WPUB5 WPUB6 WPUB7 ]
+"2680
+[s S247 :8 `uc 1 ]
+[n S247 . WPUB ]
+"2669
+[u S245 `S246 1 `S247 1 ]
+[n S245 . . . ]
+"2700
+[s S249 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S249 . WPUC0 WPUC1 WPUC2 WPUC3 WPUC4 WPUC5 WPUC6 WPUC7 ]
+"2710
+[s S250 :8 `uc 1 ]
+[n S250 . WPUC ]
+"2699
+[u S248 `S249 1 `S250 1 ]
+[n S248 . . . ]
+"2728
+[s S252 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S252 . WPUD0 WPUD1 WPUD2 WPUD3 WPUD4 WPUD5 ]
+"2736
+[s S253 :6 `uc 1 ]
+[n S253 . WPUD ]
+"2727
+[u S251 `S252 1 `S253 1 ]
+[n S251 . . . ]
+"2766
+[s S255 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S255 . DACVREF0 DACVREF1 DACEN WNDEN . DEBPR0 DEBPR1 CMDEBS ]
+"2776
+[s S256 :2 `uc 1 :3 `uc 1 :2 `uc 1 ]
+[n S256 . DACVREF . DEBPR ]
+"2765
+[u S254 `S255 1 `S256 1 ]
+[n S254 . . . ]
+"2798
+[s S258 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S258 . CM0NSEL0 CM0NSEL1 CM0PSEL0 CM0PSEL1 C0OUT CM0OE CM0POL CM0EN ]
+"2808
+[s S259 :2 `uc 1 :2 `uc 1 ]
+[n S259 . CM0NSEL CM0PSEL ]
+"2797
+[u S257 `S258 1 `S259 1 ]
+[n S257 . . . ]
+"2828
+[s S261 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S261 . CM1NSEL0 CM1NSEL1 CM1PSEL0 CM1PSEL1 C1OUT CM1OE CM1POL CM1EN ]
+"2838
+[s S262 :2 `uc 1 :2 `uc 1 ]
+[n S262 . CM1NSEL CM1PSEL ]
+"2827
+[u S260 `S261 1 `S262 1 ]
+[n S260 . . . ]
+"2863
+[s S264 :1 `uc 1 :1 `uc 1 ]
+[n S264 . FOSCCALL8 FOSCCALL9 ]
+"2862
+[u S263 `S264 1 ]
+[n S263 . . ]
+[; ;stdint.h: 13: typedef signed char int8_t;
+[; ;stdint.h: 20: typedef signed int int16_t;
+[; ;stdint.h: 28: typedef signed short long int int24_t;
+[; ;stdint.h: 36: typedef signed long int int32_t;
+[; ;stdint.h: 43: typedef unsigned char uint8_t;
+[; ;stdint.h: 49: typedef unsigned int uint16_t;
+[; ;stdint.h: 56: typedef unsigned short long int uint24_t;
+[; ;stdint.h: 63: typedef unsigned long int uint32_t;
+[; ;stdint.h: 71: typedef signed char int_least8_t;
+[; ;stdint.h: 78: typedef signed int int_least16_t;
+[; ;stdint.h: 90: typedef signed short long int int_least24_t;
+[; ;stdint.h: 98: typedef signed long int int_least32_t;
+[; ;stdint.h: 105: typedef unsigned char uint_least8_t;
+[; ;stdint.h: 111: typedef unsigned int uint_least16_t;
+[; ;stdint.h: 121: typedef unsigned short long int uint_least24_t;
+[; ;stdint.h: 128: typedef unsigned long int uint_least32_t;
+[; ;stdint.h: 137: typedef signed char int_fast8_t;
+[; ;stdint.h: 144: typedef signed int int_fast16_t;
+[; ;stdint.h: 156: typedef signed short long int int_fast24_t;
+[; ;stdint.h: 164: typedef signed long int int_fast32_t;
+[; ;stdint.h: 171: typedef unsigned char uint_fast8_t;
+[; ;stdint.h: 177: typedef unsigned int uint_fast16_t;
+[; ;stdint.h: 187: typedef unsigned short long int uint_fast24_t;
+[; ;stdint.h: 194: typedef unsigned long int uint_fast32_t;
+[; ;stdint.h: 200: typedef int32_t intmax_t;
+[; ;stdint.h: 205: typedef uint32_t uintmax_t;
+[; ;stdint.h: 210: typedef int16_t intptr_t;
+[; ;stdint.h: 215: typedef uint16_t uintptr_t;
+[; ;pwm.h: 21: void PWM3_BuzzerMode_Init(void);
+[; ;pwm.h: 27: void PWM3_SetFreq_3100Hz(void);
+[; ;pwm.h: 28: void PWM3_SetFreq_2400Hz(void);
+[; ;pwm.h: 29: void PWM3_SetFreq_1900Hz(void);
+[; ;pwm.h: 30: void PWM3_SetFreq_1600Hz(void);
+[; ;pwm.h: 35: void PWM3_SetFreq_38100Hz(void);
+"7 C:\Program Files (x86)\FMD\Compiler\data\include\FT62FCCX.h
+[v _INDF `Vuc ~T0 @X0 1 e@0 ]
+[; ;FT62FCCX.h: 7: volatile unsigned char INDF @ 0x000;
+"11
+[v _TMR0 `Vuc ~T0 @X0 1 e@1 ]
+[; ;FT62FCCX.h: 11: volatile unsigned char TMR0 @ 0x001;
+"15
+[v _PCL `Vuc ~T0 @X0 1 e@2 ]
+[; ;FT62FCCX.h: 15: volatile unsigned char PCL @ 0x002;
+"19
+[v _STATUS `Vuc ~T0 @X0 1 e@3 ]
+[; ;FT62FCCX.h: 19: volatile unsigned char STATUS @ 0x003;
+"21
+[v _CARRY `Vb ~T0 @X0 1 e@24 ]
+[; ;FT62FCCX.h: 21: volatile bit CARRY @ ((unsigned)&STATUS*8)+0;
+"22
+[v _DC `Vb ~T0 @X0 1 e@25 ]
+[; ;FT62FCCX.h: 22: volatile bit DC @ ((unsigned)&STATUS*8)+1;
+"23
+[v _ZERO `Vb ~T0 @X0 1 e@26 ]
+[; ;FT62FCCX.h: 23: volatile bit ZERO @ ((unsigned)&STATUS*8)+2;
+"24
+[v _nPD `Vb ~T0 @X0 1 e@27 ]
+[; ;FT62FCCX.h: 24: volatile bit nPD @ ((unsigned)&STATUS*8)+3;
+"25
+[v _nTO `Vb ~T0 @X0 1 e@28 ]
+[; ;FT62FCCX.h: 25: volatile bit nTO @ ((unsigned)&STATUS*8)+4;
+"26
+[v _RP0 `Vb ~T0 @X0 1 e@29 ]
+[; ;FT62FCCX.h: 26: volatile bit RP0 @ ((unsigned)&STATUS*8)+5;
+"27
+[v _RP1 `Vb ~T0 @X0 1 e@30 ]
+[; ;FT62FCCX.h: 27: volatile bit RP1 @ ((unsigned)&STATUS*8)+6;
+"28
+[v _FSR_B8 `Vb ~T0 @X0 1 e@31 ]
+[; ;FT62FCCX.h: 28: volatile bit FSR_B8 @ ((unsigned)&STATUS*8)+7;
+"59
+[v _STATUSbits `VS1 ~T0 @X0 1 e@3 ]
+[; ;FT62FCCX.h: 30: volatile union {
+[; ;FT62FCCX.h: 31: struct {
+[; ;FT62FCCX.h: 32: unsigned CARRY : 1;
+[; ;FT62FCCX.h: 33: unsigned DC : 1;
+[; ;FT62FCCX.h: 34: unsigned ZERO : 1;
+[; ;FT62FCCX.h: 35: unsigned nPD : 1;
+[; ;FT62FCCX.h: 36: unsigned nTO : 1;
+[; ;FT62FCCX.h: 37: unsigned RP : 2;
+[; ;FT62FCCX.h: 38: unsigned FSR_B8 : 1;
+[; ;FT62FCCX.h: 39: };
+[; ;FT62FCCX.h: 40: struct{
+[; ;FT62FCCX.h: 41: unsigned C :1;
+[; ;FT62FCCX.h: 42: unsigned HC :1;
+[; ;FT62FCCX.h: 43: unsigned Z :1;
+[; ;FT62FCCX.h: 44: unsigned nPF :1;
+[; ;FT62FCCX.h: 45: unsigned nTF :1;
+[; ;FT62FCCX.h: 46: unsigned PAGE :2;
+[; ;FT62FCCX.h: 47: unsigned FSRB8 : 1;
+[; ;FT62FCCX.h: 48: };
+[; ;FT62FCCX.h: 49: struct{
+[; ;FT62FCCX.h: 50: unsigned :5;
+[; ;FT62FCCX.h: 51: unsigned PAGE0 :1;
+[; ;FT62FCCX.h: 52: unsigned PAGE1 :1;
+[; ;FT62FCCX.h: 53: };
+[; ;FT62FCCX.h: 54: struct{
+[; ;FT62FCCX.h: 55: unsigned :5;
+[; ;FT62FCCX.h: 56: unsigned RP0 :1;
+[; ;FT62FCCX.h: 57: unsigned RP1 :1;
+[; ;FT62FCCX.h: 58: };
+[; ;FT62FCCX.h: 59: } STATUSbits @ 0x003;
+"63
+[v _FSR `Vuc ~T0 @X0 1 e@4 ]
+[; ;FT62FCCX.h: 63: volatile unsigned char FSR @ 0x004;
+"67
+[v _PORTA `Vuc ~T0 @X0 1 e@5 ]
+[; ;FT62FCCX.h: 67: volatile unsigned char PORTA @ 0x005;
+"69
+[v _RA0 `Vb ~T0 @X0 1 e@40 ]
+[; ;FT62FCCX.h: 69: volatile bit RA0 @ ((unsigned)&PORTA*8)+0;
+"70
+[v _RA1 `Vb ~T0 @X0 1 e@41 ]
+[; ;FT62FCCX.h: 70: volatile bit RA1 @ ((unsigned)&PORTA*8)+1;
+"71
+[v _RA2 `Vb ~T0 @X0 1 e@42 ]
+[; ;FT62FCCX.h: 71: volatile bit RA2 @ ((unsigned)&PORTA*8)+2;
+"72
+[v _RA3 `Vb ~T0 @X0 1 e@43 ]
+[; ;FT62FCCX.h: 72: volatile bit RA3 @ ((unsigned)&PORTA*8)+3;
+"73
+[v _RA4 `Vb ~T0 @X0 1 e@44 ]
+[; ;FT62FCCX.h: 73: volatile bit RA4 @ ((unsigned)&PORTA*8)+4;
+"74
+[v _RA5 `Vb ~T0 @X0 1 e@45 ]
+[; ;FT62FCCX.h: 74: volatile bit RA5 @ ((unsigned)&PORTA*8)+5;
+"75
+[v _RA6 `Vb ~T0 @X0 1 e@46 ]
+[; ;FT62FCCX.h: 75: volatile bit RA6 @ ((unsigned)&PORTA*8)+6;
+"76
+[v _RA7 `Vb ~T0 @X0 1 e@47 ]
+[; ;FT62FCCX.h: 76: volatile bit RA7 @ ((unsigned)&PORTA*8)+7;
+"78
+[v _PA0 `Vb ~T0 @X0 1 e@40 ]
+[; ;FT62FCCX.h: 78: volatile bit PA0 @ ((unsigned)&PORTA*8)+0;
+"79
+[v _PA1 `Vb ~T0 @X0 1 e@41 ]
+[; ;FT62FCCX.h: 79: volatile bit PA1 @ ((unsigned)&PORTA*8)+1;
+"80
+[v _PA2 `Vb ~T0 @X0 1 e@42 ]
+[; ;FT62FCCX.h: 80: volatile bit PA2 @ ((unsigned)&PORTA*8)+2;
+"81
+[v _PA3 `Vb ~T0 @X0 1 e@43 ]
+[; ;FT62FCCX.h: 81: volatile bit PA3 @ ((unsigned)&PORTA*8)+3;
+"82
+[v _PA4 `Vb ~T0 @X0 1 e@44 ]
+[; ;FT62FCCX.h: 82: volatile bit PA4 @ ((unsigned)&PORTA*8)+4;
+"83
+[v _PA5 `Vb ~T0 @X0 1 e@45 ]
+[; ;FT62FCCX.h: 83: volatile bit PA5 @ ((unsigned)&PORTA*8)+5;
+"84
+[v _PA6 `Vb ~T0 @X0 1 e@46 ]
+[; ;FT62FCCX.h: 84: volatile bit PA6 @ ((unsigned)&PORTA*8)+6;
+"85
+[v _PA7 `Vb ~T0 @X0 1 e@47 ]
+[; ;FT62FCCX.h: 85: volatile bit PA7 @ ((unsigned)&PORTA*8)+7;
+"114
+[v _PORTAbits `VS6 ~T0 @X0 1 e@5 ]
+[; ;FT62FCCX.h: 87: volatile union {
+[; ;FT62FCCX.h: 88: struct {
+[; ;FT62FCCX.h: 89: unsigned RA0 : 1;
+[; ;FT62FCCX.h: 90: unsigned RA1 : 1;
+[; ;FT62FCCX.h: 91: unsigned RA2 : 1;
+[; ;FT62FCCX.h: 92: unsigned RA3 : 1;
+[; ;FT62FCCX.h: 93: unsigned RA4 : 1;
+[; ;FT62FCCX.h: 94: unsigned RA5 : 1;
+[; ;FT62FCCX.h: 95: unsigned RA6 : 1;
+[; ;FT62FCCX.h: 96: unsigned RA7 : 1;
+[; ;FT62FCCX.h: 97: };
+[; ;FT62FCCX.h: 98: struct {
+[; ;FT62FCCX.h: 99: unsigned RA : 8;
+[; ;FT62FCCX.h: 100: };
+[; ;FT62FCCX.h: 101: struct {
+[; ;FT62FCCX.h: 102: unsigned PA0 : 1;
+[; ;FT62FCCX.h: 103: unsigned PA1 : 1;
+[; ;FT62FCCX.h: 104: unsigned PA2 : 1;
+[; ;FT62FCCX.h: 105: unsigned PA3 : 1;
+[; ;FT62FCCX.h: 106: unsigned PA4 : 1;
+[; ;FT62FCCX.h: 107: unsigned PA5 : 1;
+[; ;FT62FCCX.h: 108: unsigned PA6 : 1;
+[; ;FT62FCCX.h: 109: unsigned PA7 : 1;
+[; ;FT62FCCX.h: 110: };
+[; ;FT62FCCX.h: 111: struct {
+[; ;FT62FCCX.h: 112: unsigned PA : 8;
+[; ;FT62FCCX.h: 113: };
+[; ;FT62FCCX.h: 114: } PORTAbits @ 0x005;
+"119
+[v _PORTB `Vuc ~T0 @X0 1 e@6 ]
+[; ;FT62FCCX.h: 119: volatile unsigned char PORTB @ 0x006;
+"121
+[v _RB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;FT62FCCX.h: 121: volatile bit RB0 @ ((unsigned)&PORTB*8)+0;
+"122
+[v _RB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;FT62FCCX.h: 122: volatile bit RB1 @ ((unsigned)&PORTB*8)+1;
+"123
+[v _RB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;FT62FCCX.h: 123: volatile bit RB2 @ ((unsigned)&PORTB*8)+2;
+"124
+[v _RB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;FT62FCCX.h: 124: volatile bit RB3 @ ((unsigned)&PORTB*8)+3;
+"125
+[v _RB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;FT62FCCX.h: 125: volatile bit RB4 @ ((unsigned)&PORTB*8)+4;
+"126
+[v _RB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;FT62FCCX.h: 126: volatile bit RB5 @ ((unsigned)&PORTB*8)+5;
+"127
+[v _RB6 `Vb ~T0 @X0 1 e@54 ]
+[; ;FT62FCCX.h: 127: volatile bit RB6 @ ((unsigned)&PORTB*8)+6;
+"128
+[v _RB7 `Vb ~T0 @X0 1 e@55 ]
+[; ;FT62FCCX.h: 128: volatile bit RB7 @ ((unsigned)&PORTB*8)+7;
+"130
+[v _PB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;FT62FCCX.h: 130: volatile bit PB0 @ ((unsigned)&PORTB*8)+0;
+"131
+[v _PB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;FT62FCCX.h: 131: volatile bit PB1 @ ((unsigned)&PORTB*8)+1;
+"132
+[v _PB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;FT62FCCX.h: 132: volatile bit PB2 @ ((unsigned)&PORTB*8)+2;
+"133
+[v _PB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;FT62FCCX.h: 133: volatile bit PB3 @ ((unsigned)&PORTB*8)+3;
+"134
+[v _PB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;FT62FCCX.h: 134: volatile bit PB4 @ ((unsigned)&PORTB*8)+4;
+"135
+[v _PB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;FT62FCCX.h: 135: volatile bit PB5 @ ((unsigned)&PORTB*8)+5;
+"136
+[v _PB6 `Vb ~T0 @X0 1 e@54 ]
+[; ;FT62FCCX.h: 136: volatile bit PB6 @ ((unsigned)&PORTB*8)+6;
+"137
+[v _PB7 `Vb ~T0 @X0 1 e@55 ]
+[; ;FT62FCCX.h: 137: volatile bit PB7 @ ((unsigned)&PORTB*8)+7;
+"166
+[v _PORTBbits `VS11 ~T0 @X0 1 e@6 ]
+[; ;FT62FCCX.h: 139: volatile union {
+[; ;FT62FCCX.h: 140: struct {
+[; ;FT62FCCX.h: 141: unsigned RB0 : 1;
+[; ;FT62FCCX.h: 142: unsigned RB1 : 1;
+[; ;FT62FCCX.h: 143: unsigned RB2 : 1;
+[; ;FT62FCCX.h: 144: unsigned RB3 : 1;
+[; ;FT62FCCX.h: 145: unsigned RB4 : 1;
+[; ;FT62FCCX.h: 146: unsigned RB5 : 1;
+[; ;FT62FCCX.h: 147: unsigned RB6 : 1;
+[; ;FT62FCCX.h: 148: unsigned RB7 : 1;
+[; ;FT62FCCX.h: 149: };
+[; ;FT62FCCX.h: 150: struct {
+[; ;FT62FCCX.h: 151: unsigned RB : 8;
+[; ;FT62FCCX.h: 152: };
+[; ;FT62FCCX.h: 153: struct {
+[; ;FT62FCCX.h: 154: unsigned PB0 : 1;
+[; ;FT62FCCX.h: 155: unsigned PB1 : 1;
+[; ;FT62FCCX.h: 156: unsigned PB2 : 1;
+[; ;FT62FCCX.h: 157: unsigned PB3 : 1;
+[; ;FT62FCCX.h: 158: unsigned PB4 : 1;
+[; ;FT62FCCX.h: 159: unsigned PB5 : 1;
+[; ;FT62FCCX.h: 160: unsigned PB6 : 1;
+[; ;FT62FCCX.h: 161: unsigned PB7 : 1;
+[; ;FT62FCCX.h: 162: };
+[; ;FT62FCCX.h: 163: struct {
+[; ;FT62FCCX.h: 164: unsigned PB : 8;
+[; ;FT62FCCX.h: 165: };
+[; ;FT62FCCX.h: 166: } PORTBbits @ 0x006;
+"170
+[v _PORTC `Vuc ~T0 @X0 1 e@7 ]
+[; ;FT62FCCX.h: 170: volatile unsigned char PORTC @ 0x007;
+"172
+[v _RC0 `Vb ~T0 @X0 1 e@56 ]
+[; ;FT62FCCX.h: 172: volatile bit RC0 @ ((unsigned)&PORTC*8)+0;
+"173
+[v _RC1 `Vb ~T0 @X0 1 e@57 ]
+[; ;FT62FCCX.h: 173: volatile bit RC1 @ ((unsigned)&PORTC*8)+1;
+"174
+[v _RC2 `Vb ~T0 @X0 1 e@58 ]
+[; ;FT62FCCX.h: 174: volatile bit RC2 @ ((unsigned)&PORTC*8)+2;
+"175
+[v _RC3 `Vb ~T0 @X0 1 e@59 ]
+[; ;FT62FCCX.h: 175: volatile bit RC3 @ ((unsigned)&PORTC*8)+3;
+"176
+[v _RC4 `Vb ~T0 @X0 1 e@60 ]
+[; ;FT62FCCX.h: 176: volatile bit RC4 @ ((unsigned)&PORTC*8)+4;
+"177
+[v _RC5 `Vb ~T0 @X0 1 e@61 ]
+[; ;FT62FCCX.h: 177: volatile bit RC5 @ ((unsigned)&PORTC*8)+5;
+"178
+[v _RC6 `Vb ~T0 @X0 1 e@62 ]
+[; ;FT62FCCX.h: 178: volatile bit RC6 @ ((unsigned)&PORTC*8)+6;
+"179
+[v _RC7 `Vb ~T0 @X0 1 e@63 ]
+[; ;FT62FCCX.h: 179: volatile bit RC7 @ ((unsigned)&PORTC*8)+7;
+"181
+[v _PC0 `Vb ~T0 @X0 1 e@56 ]
+[; ;FT62FCCX.h: 181: volatile bit PC0 @ ((unsigned)&PORTC*8)+0;
+"182
+[v _PC1 `Vb ~T0 @X0 1 e@57 ]
+[; ;FT62FCCX.h: 182: volatile bit PC1 @ ((unsigned)&PORTC*8)+1;
+"183
+[v _PC2 `Vb ~T0 @X0 1 e@58 ]
+[; ;FT62FCCX.h: 183: volatile bit PC2 @ ((unsigned)&PORTC*8)+2;
+"184
+[v _PC3 `Vb ~T0 @X0 1 e@59 ]
+[; ;FT62FCCX.h: 184: volatile bit PC3 @ ((unsigned)&PORTC*8)+3;
+"185
+[v _PC4 `Vb ~T0 @X0 1 e@60 ]
+[; ;FT62FCCX.h: 185: volatile bit PC4 @ ((unsigned)&PORTC*8)+4;
+"186
+[v _PC5 `Vb ~T0 @X0 1 e@61 ]
+[; ;FT62FCCX.h: 186: volatile bit PC5 @ ((unsigned)&PORTC*8)+5;
+"187
+[v _PC6 `Vb ~T0 @X0 1 e@62 ]
+[; ;FT62FCCX.h: 187: volatile bit PC6 @ ((unsigned)&PORTC*8)+6;
+"188
+[v _PC7 `Vb ~T0 @X0 1 e@63 ]
+[; ;FT62FCCX.h: 188: volatile bit PC7 @ ((unsigned)&PORTC*8)+7;
+"217
+[v _PORTCbits `VS16 ~T0 @X0 1 e@7 ]
+[; ;FT62FCCX.h: 190: volatile union {
+[; ;FT62FCCX.h: 191: struct {
+[; ;FT62FCCX.h: 192: unsigned RC0 : 1;
+[; ;FT62FCCX.h: 193: unsigned RC1 : 1;
+[; ;FT62FCCX.h: 194: unsigned RC2 : 1;
+[; ;FT62FCCX.h: 195: unsigned RC3 : 1;
+[; ;FT62FCCX.h: 196: unsigned RC4 : 1;
+[; ;FT62FCCX.h: 197: unsigned RC5 : 1;
+[; ;FT62FCCX.h: 198: unsigned RC6 : 1;
+[; ;FT62FCCX.h: 199: unsigned RC7 : 1;
+[; ;FT62FCCX.h: 200: };
+[; ;FT62FCCX.h: 201: struct {
+[; ;FT62FCCX.h: 202: unsigned RC : 8;
+[; ;FT62FCCX.h: 203: };
+[; ;FT62FCCX.h: 204: struct {
+[; ;FT62FCCX.h: 205: unsigned PC0 : 1;
+[; ;FT62FCCX.h: 206: unsigned PC1 : 1;
+[; ;FT62FCCX.h: 207: unsigned PC2 : 1;
+[; ;FT62FCCX.h: 208: unsigned PC3 : 1;
+[; ;FT62FCCX.h: 209: unsigned PC4 : 1;
+[; ;FT62FCCX.h: 210: unsigned PC5 : 1;
+[; ;FT62FCCX.h: 211: unsigned PC6 : 1;
+[; ;FT62FCCX.h: 212: unsigned PC7 : 1;
+[; ;FT62FCCX.h: 213: };
+[; ;FT62FCCX.h: 214: struct {
+[; ;FT62FCCX.h: 215: unsigned PC : 8;
+[; ;FT62FCCX.h: 216: };
+[; ;FT62FCCX.h: 217: } PORTCbits @ 0x007;
+"221
+[v _PORTD `Vuc ~T0 @X0 1 e@8 ]
+[; ;FT62FCCX.h: 221: volatile unsigned char PORTD @ 0x008;
+"223
+[v _RD0 `Vb ~T0 @X0 1 e@64 ]
+[; ;FT62FCCX.h: 223: volatile bit RD0 @ ((unsigned)&PORTD*8)+0;
+"224
+[v _RD1 `Vb ~T0 @X0 1 e@65 ]
+[; ;FT62FCCX.h: 224: volatile bit RD1 @ ((unsigned)&PORTD*8)+1;
+"225
+[v _RD2 `Vb ~T0 @X0 1 e@66 ]
+[; ;FT62FCCX.h: 225: volatile bit RD2 @ ((unsigned)&PORTD*8)+2;
+"226
+[v _RD3 `Vb ~T0 @X0 1 e@67 ]
+[; ;FT62FCCX.h: 226: volatile bit RD3 @ ((unsigned)&PORTD*8)+3;
+"227
+[v _RD4 `Vb ~T0 @X0 1 e@68 ]
+[; ;FT62FCCX.h: 227: volatile bit RD4 @ ((unsigned)&PORTD*8)+4;
+"228
+[v _RD5 `Vb ~T0 @X0 1 e@69 ]
+[; ;FT62FCCX.h: 228: volatile bit RD5 @ ((unsigned)&PORTD*8)+5;
+"230
+[v _PD0 `Vb ~T0 @X0 1 e@64 ]
+[; ;FT62FCCX.h: 230: volatile bit PD0 @ ((unsigned)&PORTD*8)+0;
+"231
+[v _PD1 `Vb ~T0 @X0 1 e@65 ]
+[; ;FT62FCCX.h: 231: volatile bit PD1 @ ((unsigned)&PORTD*8)+1;
+"232
+[v _PD2 `Vb ~T0 @X0 1 e@66 ]
+[; ;FT62FCCX.h: 232: volatile bit PD2 @ ((unsigned)&PORTD*8)+2;
+"233
+[v _PD3 `Vb ~T0 @X0 1 e@67 ]
+[; ;FT62FCCX.h: 233: volatile bit PD3 @ ((unsigned)&PORTD*8)+3;
+"234
+[v _PD4 `Vb ~T0 @X0 1 e@68 ]
+[; ;FT62FCCX.h: 234: volatile bit PD4 @ ((unsigned)&PORTD*8)+4;
+"235
+[v _PD5 `Vb ~T0 @X0 1 e@69 ]
+[; ;FT62FCCX.h: 235: volatile bit PD5 @ ((unsigned)&PORTD*8)+5;
+"260
+[v _PORTDbits `VS21 ~T0 @X0 1 e@8 ]
+[; ;FT62FCCX.h: 237: volatile union {
+[; ;FT62FCCX.h: 238: struct {
+[; ;FT62FCCX.h: 239: unsigned RD0 : 1;
+[; ;FT62FCCX.h: 240: unsigned RD1 : 1;
+[; ;FT62FCCX.h: 241: unsigned RD2 : 1;
+[; ;FT62FCCX.h: 242: unsigned RD3 : 1;
+[; ;FT62FCCX.h: 243: unsigned RD4 : 1;
+[; ;FT62FCCX.h: 244: unsigned RD5 : 1;
+[; ;FT62FCCX.h: 245: };
+[; ;FT62FCCX.h: 246: struct {
+[; ;FT62FCCX.h: 247: unsigned RD : 6;
+[; ;FT62FCCX.h: 248: };
+[; ;FT62FCCX.h: 249: struct {
+[; ;FT62FCCX.h: 250: unsigned PD0 : 1;
+[; ;FT62FCCX.h: 251: unsigned PD1 : 1;
+[; ;FT62FCCX.h: 252: unsigned PD2 : 1;
+[; ;FT62FCCX.h: 253: unsigned PD3 : 1;
+[; ;FT62FCCX.h: 254: unsigned PD4 : 1;
+[; ;FT62FCCX.h: 255: unsigned PD5 : 1;
+[; ;FT62FCCX.h: 256: };
+[; ;FT62FCCX.h: 257: struct {
+[; ;FT62FCCX.h: 258: unsigned PD : 6;
+[; ;FT62FCCX.h: 259: };
+[; ;FT62FCCX.h: 260: } PORTDbits @ 0x008;
+"264
+[v _PIR2 `Vuc ~T0 @X0 1 e@9 ]
+[; ;FT62FCCX.h: 264: volatile unsigned char PIR2 @ 0x009;
+"266
+[v _C0IF `Vb ~T0 @X0 1 e@72 ]
+[; ;FT62FCCX.h: 266: volatile bit C0IF @ ((unsigned)&PIR2*8)+0;
+"267
+[v _C1IF `Vb ~T0 @X0 1 e@73 ]
+[; ;FT62FCCX.h: 267: volatile bit C1IF @ ((unsigned)&PIR2*8)+1;
+"268
+[v _T3IF `Vb ~T0 @X0 1 e@74 ]
+[; ;FT62FCCX.h: 268: volatile bit T3IF @ ((unsigned)&PIR2*8)+2;
+"276
+[v _PIR2bits `VS26 ~T0 @X0 1 e@9 ]
+[; ;FT62FCCX.h: 270: volatile union {
+[; ;FT62FCCX.h: 271: struct {
+[; ;FT62FCCX.h: 272: unsigned C0IF : 1;
+[; ;FT62FCCX.h: 273: unsigned C1IF : 1;
+[; ;FT62FCCX.h: 274: unsigned T3IF : 1;
+[; ;FT62FCCX.h: 275: };
+[; ;FT62FCCX.h: 276: } PIR2bits @ 0x009;
+"280
+[v _PCLATH `Vuc ~T0 @X0 1 e@10 ]
+[; ;FT62FCCX.h: 280: volatile unsigned char PCLATH @ 0x00A;
+"287
+[v _PCLATHbits `VS28 ~T0 @X0 1 e@10 ]
+[; ;FT62FCCX.h: 283: volatile union {
+[; ;FT62FCCX.h: 284: struct {
+[; ;FT62FCCX.h: 285: unsigned : 5;
+[; ;FT62FCCX.h: 286: };
+[; ;FT62FCCX.h: 287: } PCLATHbits @ 0x00A;
+"291
+[v _INTCON `Vuc ~T0 @X0 1 e@11 ]
+[; ;FT62FCCX.h: 291: volatile unsigned char INTCON @ 0x00B;
+"293
+[v _PAIF `Vb ~T0 @X0 1 e@88 ]
+[; ;FT62FCCX.h: 293: volatile bit PAIF @ ((unsigned)&INTCON*8)+0;
+"294
+[v _INTF `Vb ~T0 @X0 1 e@89 ]
+[; ;FT62FCCX.h: 294: volatile bit INTF @ ((unsigned)&INTCON*8)+1;
+"295
+[v _T0IF `Vb ~T0 @X0 1 e@90 ]
+[; ;FT62FCCX.h: 295: volatile bit T0IF @ ((unsigned)&INTCON*8)+2;
+"296
+[v _PAIE `Vb ~T0 @X0 1 e@91 ]
+[; ;FT62FCCX.h: 296: volatile bit PAIE @ ((unsigned)&INTCON*8)+3;
+"297
+[v _INTE `Vb ~T0 @X0 1 e@92 ]
+[; ;FT62FCCX.h: 297: volatile bit INTE @ ((unsigned)&INTCON*8)+4;
+"298
+[v _T0IE `Vb ~T0 @X0 1 e@93 ]
+[; ;FT62FCCX.h: 298: volatile bit T0IE @ ((unsigned)&INTCON*8)+5;
+"299
+[v _PEIE `Vb ~T0 @X0 1 e@94 ]
+[; ;FT62FCCX.h: 299: volatile bit PEIE @ ((unsigned)&INTCON*8)+6;
+"300
+[v _GIE `Vb ~T0 @X0 1 e@95 ]
+[; ;FT62FCCX.h: 300: volatile bit GIE @ ((unsigned)&INTCON*8)+7;
+"313
+[v _INTCONbits `VS30 ~T0 @X0 1 e@11 ]
+[; ;FT62FCCX.h: 302: volatile union {
+[; ;FT62FCCX.h: 303: struct {
+[; ;FT62FCCX.h: 304: unsigned PAIF : 1;
+[; ;FT62FCCX.h: 305: unsigned INTF : 1;
+[; ;FT62FCCX.h: 306: unsigned T0IF : 1;
+[; ;FT62FCCX.h: 307: unsigned PAIE : 1;
+[; ;FT62FCCX.h: 308: unsigned INTE : 1;
+[; ;FT62FCCX.h: 309: unsigned T0IE : 1;
+[; ;FT62FCCX.h: 310: unsigned PEIE : 1;
+[; ;FT62FCCX.h: 311: unsigned GIE : 1;
+[; ;FT62FCCX.h: 312: };
+[; ;FT62FCCX.h: 313: } INTCONbits @ 0x00B;
+"318
+[v _PIR1 `Vuc ~T0 @X0 1 e@12 ]
+[; ;FT62FCCX.h: 318: volatile unsigned char PIR1 @ 0x00C;
+"320
+[v _ADCIF `Vb ~T0 @X0 1 e@96 ]
+[; ;FT62FCCX.h: 320: volatile bit ADCIF @ ((unsigned)&PIR1*8)+0;
+"321
+[v _TMR2IF `Vb ~T0 @X0 1 e@97 ]
+[; ;FT62FCCX.h: 321: volatile bit TMR2IF @ ((unsigned)&PIR1*8)+1;
+"322
+[v _OSFIF `Vb ~T0 @X0 1 e@98 ]
+[; ;FT62FCCX.h: 322: volatile bit OSFIF @ ((unsigned)&PIR1*8)+2;
+"323
+[v _TMR1IF `Vb ~T0 @X0 1 e@99 ]
+[; ;FT62FCCX.h: 323: volatile bit TMR1IF @ ((unsigned)&PIR1*8)+3;
+"324
+[v _ACMPIF `Vb ~T0 @X0 1 e@100 ]
+[; ;FT62FCCX.h: 324: volatile bit ACMPIF @ ((unsigned)&PIR1*8)+4;
+"325
+[v _LVDIF `Vb ~T0 @X0 1 e@101 ]
+[; ;FT62FCCX.h: 325: volatile bit LVDIF @ ((unsigned)&PIR1*8)+5;
+"326
+[v _CKMIF `Vb ~T0 @X0 1 e@102 ]
+[; ;FT62FCCX.h: 326: volatile bit CKMIF @ ((unsigned)&PIR1*8)+6;
+"327
+[v _EEIF `Vb ~T0 @X0 1 e@103 ]
+[; ;FT62FCCX.h: 327: volatile bit EEIF @ ((unsigned)&PIR1*8)+7;
+"341
+[v _PIR1bits `VS32 ~T0 @X0 1 e@12 ]
+[; ;FT62FCCX.h: 330: volatile union {
+[; ;FT62FCCX.h: 331: struct {
+[; ;FT62FCCX.h: 332: unsigned ADCIF : 1;
+[; ;FT62FCCX.h: 333: unsigned TMR2IF : 1;
+[; ;FT62FCCX.h: 334: unsigned OSFIF : 1;
+[; ;FT62FCCX.h: 335: unsigned TMR1IF : 1;
+[; ;FT62FCCX.h: 336: unsigned ACMPIF : 1;
+[; ;FT62FCCX.h: 337: unsigned LVDIF : 1;
+[; ;FT62FCCX.h: 338: unsigned CKMIF : 1;
+[; ;FT62FCCX.h: 339: unsigned EEIF : 1;
+[; ;FT62FCCX.h: 340: };
+[; ;FT62FCCX.h: 341: } PIR1bits @ 0x00C;
+"345
+[v _P1ADTL `Vuc ~T0 @X0 1 e@13 ]
+[; ;FT62FCCX.h: 345: volatile unsigned char P1ADTL @ 0x00D;
+"349
+[v _P1ADTH `Vuc ~T0 @X0 1 e@14 ]
+[; ;FT62FCCX.h: 349: volatile unsigned char P1ADTH @ 0x00E;
+"353
+[v _P1BDTL `Vuc ~T0 @X0 1 e@15 ]
+[; ;FT62FCCX.h: 353: volatile unsigned char P1BDTL @ 0x00F;
+"357
+[v _P1BDTH `Vuc ~T0 @X0 1 e@16 ]
+[; ;FT62FCCX.h: 357: volatile unsigned char P1BDTH @ 0x0010;
+"362
+[v _P1CDTL `Vuc ~T0 @X0 1 e@17 ]
+[; ;FT62FCCX.h: 362: volatile unsigned char P1CDTL @ 0x011;
+"366
+[v _P1CDTH `Vuc ~T0 @X0 1 e@18 ]
+[; ;FT62FCCX.h: 366: volatile unsigned char P1CDTH @ 0x012;
+"370
+[v _P1DDTL `Vuc ~T0 @X0 1 e@19 ]
+[; ;FT62FCCX.h: 370: volatile unsigned char P1DDTL @ 0x013;
+"374
+[v _P1DDTH `Vuc ~T0 @X0 1 e@20 ]
+[; ;FT62FCCX.h: 374: volatile unsigned char P1DDTH @ 0x014;
+"378
+[v _TMR2L `Vuc ~T0 @X0 1 e@21 ]
+[; ;FT62FCCX.h: 378: volatile unsigned char TMR2L @ 0x015;
+"382
+[v _TMR2H `Vuc ~T0 @X0 1 e@22 ]
+[; ;FT62FCCX.h: 382: volatile unsigned char TMR2H @ 0x016;
+"386
+[v _PR2L `Vuc ~T0 @X0 1 e@23 ]
+[; ;FT62FCCX.h: 386: volatile unsigned char PR2L @ 0x017;
+"390
+[v _PR2H `Vuc ~T0 @X0 1 e@24 ]
+[; ;FT62FCCX.h: 390: volatile unsigned char PR2H @ 0x018;
+"394
+[v _P1BR0 `Vuc ~T0 @X0 1 e@25 ]
+[; ;FT62FCCX.h: 394: volatile unsigned char P1BR0 @ 0x019;
+"396
+[v _P1ASS0 `Vb ~T0 @X0 1 e@200 ]
+[; ;FT62FCCX.h: 396: volatile bit P1ASS0 @ ((unsigned)&P1BR0*8)+0;
+"397
+[v _P1ASS1 `Vb ~T0 @X0 1 e@201 ]
+[; ;FT62FCCX.h: 397: volatile bit P1ASS1 @ ((unsigned)&P1BR0*8)+1;
+"398
+[v _P1BSS0 `Vb ~T0 @X0 1 e@202 ]
+[; ;FT62FCCX.h: 398: volatile bit P1BSS0 @ ((unsigned)&P1BR0*8)+2;
+"399
+[v _P1BSS1 `Vb ~T0 @X0 1 e@203 ]
+[; ;FT62FCCX.h: 399: volatile bit P1BSS1 @ ((unsigned)&P1BR0*8)+3;
+"400
+[v _P1BKS0 `Vb ~T0 @X0 1 e@204 ]
+[; ;FT62FCCX.h: 400: volatile bit P1BKS0 @ ((unsigned)&P1BR0*8)+4;
+"401
+[v _P1BKS1 `Vb ~T0 @X0 1 e@205 ]
+[; ;FT62FCCX.h: 401: volatile bit P1BKS1 @ ((unsigned)&P1BR0*8)+5;
+"402
+[v _P1BKS2 `Vb ~T0 @X0 1 e@206 ]
+[; ;FT62FCCX.h: 402: volatile bit P1BKS2 @ ((unsigned)&P1BR0*8)+6;
+"403
+[v _P1BEVT `Vb ~T0 @X0 1 e@207 ]
+[; ;FT62FCCX.h: 403: volatile bit P1BEVT @ ((unsigned)&P1BR0*8)+7;
+"422
+[v _P1BR0bits `VS34 ~T0 @X0 1 e@25 ]
+[; ;FT62FCCX.h: 406: volatile union {
+[; ;FT62FCCX.h: 407: struct {
+[; ;FT62FCCX.h: 408: unsigned P1ASS0 : 1;
+[; ;FT62FCCX.h: 409: unsigned P1ASS1 : 1;
+[; ;FT62FCCX.h: 410: unsigned P1BSS0 : 1;
+[; ;FT62FCCX.h: 411: unsigned P1BSS1 : 1;
+[; ;FT62FCCX.h: 412: unsigned P1BKS0 : 1;
+[; ;FT62FCCX.h: 413: unsigned P1BKS1 : 1;
+[; ;FT62FCCX.h: 414: unsigned P1BKS2 : 1;
+[; ;FT62FCCX.h: 415: unsigned P1BEVT : 1;
+[; ;FT62FCCX.h: 416: };
+[; ;FT62FCCX.h: 417: struct {
+[; ;FT62FCCX.h: 418: unsigned P1ASS : 2;
+[; ;FT62FCCX.h: 419: unsigned P1BSS : 2;
+[; ;FT62FCCX.h: 420: unsigned P1BKS : 3;
+[; ;FT62FCCX.h: 421: };
+[; ;FT62FCCX.h: 422: } P1BR0bits @ 0x019;
+"426
+[v _P1BR1 `Vuc ~T0 @X0 1 e@26 ]
+[; ;FT62FCCX.h: 426: volatile unsigned char P1BR1 @ 0x01A;
+"428
+[v _P1CSS0 `Vb ~T0 @X0 1 e@208 ]
+[; ;FT62FCCX.h: 428: volatile bit P1CSS0 @ ((unsigned)&P1BR1*8)+0;
+"429
+[v _P1CSS1 `Vb ~T0 @X0 1 e@209 ]
+[; ;FT62FCCX.h: 429: volatile bit P1CSS1 @ ((unsigned)&P1BR1*8)+1;
+"430
+[v _P1C2SS0 `Vb ~T0 @X0 1 e@210 ]
+[; ;FT62FCCX.h: 430: volatile bit P1C2SS0 @ ((unsigned)&P1BR1*8)+2;
+"431
+[v _P1C2SS1 `Vb ~T0 @X0 1 e@211 ]
+[; ;FT62FCCX.h: 431: volatile bit P1C2SS1 @ ((unsigned)&P1BR1*8)+3;
+"432
+[v _P1DSS0 `Vb ~T0 @X0 1 e@212 ]
+[; ;FT62FCCX.h: 432: volatile bit P1DSS0 @ ((unsigned)&P1BR1*8)+4;
+"433
+[v _P1DSS1 `Vb ~T0 @X0 1 e@213 ]
+[; ;FT62FCCX.h: 433: volatile bit P1DSS1 @ ((unsigned)&P1BR1*8)+5;
+"434
+[v _P1D2SS0 `Vb ~T0 @X0 1 e@214 ]
+[; ;FT62FCCX.h: 434: volatile bit P1D2SS0 @ ((unsigned)&P1BR1*8)+6;
+"435
+[v _P1D2SS1 `Vb ~T0 @X0 1 e@215 ]
+[; ;FT62FCCX.h: 435: volatile bit P1D2SS1 @ ((unsigned)&P1BR1*8)+7;
+"455
+[v _P1BR1bits `VS37 ~T0 @X0 1 e@26 ]
+[; ;FT62FCCX.h: 437: volatile union {
+[; ;FT62FCCX.h: 438: struct {
+[; ;FT62FCCX.h: 439: unsigned P1CSS0 : 1;
+[; ;FT62FCCX.h: 440: unsigned P1CSS1 : 1;
+[; ;FT62FCCX.h: 441: unsigned P1C2SS0 : 1;
+[; ;FT62FCCX.h: 442: unsigned P1C2SS1 : 1;
+[; ;FT62FCCX.h: 443: unsigned P1DSS0 : 1;
+[; ;FT62FCCX.h: 444: unsigned P1DSS1 : 1;
+[; ;FT62FCCX.h: 445: unsigned P1D2SS0 : 1;
+[; ;FT62FCCX.h: 446: unsigned P1D2SS1 : 1;
+[; ;FT62FCCX.h: 448: };
+[; ;FT62FCCX.h: 449: struct{
+[; ;FT62FCCX.h: 450: unsigned P1CSS : 2;
+[; ;FT62FCCX.h: 451: unsigned P1C2SS : 2;
+[; ;FT62FCCX.h: 452: unsigned P1DSS : 2;
+[; ;FT62FCCX.h: 453: unsigned P1D2SS : 2;
+[; ;FT62FCCX.h: 454: };
+[; ;FT62FCCX.h: 455: } P1BR1bits @ 0x01A;
+"459
+[v _P1POL0 `Vuc ~T0 @X0 1 e@27 ]
+[; ;FT62FCCX.h: 459: volatile unsigned char P1POL0 @ 0x01B;
+"461
+[v _P1A0P `Vb ~T0 @X0 1 e@216 ]
+[; ;FT62FCCX.h: 461: volatile bit P1A0P @ ((unsigned)&P1POL0*8)+0;
+"462
+[v _P1A0NP `Vb ~T0 @X0 1 e@217 ]
+[; ;FT62FCCX.h: 462: volatile bit P1A0NP @ ((unsigned)&P1POL0*8)+1;
+"463
+[v _P1A1P `Vb ~T0 @X0 1 e@218 ]
+[; ;FT62FCCX.h: 463: volatile bit P1A1P @ ((unsigned)&P1POL0*8)+2;
+"464
+[v _P1A1NP `Vb ~T0 @X0 1 e@219 ]
+[; ;FT62FCCX.h: 464: volatile bit P1A1NP @ ((unsigned)&P1POL0*8)+3;
+"465
+[v _P1A2P `Vb ~T0 @X0 1 e@220 ]
+[; ;FT62FCCX.h: 465: volatile bit P1A2P @ ((unsigned)&P1POL0*8)+4;
+"466
+[v _P1A2NP `Vb ~T0 @X0 1 e@221 ]
+[; ;FT62FCCX.h: 466: volatile bit P1A2NP @ ((unsigned)&P1POL0*8)+5;
+"467
+[v _P1B0P `Vb ~T0 @X0 1 e@222 ]
+[; ;FT62FCCX.h: 467: volatile bit P1B0P @ ((unsigned)&P1POL0*8)+6;
+"468
+[v _P1C0P `Vb ~T0 @X0 1 e@223 ]
+[; ;FT62FCCX.h: 468: volatile bit P1C0P @ ((unsigned)&P1POL0*8)+7;
+"482
+[v _P1POL0bits `VS40 ~T0 @X0 1 e@27 ]
+[; ;FT62FCCX.h: 471: volatile union {
+[; ;FT62FCCX.h: 472: struct {
+[; ;FT62FCCX.h: 473: unsigned P1A0P : 1;
+[; ;FT62FCCX.h: 474: unsigned P1A0NP : 1;
+[; ;FT62FCCX.h: 475: unsigned P1A1P : 1;
+[; ;FT62FCCX.h: 476: unsigned P1A1NP : 1;
+[; ;FT62FCCX.h: 477: unsigned P1A2P : 1;
+[; ;FT62FCCX.h: 478: unsigned P1A2NP : 1;
+[; ;FT62FCCX.h: 479: unsigned P1B0P : 1;
+[; ;FT62FCCX.h: 480: unsigned P1C0P : 1;
+[; ;FT62FCCX.h: 481: };
+[; ;FT62FCCX.h: 482: } P1POL0bits @ 0x01B;
+"487
+[v _P1POL1 `Vuc ~T0 @X0 1 e@28 ]
+[; ;FT62FCCX.h: 487: volatile unsigned char P1POL1 @ 0x01C;
+"489
+[v _P1B1P `Vb ~T0 @X0 1 e@225 ]
+[; ;FT62FCCX.h: 489: volatile bit P1B1P @ ((unsigned)&P1POL1*8)+1;
+"490
+[v _P1C1P `Vb ~T0 @X0 1 e@226 ]
+[; ;FT62FCCX.h: 490: volatile bit P1C1P @ ((unsigned)&P1POL1*8)+2;
+"491
+[v _P1D0P `Vb ~T0 @X0 1 e@229 ]
+[; ;FT62FCCX.h: 491: volatile bit P1D0P @ ((unsigned)&P1POL1*8)+5;
+"492
+[v _P1D1P `Vb ~T0 @X0 1 e@230 ]
+[; ;FT62FCCX.h: 492: volatile bit P1D1P @ ((unsigned)&P1POL1*8)+6;
+"493
+[v _P1D2P `Vb ~T0 @X0 1 e@231 ]
+[; ;FT62FCCX.h: 493: volatile bit P1D2P @ ((unsigned)&P1POL1*8)+7;
+"507
+[v _P1POL1bits `VS42 ~T0 @X0 1 e@28 ]
+[; ;FT62FCCX.h: 496: volatile union {
+[; ;FT62FCCX.h: 497: struct {
+[; ;FT62FCCX.h: 498: unsigned : 1;
+[; ;FT62FCCX.h: 499: unsigned P1B1P : 1;
+[; ;FT62FCCX.h: 500: unsigned P1C1P : 1;
+[; ;FT62FCCX.h: 501: unsigned : 1;
+[; ;FT62FCCX.h: 502: unsigned : 1;
+[; ;FT62FCCX.h: 503: unsigned P1D0P : 1;
+[; ;FT62FCCX.h: 504: unsigned P1D1P : 1;
+[; ;FT62FCCX.h: 505: unsigned P1D2P : 1;
+[; ;FT62FCCX.h: 506: };
+[; ;FT62FCCX.h: 507: } P1POL1bits @ 0x01C;
+"511
+[v _P1CON `Vuc ~T0 @X0 1 e@29 ]
+[; ;FT62FCCX.h: 511: volatile unsigned char P1CON @ 0x01D;
+"513
+[v _P1DC0 `Vb ~T0 @X0 1 e@232 ]
+[; ;FT62FCCX.h: 513: volatile bit P1DC0 @ ((unsigned)&P1CON*8)+0;
+"514
+[v _P1DC1 `Vb ~T0 @X0 1 e@233 ]
+[; ;FT62FCCX.h: 514: volatile bit P1DC1 @ ((unsigned)&P1CON*8)+1;
+"515
+[v _P1DC2 `Vb ~T0 @X0 1 e@234 ]
+[; ;FT62FCCX.h: 515: volatile bit P1DC2 @ ((unsigned)&P1CON*8)+2;
+"516
+[v _P1DC3 `Vb ~T0 @X0 1 e@235 ]
+[; ;FT62FCCX.h: 516: volatile bit P1DC3 @ ((unsigned)&P1CON*8)+3;
+"517
+[v _P1DC4 `Vb ~T0 @X0 1 e@236 ]
+[; ;FT62FCCX.h: 517: volatile bit P1DC4 @ ((unsigned)&P1CON*8)+4;
+"518
+[v _P1DC5 `Vb ~T0 @X0 1 e@237 ]
+[; ;FT62FCCX.h: 518: volatile bit P1DC5 @ ((unsigned)&P1CON*8)+5;
+"519
+[v _P1DC6 `Vb ~T0 @X0 1 e@238 ]
+[; ;FT62FCCX.h: 519: volatile bit P1DC6 @ ((unsigned)&P1CON*8)+6;
+"520
+[v _P1AUE `Vb ~T0 @X0 1 e@239 ]
+[; ;FT62FCCX.h: 520: volatile bit P1AUE @ ((unsigned)&P1CON*8)+7;
+"536
+[v _P1CONbits `VS44 ~T0 @X0 1 e@29 ]
+[; ;FT62FCCX.h: 522: volatile union {
+[; ;FT62FCCX.h: 523: struct {
+[; ;FT62FCCX.h: 524: unsigned P1DC0 : 1;
+[; ;FT62FCCX.h: 525: unsigned P1DC1 : 1;
+[; ;FT62FCCX.h: 526: unsigned P1DC2 : 1;
+[; ;FT62FCCX.h: 527: unsigned P1DC3 : 1;
+[; ;FT62FCCX.h: 528: unsigned P1DC4 : 1;
+[; ;FT62FCCX.h: 529: unsigned P1DC5 : 1;
+[; ;FT62FCCX.h: 530: unsigned P1DC6 : 1;
+[; ;FT62FCCX.h: 531: unsigned P1AUE : 1;
+[; ;FT62FCCX.h: 532: };
+[; ;FT62FCCX.h: 533: struct {
+[; ;FT62FCCX.h: 534: unsigned P1DC : 7;
+[; ;FT62FCCX.h: 535: };
+[; ;FT62FCCX.h: 536: } P1CONbits @ 0x01D;
+"540
+[v _T2CON0 `Vuc ~T0 @X0 1 e@30 ]
+[; ;FT62FCCX.h: 540: volatile unsigned char T2CON0 @ 0x01E;
+"542
+[v _T2CKPS0 `Vb ~T0 @X0 1 e@240 ]
+[; ;FT62FCCX.h: 542: volatile bit T2CKPS0 @ ((unsigned)&T2CON0*8)+0;
+"543
+[v _T2CKPS1 `Vb ~T0 @X0 1 e@241 ]
+[; ;FT62FCCX.h: 543: volatile bit T2CKPS1 @ ((unsigned)&T2CON0*8)+1;
+"544
+[v _TMR2ON `Vb ~T0 @X0 1 e@242 ]
+[; ;FT62FCCX.h: 544: volatile bit TMR2ON @ ((unsigned)&T2CON0*8)+2;
+"545
+[v _TOUTPS0 `Vb ~T0 @X0 1 e@243 ]
+[; ;FT62FCCX.h: 545: volatile bit TOUTPS0 @ ((unsigned)&T2CON0*8)+3;
+"546
+[v _TOUTPS1 `Vb ~T0 @X0 1 e@244 ]
+[; ;FT62FCCX.h: 546: volatile bit TOUTPS1 @ ((unsigned)&T2CON0*8)+4;
+"547
+[v _TOUTPS2 `Vb ~T0 @X0 1 e@245 ]
+[; ;FT62FCCX.h: 547: volatile bit TOUTPS2 @ ((unsigned)&T2CON0*8)+5;
+"548
+[v _TOUTPS3 `Vb ~T0 @X0 1 e@246 ]
+[; ;FT62FCCX.h: 548: volatile bit TOUTPS3 @ ((unsigned)&T2CON0*8)+6;
+"549
+[v _PR2U `Vb ~T0 @X0 1 e@247 ]
+[; ;FT62FCCX.h: 549: volatile bit PR2U @ ((unsigned)&T2CON0*8)+7;
+"567
+[v _T2CON0bits `VS47 ~T0 @X0 1 e@30 ]
+[; ;FT62FCCX.h: 551: volatile union {
+[; ;FT62FCCX.h: 552: struct {
+[; ;FT62FCCX.h: 553: unsigned T2CKPS0 : 1;
+[; ;FT62FCCX.h: 554: unsigned T2CKPS1 : 1;
+[; ;FT62FCCX.h: 555: unsigned TMR2ON : 1;
+[; ;FT62FCCX.h: 556: unsigned TOUTPS0 : 1;
+[; ;FT62FCCX.h: 557: unsigned TOUTPS1 : 1;
+[; ;FT62FCCX.h: 558: unsigned TOUTPS2 : 1;
+[; ;FT62FCCX.h: 559: unsigned TOUTPS3 : 1;
+[; ;FT62FCCX.h: 560: unsigned PR2U : 1;
+[; ;FT62FCCX.h: 561: };
+[; ;FT62FCCX.h: 562: struct {
+[; ;FT62FCCX.h: 563: unsigned T2CKPS : 2;
+[; ;FT62FCCX.h: 564: unsigned : 1;
+[; ;FT62FCCX.h: 565: unsigned TOUTPS : 4;
+[; ;FT62FCCX.h: 566: };
+[; ;FT62FCCX.h: 567: } T2CON0bits @ 0x01E;
+"572
+[v _T2CON1 `Vuc ~T0 @X0 1 e@31 ]
+[; ;FT62FCCX.h: 572: volatile unsigned char T2CON1 @ 0x01F;
+"574
+[v _T2CKSRC0 `Vb ~T0 @X0 1 e@248 ]
+[; ;FT62FCCX.h: 574: volatile bit T2CKSRC0 @ ((unsigned)&T2CON1*8)+0;
+"575
+[v _T2CKSRC1 `Vb ~T0 @X0 1 e@249 ]
+[; ;FT62FCCX.h: 575: volatile bit T2CKSRC1 @ ((unsigned)&T2CON1*8)+1;
+"576
+[v _T2CKSRC2 `Vb ~T0 @X0 1 e@250 ]
+[; ;FT62FCCX.h: 576: volatile bit T2CKSRC2 @ ((unsigned)&T2CON1*8)+2;
+"577
+[v _P1BZM `Vb ~T0 @X0 1 e@251 ]
+[; ;FT62FCCX.h: 577: volatile bit P1BZM @ ((unsigned)&T2CON1*8)+3;
+"578
+[v _P1OS `Vb ~T0 @X0 1 e@252 ]
+[; ;FT62FCCX.h: 578: volatile bit P1OS @ ((unsigned)&T2CON1*8)+4;
+"592
+[v _T2CON1bits `VS50 ~T0 @X0 1 e@31 ]
+[; ;FT62FCCX.h: 581: volatile union {
+[; ;FT62FCCX.h: 582: struct {
+[; ;FT62FCCX.h: 583: unsigned T2CKSRC0 : 1;
+[; ;FT62FCCX.h: 584: unsigned T2CKSRC1 : 1;
+[; ;FT62FCCX.h: 585: unsigned T2CKSRC2 : 1;
+[; ;FT62FCCX.h: 586: unsigned P1BZM : 1;
+[; ;FT62FCCX.h: 587: unsigned P1OS : 1;
+[; ;FT62FCCX.h: 588: };
+[; ;FT62FCCX.h: 589: struct {
+[; ;FT62FCCX.h: 590: unsigned T2CKSRC : 3;
+[; ;FT62FCCX.h: 591: };
+[; ;FT62FCCX.h: 592: } T2CON1bits @ 0x01F;
+"599
+[v _OPTION `Vuc ~T0 @X0 1 e@129 ]
+[; ;FT62FCCX.h: 599: volatile unsigned char OPTION @ 0x081;
+"601
+[v _PS0 `Vb ~T0 @X0 1 e@1032 ]
+[; ;FT62FCCX.h: 601: volatile bit PS0 @ ((unsigned)&OPTION*8)+0;
+"602
+[v _PS1 `Vb ~T0 @X0 1 e@1033 ]
+[; ;FT62FCCX.h: 602: volatile bit PS1 @ ((unsigned)&OPTION*8)+1;
+"603
+[v _PS2 `Vb ~T0 @X0 1 e@1034 ]
+[; ;FT62FCCX.h: 603: volatile bit PS2 @ ((unsigned)&OPTION*8)+2;
+"604
+[v _PSA `Vb ~T0 @X0 1 e@1035 ]
+[; ;FT62FCCX.h: 604: volatile bit PSA @ ((unsigned)&OPTION*8)+3;
+"605
+[v _T0SE `Vb ~T0 @X0 1 e@1036 ]
+[; ;FT62FCCX.h: 605: volatile bit T0SE @ ((unsigned)&OPTION*8)+4;
+"606
+[v _T0CS `Vb ~T0 @X0 1 e@1037 ]
+[; ;FT62FCCX.h: 606: volatile bit T0CS @ ((unsigned)&OPTION*8)+5;
+"607
+[v _INTEDG `Vb ~T0 @X0 1 e@1038 ]
+[; ;FT62FCCX.h: 607: volatile bit INTEDG @ ((unsigned)&OPTION*8)+6;
+"608
+[v _nPAPU `Vb ~T0 @X0 1 e@1039 ]
+[; ;FT62FCCX.h: 608: volatile bit nPAPU @ ((unsigned)&OPTION*8)+7;
+"624
+[v _OPTIONbits `VS53 ~T0 @X0 1 e@129 ]
+[; ;FT62FCCX.h: 610: volatile union {
+[; ;FT62FCCX.h: 611: struct {
+[; ;FT62FCCX.h: 612: unsigned PS : 3;
+[; ;FT62FCCX.h: 613: unsigned PSA : 1;
+[; ;FT62FCCX.h: 614: unsigned T0SE : 1;
+[; ;FT62FCCX.h: 615: unsigned T0CS : 1;
+[; ;FT62FCCX.h: 616: unsigned INTEDG : 1;
+[; ;FT62FCCX.h: 617: unsigned nPAPU : 1;
+[; ;FT62FCCX.h: 618: };
+[; ;FT62FCCX.h: 619: struct {
+[; ;FT62FCCX.h: 620: unsigned PS0 : 1;
+[; ;FT62FCCX.h: 621: unsigned PS1 : 1;
+[; ;FT62FCCX.h: 622: unsigned PS2 : 1;
+[; ;FT62FCCX.h: 623: };
+[; ;FT62FCCX.h: 624: } OPTIONbits @ 0x081;
+"628
+[v _TRISA `Vuc ~T0 @X0 1 e@133 ]
+[; ;FT62FCCX.h: 628: volatile unsigned char TRISA @ 0x085;
+"630
+[v _TRISA0 `Vb ~T0 @X0 1 e@1064 ]
+[; ;FT62FCCX.h: 630: volatile bit TRISA0 @ ((unsigned)&TRISA*8)+0;
+"631
+[v _TRISA1 `Vb ~T0 @X0 1 e@1065 ]
+[; ;FT62FCCX.h: 631: volatile bit TRISA1 @ ((unsigned)&TRISA*8)+1;
+"632
+[v _TRISA2 `Vb ~T0 @X0 1 e@1066 ]
+[; ;FT62FCCX.h: 632: volatile bit TRISA2 @ ((unsigned)&TRISA*8)+2;
+"633
+[v _TRISA3 `Vb ~T0 @X0 1 e@1067 ]
+[; ;FT62FCCX.h: 633: volatile bit TRISA3 @ ((unsigned)&TRISA*8)+3;
+"634
+[v _TRISA4 `Vb ~T0 @X0 1 e@1068 ]
+[; ;FT62FCCX.h: 634: volatile bit TRISA4 @ ((unsigned)&TRISA*8)+4;
+"635
+[v _TRISA5 `Vb ~T0 @X0 1 e@1069 ]
+[; ;FT62FCCX.h: 635: volatile bit TRISA5 @ ((unsigned)&TRISA*8)+5;
+"636
+[v _TRISA6 `Vb ~T0 @X0 1 e@1070 ]
+[; ;FT62FCCX.h: 636: volatile bit TRISA6 @ ((unsigned)&TRISA*8)+6;
+"637
+[v _TRISA7 `Vb ~T0 @X0 1 e@1071 ]
+[; ;FT62FCCX.h: 637: volatile bit TRISA7 @ ((unsigned)&TRISA*8)+7;
+"653
+[v _TRISAbits `VS56 ~T0 @X0 1 e@133 ]
+[; ;FT62FCCX.h: 639: volatile union {
+[; ;FT62FCCX.h: 640: struct {
+[; ;FT62FCCX.h: 641: unsigned TRISA0 : 1;
+[; ;FT62FCCX.h: 642: unsigned TRISA1 : 1;
+[; ;FT62FCCX.h: 643: unsigned TRISA2 : 1;
+[; ;FT62FCCX.h: 644: unsigned TRISA3 : 1;
+[; ;FT62FCCX.h: 645: unsigned TRISA4 : 1;
+[; ;FT62FCCX.h: 646: unsigned TRISA5 : 1;
+[; ;FT62FCCX.h: 647: unsigned TRISA6 : 1;
+[; ;FT62FCCX.h: 648: unsigned TRISA7 : 1;
+[; ;FT62FCCX.h: 649: };
+[; ;FT62FCCX.h: 650: struct {
+[; ;FT62FCCX.h: 651: unsigned TRISA : 8;
+[; ;FT62FCCX.h: 652: };
+[; ;FT62FCCX.h: 653: } TRISAbits @ 0x085;
+"657
+[v _TRISB `Vuc ~T0 @X0 1 e@134 ]
+[; ;FT62FCCX.h: 657: volatile unsigned char TRISB @ 0x086;
+"659
+[v _TRISB0 `Vb ~T0 @X0 1 e@1072 ]
+[; ;FT62FCCX.h: 659: volatile bit TRISB0 @ ((unsigned)&TRISB*8)+0;
+"660
+[v _TRISB1 `Vb ~T0 @X0 1 e@1073 ]
+[; ;FT62FCCX.h: 660: volatile bit TRISB1 @ ((unsigned)&TRISB*8)+1;
+"661
+[v _TRISB2 `Vb ~T0 @X0 1 e@1074 ]
+[; ;FT62FCCX.h: 661: volatile bit TRISB2 @ ((unsigned)&TRISB*8)+2;
+"662
+[v _TRISB3 `Vb ~T0 @X0 1 e@1075 ]
+[; ;FT62FCCX.h: 662: volatile bit TRISB3 @ ((unsigned)&TRISB*8)+3;
+"663
+[v _TRISB4 `Vb ~T0 @X0 1 e@1076 ]
+[; ;FT62FCCX.h: 663: volatile bit TRISB4 @ ((unsigned)&TRISB*8)+4;
+"664
+[v _TRISB5 `Vb ~T0 @X0 1 e@1077 ]
+[; ;FT62FCCX.h: 664: volatile bit TRISB5 @ ((unsigned)&TRISB*8)+5;
+"665
+[v _TRISB6 `Vb ~T0 @X0 1 e@1078 ]
+[; ;FT62FCCX.h: 665: volatile bit TRISB6 @ ((unsigned)&TRISB*8)+6;
+"666
+[v _TRISB7 `Vb ~T0 @X0 1 e@1079 ]
+[; ;FT62FCCX.h: 666: volatile bit TRISB7 @ ((unsigned)&TRISB*8)+7;
+"682
+[v _TRISBbits `VS59 ~T0 @X0 1 e@134 ]
+[; ;FT62FCCX.h: 668: volatile union {
+[; ;FT62FCCX.h: 669: struct {
+[; ;FT62FCCX.h: 670: unsigned TRISB : 8;
+[; ;FT62FCCX.h: 671: };
+[; ;FT62FCCX.h: 672: struct {
+[; ;FT62FCCX.h: 673: unsigned TRISB0 : 1;
+[; ;FT62FCCX.h: 674: unsigned TRISB1 : 1;
+[; ;FT62FCCX.h: 675: unsigned TRISB2 : 1;
+[; ;FT62FCCX.h: 676: unsigned TRISB3 : 1;
+[; ;FT62FCCX.h: 677: unsigned TRISB4 : 1;
+[; ;FT62FCCX.h: 678: unsigned TRISB5 : 1;
+[; ;FT62FCCX.h: 679: unsigned TRISB6 : 1;
+[; ;FT62FCCX.h: 680: unsigned TRISB7 : 1;
+[; ;FT62FCCX.h: 681: };
+[; ;FT62FCCX.h: 682: } TRISBbits @ 0x086;
+"686
+[v _TRISC `Vuc ~T0 @X0 1 e@135 ]
+[; ;FT62FCCX.h: 686: volatile unsigned char TRISC @ 0x087;
+"688
+[v _TRISC0 `Vb ~T0 @X0 1 e@1080 ]
+[; ;FT62FCCX.h: 688: volatile bit TRISC0 @ ((unsigned)&TRISC*8)+0;
+"689
+[v _TRISC1 `Vb ~T0 @X0 1 e@1081 ]
+[; ;FT62FCCX.h: 689: volatile bit TRISC1 @ ((unsigned)&TRISC*8)+1;
+"690
+[v _TRISC2 `Vb ~T0 @X0 1 e@1082 ]
+[; ;FT62FCCX.h: 690: volatile bit TRISC2 @ ((unsigned)&TRISC*8)+2;
+"691
+[v _TRISC3 `Vb ~T0 @X0 1 e@1083 ]
+[; ;FT62FCCX.h: 691: volatile bit TRISC3 @ ((unsigned)&TRISC*8)+3;
+"692
+[v _TRISC4 `Vb ~T0 @X0 1 e@1084 ]
+[; ;FT62FCCX.h: 692: volatile bit TRISC4 @ ((unsigned)&TRISC*8)+4;
+"693
+[v _TRISC5 `Vb ~T0 @X0 1 e@1085 ]
+[; ;FT62FCCX.h: 693: volatile bit TRISC5 @ ((unsigned)&TRISC*8)+5;
+"694
+[v _TRISC6 `Vb ~T0 @X0 1 e@1086 ]
+[; ;FT62FCCX.h: 694: volatile bit TRISC6 @ ((unsigned)&TRISC*8)+6;
+"695
+[v _TRISC7 `Vb ~T0 @X0 1 e@1087 ]
+[; ;FT62FCCX.h: 695: volatile bit TRISC7 @ ((unsigned)&TRISC*8)+7;
+"711
+[v _TRISCbits `VS62 ~T0 @X0 1 e@135 ]
+[; ;FT62FCCX.h: 697: volatile union {
+[; ;FT62FCCX.h: 698: struct {
+[; ;FT62FCCX.h: 699: unsigned TRISC : 8;
+[; ;FT62FCCX.h: 700: };
+[; ;FT62FCCX.h: 701: struct {
+[; ;FT62FCCX.h: 702: unsigned TRISC0 : 1;
+[; ;FT62FCCX.h: 703: unsigned TRISC1 : 1;
+[; ;FT62FCCX.h: 704: unsigned TRISC2 : 1;
+[; ;FT62FCCX.h: 705: unsigned TRISC3 : 1;
+[; ;FT62FCCX.h: 706: unsigned TRISC4 : 1;
+[; ;FT62FCCX.h: 707: unsigned TRISC5 : 1;
+[; ;FT62FCCX.h: 708: unsigned TRISC6 : 1;
+[; ;FT62FCCX.h: 709: unsigned TRISC7 : 1;
+[; ;FT62FCCX.h: 710: };
+[; ;FT62FCCX.h: 711: } TRISCbits @ 0x087;
+"715
+[v _TRISD `Vuc ~T0 @X0 1 e@136 ]
+[; ;FT62FCCX.h: 715: volatile unsigned char TRISD @ 0x088;
+"717
+[v _TRISD0 `Vb ~T0 @X0 1 e@1088 ]
+[; ;FT62FCCX.h: 717: volatile bit TRISD0 @ ((unsigned)&TRISD*8)+0;
+"718
+[v _TRISD1 `Vb ~T0 @X0 1 e@1089 ]
+[; ;FT62FCCX.h: 718: volatile bit TRISD1 @ ((unsigned)&TRISD*8)+1;
+"719
+[v _TRISD2 `Vb ~T0 @X0 1 e@1090 ]
+[; ;FT62FCCX.h: 719: volatile bit TRISD2 @ ((unsigned)&TRISD*8)+2;
+"720
+[v _TRISD3 `Vb ~T0 @X0 1 e@1091 ]
+[; ;FT62FCCX.h: 720: volatile bit TRISD3 @ ((unsigned)&TRISD*8)+3;
+"721
+[v _TRISD4 `Vb ~T0 @X0 1 e@1092 ]
+[; ;FT62FCCX.h: 721: volatile bit TRISD4 @ ((unsigned)&TRISD*8)+4;
+"722
+[v _TRISD5 `Vb ~T0 @X0 1 e@1093 ]
+[; ;FT62FCCX.h: 722: volatile bit TRISD5 @ ((unsigned)&TRISD*8)+5;
+"736
+[v _TRISDbits `VS65 ~T0 @X0 1 e@136 ]
+[; ;FT62FCCX.h: 724: volatile union {
+[; ;FT62FCCX.h: 725: struct {
+[; ;FT62FCCX.h: 726: unsigned TRISD : 6;
+[; ;FT62FCCX.h: 727: };
+[; ;FT62FCCX.h: 728: struct {
+[; ;FT62FCCX.h: 729: unsigned TRISD0 : 1;
+[; ;FT62FCCX.h: 730: unsigned TRISD1 : 1;
+[; ;FT62FCCX.h: 731: unsigned TRISD2 : 1;
+[; ;FT62FCCX.h: 732: unsigned TRISD3 : 1;
+[; ;FT62FCCX.h: 733: unsigned TRISD4 : 1;
+[; ;FT62FCCX.h: 734: unsigned TRISD5 : 1;
+[; ;FT62FCCX.h: 735: };
+[; ;FT62FCCX.h: 736: } TRISDbits @ 0x088;
+"741
+[v _PIE2 `Vuc ~T0 @X0 1 e@137 ]
+[; ;FT62FCCX.h: 741: volatile unsigned char PIE2 @ 0x089;
+"743
+[v _C0IE `Vb ~T0 @X0 1 e@1096 ]
+[; ;FT62FCCX.h: 743: volatile bit C0IE @ ((unsigned)&PIE2*8)+0;
+"744
+[v _C1IE `Vb ~T0 @X0 1 e@1097 ]
+[; ;FT62FCCX.h: 744: volatile bit C1IE @ ((unsigned)&PIE2*8)+1;
+"745
+[v _T3IE `Vb ~T0 @X0 1 e@1098 ]
+[; ;FT62FCCX.h: 745: volatile bit T3IE @ ((unsigned)&PIE2*8)+2;
+"753
+[v _PIE2bits `VS68 ~T0 @X0 1 e@137 ]
+[; ;FT62FCCX.h: 747: volatile union {
+[; ;FT62FCCX.h: 748: struct {
+[; ;FT62FCCX.h: 749: unsigned C0IE : 1;
+[; ;FT62FCCX.h: 750: unsigned C1IE : 1;
+[; ;FT62FCCX.h: 751: unsigned T3IE : 1;
+[; ;FT62FCCX.h: 752: };
+[; ;FT62FCCX.h: 753: } PIE2bits @ 0x089;
+"758
+[v _PIE1 `Vuc ~T0 @X0 1 e@140 ]
+[; ;FT62FCCX.h: 758: volatile unsigned char PIE1 @ 0x08C;
+"760
+[v _ADCIE `Vb ~T0 @X0 1 e@1120 ]
+[; ;FT62FCCX.h: 760: volatile bit ADCIE @ ((unsigned)&PIE1*8)+0;
+"761
+[v _TMR2IE `Vb ~T0 @X0 1 e@1121 ]
+[; ;FT62FCCX.h: 761: volatile bit TMR2IE @ ((unsigned)&PIE1*8)+1;
+"762
+[v _OSFIE `Vb ~T0 @X0 1 e@1122 ]
+[; ;FT62FCCX.h: 762: volatile bit OSFIE @ ((unsigned)&PIE1*8)+2;
+"763
+[v _TMR1IE `Vb ~T0 @X0 1 e@1123 ]
+[; ;FT62FCCX.h: 763: volatile bit TMR1IE @ ((unsigned)&PIE1*8)+3;
+"764
+[v _ACMPIE `Vb ~T0 @X0 1 e@1124 ]
+[; ;FT62FCCX.h: 764: volatile bit ACMPIE @ ((unsigned)&PIE1*8)+4;
+"765
+[v _LVDIE `Vb ~T0 @X0 1 e@1125 ]
+[; ;FT62FCCX.h: 765: volatile bit LVDIE @ ((unsigned)&PIE1*8)+5;
+"766
+[v _CKMIE `Vb ~T0 @X0 1 e@1126 ]
+[; ;FT62FCCX.h: 766: volatile bit CKMIE @ ((unsigned)&PIE1*8)+6;
+"767
+[v _EEIE `Vb ~T0 @X0 1 e@1127 ]
+[; ;FT62FCCX.h: 767: volatile bit EEIE @ ((unsigned)&PIE1*8)+7;
+"780
+[v _PIE1bits `VS70 ~T0 @X0 1 e@140 ]
+[; ;FT62FCCX.h: 769: volatile union {
+[; ;FT62FCCX.h: 770: struct {
+[; ;FT62FCCX.h: 771: unsigned ADCIE : 1;
+[; ;FT62FCCX.h: 772: unsigned TMR2IE : 1;
+[; ;FT62FCCX.h: 773: unsigned OSFIE : 1;
+[; ;FT62FCCX.h: 774: unsigned TMR1IE : 1;
+[; ;FT62FCCX.h: 775: unsigned ACMPIE : 1;
+[; ;FT62FCCX.h: 776: unsigned LVDIE : 1;
+[; ;FT62FCCX.h: 777: unsigned CKMIE : 1;
+[; ;FT62FCCX.h: 778: unsigned EEIE : 1;
+[; ;FT62FCCX.h: 779: };
+[; ;FT62FCCX.h: 780: } PIE1bits @ 0x08C;
+"784
+[v _P1AUX `Vuc ~T0 @X0 1 e@141 ]
+[; ;FT62FCCX.h: 784: volatile unsigned char P1AUX @ 0x08D;
+"786
+[v _P1DF2 `Vb ~T0 @X0 1 e@1128 ]
+[; ;FT62FCCX.h: 786: volatile bit P1DF2 @ ((unsigned)&P1AUX*8)+0;
+"787
+[v _P1DF2E `Vb ~T0 @X0 1 e@1129 ]
+[; ;FT62FCCX.h: 787: volatile bit P1DF2E @ ((unsigned)&P1AUX*8)+1;
+"788
+[v _P1CF2 `Vb ~T0 @X0 1 e@1130 ]
+[; ;FT62FCCX.h: 788: volatile bit P1CF2 @ ((unsigned)&P1AUX*8)+2;
+"789
+[v _P1CF2E `Vb ~T0 @X0 1 e@1131 ]
+[; ;FT62FCCX.h: 789: volatile bit P1CF2E @ ((unsigned)&P1AUX*8)+3;
+"790
+[v _P1B2SS0 `Vb ~T0 @X0 1 e@1132 ]
+[; ;FT62FCCX.h: 790: volatile bit P1B2SS0 @ ((unsigned)&P1AUX*8)+4;
+"791
+[v _P1B2SS1 `Vb ~T0 @X0 1 e@1133 ]
+[; ;FT62FCCX.h: 791: volatile bit P1B2SS1 @ ((unsigned)&P1AUX*8)+5;
+"792
+[v _P1BKM `Vb ~T0 @X0 1 e@1135 ]
+[; ;FT62FCCX.h: 792: volatile bit P1BKM @ ((unsigned)&P1AUX*8)+7;
+"805
+[v _P1AUXbits `VS72 ~T0 @X0 1 e@141 ]
+[; ;FT62FCCX.h: 794: volatile union {
+[; ;FT62FCCX.h: 795: struct {
+[; ;FT62FCCX.h: 796: unsigned P1DF2 : 1;
+[; ;FT62FCCX.h: 797: unsigned P1DF2E : 1;
+[; ;FT62FCCX.h: 798: unsigned P1CF2 : 1;
+[; ;FT62FCCX.h: 799: unsigned P1CF2E : 1;
+[; ;FT62FCCX.h: 800: unsigned P1B2SS0 : 1;
+[; ;FT62FCCX.h: 801: unsigned P1B2SS1 : 1;
+[; ;FT62FCCX.h: 802: unsigned : 1;
+[; ;FT62FCCX.h: 803: unsigned P1BKM : 1;
+[; ;FT62FCCX.h: 804: };
+[; ;FT62FCCX.h: 805: } P1AUXbits @ 0x08D;
+"809
+[v _PCON `Vuc ~T0 @X0 1 e@142 ]
+[; ;FT62FCCX.h: 809: volatile unsigned char PCON @ 0x08E;
+"811
+[v _nBOR `Vb ~T0 @X0 1 e@1136 ]
+[; ;FT62FCCX.h: 811: volatile bit nBOR @ ((unsigned)&PCON*8)+0;
+"812
+[v _nPOR `Vb ~T0 @X0 1 e@1137 ]
+[; ;FT62FCCX.h: 812: volatile bit nPOR @ ((unsigned)&PCON*8)+1;
+"813
+[v _LVDW `Vb ~T0 @X0 1 e@1138 ]
+[; ;FT62FCCX.h: 813: volatile bit LVDW @ ((unsigned)&PCON*8)+2;
+"814
+[v _LVDEN `Vb ~T0 @X0 1 e@1139 ]
+[; ;FT62FCCX.h: 814: volatile bit LVDEN @ ((unsigned)&PCON*8)+3;
+"815
+[v _LVDL0 `Vb ~T0 @X0 1 e@1140 ]
+[; ;FT62FCCX.h: 815: volatile bit LVDL0 @ ((unsigned)&PCON*8)+4;
+"816
+[v _LVDL1 `Vb ~T0 @X0 1 e@1141 ]
+[; ;FT62FCCX.h: 816: volatile bit LVDL1 @ ((unsigned)&PCON*8)+5;
+"817
+[v _LVDL2 `Vb ~T0 @X0 1 e@1142 ]
+[; ;FT62FCCX.h: 817: volatile bit LVDL2 @ ((unsigned)&PCON*8)+6;
+"818
+[v _LVDL3 `Vb ~T0 @X0 1 e@1143 ]
+[; ;FT62FCCX.h: 818: volatile bit LVDL3 @ ((unsigned)&PCON*8)+7;
+"836
+[v _PCONbits `VS74 ~T0 @X0 1 e@142 ]
+[; ;FT62FCCX.h: 820: volatile union {
+[; ;FT62FCCX.h: 821: struct {
+[; ;FT62FCCX.h: 822: unsigned nBOR : 1;
+[; ;FT62FCCX.h: 823: unsigned nPOR : 1;
+[; ;FT62FCCX.h: 824: unsigned LVDW : 1;
+[; ;FT62FCCX.h: 825: unsigned LVDEN : 1;
+[; ;FT62FCCX.h: 826: unsigned LVDL : 4;
+[; ;FT62FCCX.h: 828: };
+[; ;FT62FCCX.h: 829: struct {
+[; ;FT62FCCX.h: 830: unsigned : 4;
+[; ;FT62FCCX.h: 831: unsigned LVDL0 : 1;
+[; ;FT62FCCX.h: 832: unsigned LVDL1 : 1;
+[; ;FT62FCCX.h: 833: unsigned LVDL2 : 1;
+[; ;FT62FCCX.h: 834: unsigned LVDL3 : 1;
+[; ;FT62FCCX.h: 835: };
+[; ;FT62FCCX.h: 836: } PCONbits @ 0x08E;
+"840
+[v _OSCCON `Vuc ~T0 @X0 1 e@143 ]
+[; ;FT62FCCX.h: 840: volatile unsigned char OSCCON @ 0x08F;
+"842
+[v _SCS `Vb ~T0 @X0 1 e@1144 ]
+[; ;FT62FCCX.h: 842: volatile bit SCS @ ((unsigned)&OSCCON*8)+0;
+"843
+[v _LTS `Vb ~T0 @X0 1 e@1145 ]
+[; ;FT62FCCX.h: 843: volatile bit LTS @ ((unsigned)&OSCCON*8)+1;
+"844
+[v _HTS `Vb ~T0 @X0 1 e@1146 ]
+[; ;FT62FCCX.h: 844: volatile bit HTS @ ((unsigned)&OSCCON*8)+2;
+"845
+[v _OSTS `Vb ~T0 @X0 1 e@1147 ]
+[; ;FT62FCCX.h: 845: volatile bit OSTS @ ((unsigned)&OSCCON*8)+3;
+"846
+[v _IRCF0 `Vb ~T0 @X0 1 e@1148 ]
+[; ;FT62FCCX.h: 846: volatile bit IRCF0 @ ((unsigned)&OSCCON*8)+4;
+"847
+[v _IRCF1 `Vb ~T0 @X0 1 e@1149 ]
+[; ;FT62FCCX.h: 847: volatile bit IRCF1 @ ((unsigned)&OSCCON*8)+5;
+"848
+[v _IRCF2 `Vb ~T0 @X0 1 e@1150 ]
+[; ;FT62FCCX.h: 848: volatile bit IRCF2 @ ((unsigned)&OSCCON*8)+6;
+"849
+[v _LFMOD `Vb ~T0 @X0 1 e@1151 ]
+[; ;FT62FCCX.h: 849: volatile bit LFMOD @ ((unsigned)&OSCCON*8)+7;
+"866
+[v _OSCCONbits `VS77 ~T0 @X0 1 e@143 ]
+[; ;FT62FCCX.h: 851: volatile union {
+[; ;FT62FCCX.h: 852: struct {
+[; ;FT62FCCX.h: 853: unsigned SCS : 1;
+[; ;FT62FCCX.h: 854: unsigned LTS : 1;
+[; ;FT62FCCX.h: 855: unsigned HTS : 1;
+[; ;FT62FCCX.h: 856: unsigned OSTS : 1;
+[; ;FT62FCCX.h: 857: unsigned IRCF : 3;
+[; ;FT62FCCX.h: 858: unsigned LFMOD : 1;
+[; ;FT62FCCX.h: 859: };
+[; ;FT62FCCX.h: 860: struct {
+[; ;FT62FCCX.h: 861: unsigned : 4;
+[; ;FT62FCCX.h: 862: unsigned IRCF0 : 1;
+[; ;FT62FCCX.h: 863: unsigned IRCF1 : 1;
+[; ;FT62FCCX.h: 864: unsigned IRCF2 : 1;
+[; ;FT62FCCX.h: 865: };
+[; ;FT62FCCX.h: 866: } OSCCONbits @ 0x08F;
+"870
+[v _UR1DATL `Vuc ~T0 @X0 1 e@144 ]
+[; ;FT62FCCX.h: 870: volatile unsigned char UR1DATL @ 0x090;
+"874
+[v _UR1DATH `Vuc ~T0 @X0 1 e@145 ]
+[; ;FT62FCCX.h: 874: volatile unsigned char UR1DATH @ 0x091;
+"877
+[v _UR1CR1 `Vuc ~T0 @X0 1 e@146 ]
+[; ;FT62FCCX.h: 877: volatile unsigned char UR1CR1 @ 0x092;
+"879
+[v _UR1EN `Vb ~T0 @X0 1 e@1168 ]
+[; ;FT62FCCX.h: 879: volatile bit UR1EN @ ((unsigned)&UR1CR1*8)+0;
+"880
+[v _UR1TXEN `Vb ~T0 @X0 1 e@1169 ]
+[; ;FT62FCCX.h: 880: volatile bit UR1TXEN @ ((unsigned)&UR1CR1*8)+1;
+"881
+[v _UR1RXEN `Vb ~T0 @X0 1 e@1170 ]
+[; ;FT62FCCX.h: 881: volatile bit UR1RXEN @ ((unsigned)&UR1CR1*8)+2;
+"882
+[v _UR1PCEN `Vb ~T0 @X0 1 e@1171 ]
+[; ;FT62FCCX.h: 882: volatile bit UR1PCEN @ ((unsigned)&UR1CR1*8)+3;
+"883
+[v _UR1EVEN `Vb ~T0 @X0 1 e@1172 ]
+[; ;FT62FCCX.h: 883: volatile bit UR1EVEN @ ((unsigned)&UR1CR1*8)+4;
+"884
+[v _UR1MODE `Vb ~T0 @X0 1 e@1173 ]
+[; ;FT62FCCX.h: 884: volatile bit UR1MODE @ ((unsigned)&UR1CR1*8)+5;
+"885
+[v _UR1STOP `Vb ~T0 @X0 1 e@1174 ]
+[; ;FT62FCCX.h: 885: volatile bit UR1STOP @ ((unsigned)&UR1CR1*8)+6;
+"886
+[v _UR1HDSEL `Vb ~T0 @X0 1 e@1175 ]
+[; ;FT62FCCX.h: 886: volatile bit UR1HDSEL @ ((unsigned)&UR1CR1*8)+7;
+"899
+[v _UR1CR1bits `VS80 ~T0 @X0 1 e@146 ]
+[; ;FT62FCCX.h: 888: volatile union {
+[; ;FT62FCCX.h: 889: struct {
+[; ;FT62FCCX.h: 890: unsigned UR1EN : 1;
+[; ;FT62FCCX.h: 891: unsigned UR1TXEN : 1;
+[; ;FT62FCCX.h: 892: unsigned UR1RXEN : 1;
+[; ;FT62FCCX.h: 893: unsigned UR1PCEN : 1;
+[; ;FT62FCCX.h: 894: unsigned UR1EVEN : 1;
+[; ;FT62FCCX.h: 895: unsigned UR1MODE : 1;
+[; ;FT62FCCX.h: 896: unsigned UR1STOP : 1;
+[; ;FT62FCCX.h: 897: unsigned UR1HDSEL : 1;
+[; ;FT62FCCX.h: 898: };
+[; ;FT62FCCX.h: 899: } UR1CR1bits @ 0x092;
+"903
+[v _UR1CR2 `Vuc ~T0 @X0 1 e@147 ]
+[; ;FT62FCCX.h: 903: volatile unsigned char UR1CR2 @ 0x093;
+"905
+[v _UR1TXEIE `Vb ~T0 @X0 1 e@1176 ]
+[; ;FT62FCCX.h: 905: volatile bit UR1TXEIE @ ((unsigned)&UR1CR2*8)+0;
+"906
+[v _UR1RXNEIE `Vb ~T0 @X0 1 e@1177 ]
+[; ;FT62FCCX.h: 906: volatile bit UR1RXNEIE @ ((unsigned)&UR1CR2*8)+1;
+"907
+[v _UR1ERRIE `Vb ~T0 @X0 1 e@1178 ]
+[; ;FT62FCCX.h: 907: volatile bit UR1ERRIE @ ((unsigned)&UR1CR2*8)+2;
+"908
+[v _UR1BRRH0 `Vb ~T0 @X0 1 e@1180 ]
+[; ;FT62FCCX.h: 908: volatile bit UR1BRRH0 @ ((unsigned)&UR1CR2*8)+4;
+"909
+[v _UR1BRRH1 `Vb ~T0 @X0 1 e@1181 ]
+[; ;FT62FCCX.h: 909: volatile bit UR1BRRH1 @ ((unsigned)&UR1CR2*8)+5;
+"910
+[v _UR1BRRH2 `Vb ~T0 @X0 1 e@1182 ]
+[; ;FT62FCCX.h: 910: volatile bit UR1BRRH2 @ ((unsigned)&UR1CR2*8)+6;
+"911
+[v _UR1BRRH3 `Vb ~T0 @X0 1 e@1183 ]
+[; ;FT62FCCX.h: 911: volatile bit UR1BRRH3 @ ((unsigned)&UR1CR2*8)+7;
+"928
+[v _UR1CR2bits `VS82 ~T0 @X0 1 e@147 ]
+[; ;FT62FCCX.h: 913: volatile union {
+[; ;FT62FCCX.h: 914: struct {
+[; ;FT62FCCX.h: 915: unsigned : 4;
+[; ;FT62FCCX.h: 916: unsigned UR1BRRH : 4;
+[; ;FT62FCCX.h: 917: };
+[; ;FT62FCCX.h: 918: struct {
+[; ;FT62FCCX.h: 919: unsigned UR1TXEIE : 1;
+[; ;FT62FCCX.h: 920: unsigned UR1RXNEIE : 1;
+[; ;FT62FCCX.h: 921: unsigned UR1ERRIE : 1;
+[; ;FT62FCCX.h: 922: unsigned : 1;
+[; ;FT62FCCX.h: 923: unsigned UR1BRRH0 : 1;
+[; ;FT62FCCX.h: 924: unsigned UR1BRRH1 : 1;
+[; ;FT62FCCX.h: 925: unsigned UR1BRRH2 : 1;
+[; ;FT62FCCX.h: 926: unsigned UR1BRRH3 : 1;
+[; ;FT62FCCX.h: 927: };
+[; ;FT62FCCX.h: 928: } UR1CR2bits @ 0x093;
+"933
+[v _UR1BRRL `Vuc ~T0 @X0 1 e@148 ]
+[; ;FT62FCCX.h: 933: volatile unsigned char UR1BRRL @ 0x094;
+"937
+[v _UR1STAT `Vuc ~T0 @X0 1 e@149 ]
+[; ;FT62FCCX.h: 937: volatile unsigned char UR1STAT @ 0x095;
+"939
+[v _UR1TXEF `Vb ~T0 @X0 1 e@1192 ]
+[; ;FT62FCCX.h: 939: volatile bit UR1TXEF @ ((unsigned)&UR1STAT*8)+0;
+"940
+[v _UR1RXNEF `Vb ~T0 @X0 1 e@1193 ]
+[; ;FT62FCCX.h: 940: volatile bit UR1RXNEF @ ((unsigned)&UR1STAT*8)+1;
+"941
+[v _UR1FEF `Vb ~T0 @X0 1 e@1194 ]
+[; ;FT62FCCX.h: 941: volatile bit UR1FEF @ ((unsigned)&UR1STAT*8)+2;
+"942
+[v _UR1RXFULL `Vb ~T0 @X0 1 e@1195 ]
+[; ;FT62FCCX.h: 942: volatile bit UR1RXFULL @ ((unsigned)&UR1STAT*8)+3;
+"943
+[v _UR1PEF `Vb ~T0 @X0 1 e@1196 ]
+[; ;FT62FCCX.h: 943: volatile bit UR1PEF @ ((unsigned)&UR1STAT*8)+4;
+"944
+[v _UR1OVF `Vb ~T0 @X0 1 e@1197 ]
+[; ;FT62FCCX.h: 944: volatile bit UR1OVF @ ((unsigned)&UR1STAT*8)+5;
+"945
+[v _UR1TXBSY `Vb ~T0 @X0 1 e@1198 ]
+[; ;FT62FCCX.h: 945: volatile bit UR1TXBSY @ ((unsigned)&UR1STAT*8)+6;
+"957
+[v _UR1STATbits `VS85 ~T0 @X0 1 e@149 ]
+[; ;FT62FCCX.h: 947: volatile union {
+[; ;FT62FCCX.h: 948: struct {
+[; ;FT62FCCX.h: 949: unsigned UR1TXEF : 1;
+[; ;FT62FCCX.h: 950: unsigned UR1RXNEF : 1;
+[; ;FT62FCCX.h: 951: unsigned UR1FEF : 1;
+[; ;FT62FCCX.h: 952: unsigned UR1RXFULL : 1;
+[; ;FT62FCCX.h: 953: unsigned UR1PEF : 1;
+[; ;FT62FCCX.h: 954: unsigned UR1OVF : 1;
+[; ;FT62FCCX.h: 955: unsigned UR1TXBSY : 1;
+[; ;FT62FCCX.h: 956: };
+[; ;FT62FCCX.h: 957: } UR1STATbits @ 0x095;
+"962
+[v _OP0CR0 `Vuc ~T0 @X0 1 e@150 ]
+[; ;FT62FCCX.h: 962: volatile unsigned char OP0CR0 @ 0x096;
+"964
+[v _OP0ON `Vb ~T0 @X0 1 e@1200 ]
+[; ;FT62FCCX.h: 964: volatile bit OP0ON @ ((unsigned)&OP0CR0*8)+0;
+"965
+[v _OP0FR0 `Vb ~T0 @X0 1 e@1201 ]
+[; ;FT62FCCX.h: 965: volatile bit OP0FR0 @ ((unsigned)&OP0CR0*8)+1;
+"966
+[v _OP0FR1 `Vb ~T0 @X0 1 e@1202 ]
+[; ;FT62FCCX.h: 966: volatile bit OP0FR1 @ ((unsigned)&OP0CR0*8)+2;
+"967
+[v _OP0FR2 `Vb ~T0 @X0 1 e@1203 ]
+[; ;FT62FCCX.h: 967: volatile bit OP0FR2 @ ((unsigned)&OP0CR0*8)+3;
+"968
+[v _OP0NSEL0 `Vb ~T0 @X0 1 e@1204 ]
+[; ;FT62FCCX.h: 968: volatile bit OP0NSEL0 @ ((unsigned)&OP0CR0*8)+4;
+"969
+[v _OP0NSEL1 `Vb ~T0 @X0 1 e@1205 ]
+[; ;FT62FCCX.h: 969: volatile bit OP0NSEL1 @ ((unsigned)&OP0CR0*8)+5;
+"970
+[v _OP0PSEL `Vb ~T0 @X0 1 e@1206 ]
+[; ;FT62FCCX.h: 970: volatile bit OP0PSEL @ ((unsigned)&OP0CR0*8)+6;
+"971
+[v _OP0OUT `Vb ~T0 @X0 1 e@1207 ]
+[; ;FT62FCCX.h: 971: volatile bit OP0OUT @ ((unsigned)&OP0CR0*8)+7;
+"990
+[v _OP0CR0bits `VS87 ~T0 @X0 1 e@150 ]
+[; ;FT62FCCX.h: 974: volatile union {
+[; ;FT62FCCX.h: 975: struct {
+[; ;FT62FCCX.h: 976: unsigned OP0ON : 1;
+[; ;FT62FCCX.h: 977: unsigned OP0FR0 : 1;
+[; ;FT62FCCX.h: 978: unsigned OP0FR1 : 1;
+[; ;FT62FCCX.h: 979: unsigned OP0FR2 : 1;
+[; ;FT62FCCX.h: 980: unsigned OP0NSEL0 : 1;
+[; ;FT62FCCX.h: 981: unsigned OP0NSEL1 : 1;
+[; ;FT62FCCX.h: 982: unsigned OP0PSEL : 1;
+[; ;FT62FCCX.h: 983: unsigned OP0OUT : 1;
+[; ;FT62FCCX.h: 984: };
+[; ;FT62FCCX.h: 985: struct {
+[; ;FT62FCCX.h: 986: unsigned : 1;
+[; ;FT62FCCX.h: 987: unsigned OP0FR : 3;
+[; ;FT62FCCX.h: 988: unsigned OP0NSEL : 2;
+[; ;FT62FCCX.h: 989: };
+[; ;FT62FCCX.h: 990: } OP0CR0bits @ 0x096;
+"994
+[v _OP0CR1 `Vuc ~T0 @X0 1 e@151 ]
+[; ;FT62FCCX.h: 994: volatile unsigned char OP0CR1 @ 0x097;
+"996
+[v _OPTOIO `Vb ~T0 @X0 1 e@1208 ]
+[; ;FT62FCCX.h: 996: volatile bit OPTOIO @ ((unsigned)&OP0CR1*8)+0;
+"997
+[v _OPTODIG `Vb ~T0 @X0 1 e@1209 ]
+[; ;FT62FCCX.h: 997: volatile bit OPTODIG @ ((unsigned)&OP0CR1*8)+1;
+"998
+[v _OP0FCAPE `Vb ~T0 @X0 1 e@1211 ]
+[; ;FT62FCCX.h: 998: volatile bit OP0FCAPE @ ((unsigned)&OP0CR1*8)+3;
+"999
+[v _IPINSW `Vb ~T0 @X0 1 e@1212 ]
+[; ;FT62FCCX.h: 999: volatile bit IPINSW @ ((unsigned)&OP0CR1*8)+4;
+"1000
+[v _OPINSW `Vb ~T0 @X0 1 e@1213 ]
+[; ;FT62FCCX.h: 1000: volatile bit OPINSW @ ((unsigned)&OP0CR1*8)+5;
+"1011
+[v _OP0CR1bits `VS90 ~T0 @X0 1 e@151 ]
+[; ;FT62FCCX.h: 1002: volatile union {
+[; ;FT62FCCX.h: 1003: struct {
+[; ;FT62FCCX.h: 1004: unsigned OPTOIO : 1;
+[; ;FT62FCCX.h: 1005: unsigned OPTODIG : 1;
+[; ;FT62FCCX.h: 1006: unsigned : 1;
+[; ;FT62FCCX.h: 1007: unsigned OP0FCAPE : 1;
+[; ;FT62FCCX.h: 1008: unsigned IPINSW : 1;
+[; ;FT62FCCX.h: 1009: unsigned OPINSW : 1;
+[; ;FT62FCCX.h: 1010: };
+[; ;FT62FCCX.h: 1011: } OP0CR1bits @ 0x097;
+"1015
+[v _IOCA `Vuc ~T0 @X0 1 e@152 ]
+[; ;FT62FCCX.h: 1015: volatile unsigned char IOCA @ 0x098;
+"1017
+[v _IOCA0 `Vb ~T0 @X0 1 e@1216 ]
+[; ;FT62FCCX.h: 1017: volatile bit IOCA0 @ ((unsigned)&IOCA*8)+0;
+"1018
+[v _IOCA1 `Vb ~T0 @X0 1 e@1217 ]
+[; ;FT62FCCX.h: 1018: volatile bit IOCA1 @ ((unsigned)&IOCA*8)+1;
+"1019
+[v _IOCA2 `Vb ~T0 @X0 1 e@1218 ]
+[; ;FT62FCCX.h: 1019: volatile bit IOCA2 @ ((unsigned)&IOCA*8)+2;
+"1020
+[v _IOCA3 `Vb ~T0 @X0 1 e@1219 ]
+[; ;FT62FCCX.h: 1020: volatile bit IOCA3 @ ((unsigned)&IOCA*8)+3;
+"1021
+[v _IOCA4 `Vb ~T0 @X0 1 e@1220 ]
+[; ;FT62FCCX.h: 1021: volatile bit IOCA4 @ ((unsigned)&IOCA*8)+4;
+"1022
+[v _IOCA5 `Vb ~T0 @X0 1 e@1221 ]
+[; ;FT62FCCX.h: 1022: volatile bit IOCA5 @ ((unsigned)&IOCA*8)+5;
+"1023
+[v _IOCA6 `Vb ~T0 @X0 1 e@1222 ]
+[; ;FT62FCCX.h: 1023: volatile bit IOCA6 @ ((unsigned)&IOCA*8)+6;
+"1024
+[v _IOCA7 `Vb ~T0 @X0 1 e@1223 ]
+[; ;FT62FCCX.h: 1024: volatile bit IOCA7 @ ((unsigned)&IOCA*8)+7;
+"1040
+[v _IOCAbits `VS92 ~T0 @X0 1 e@152 ]
+[; ;FT62FCCX.h: 1026: volatile union {
+[; ;FT62FCCX.h: 1027: struct {
+[; ;FT62FCCX.h: 1028: unsigned IOCA0 : 1;
+[; ;FT62FCCX.h: 1029: unsigned IOCA1 : 1;
+[; ;FT62FCCX.h: 1030: unsigned IOCA2 : 1;
+[; ;FT62FCCX.h: 1031: unsigned IOCA3 : 1;
+[; ;FT62FCCX.h: 1032: unsigned IOCA4 : 1;
+[; ;FT62FCCX.h: 1033: unsigned IOCA5 : 1;
+[; ;FT62FCCX.h: 1034: unsigned IOCA6 : 1;
+[; ;FT62FCCX.h: 1035: unsigned IOCA7 : 1;
+[; ;FT62FCCX.h: 1036: };
+[; ;FT62FCCX.h: 1037: struct {
+[; ;FT62FCCX.h: 1038: unsigned IOCA : 8;
+[; ;FT62FCCX.h: 1039: };
+[; ;FT62FCCX.h: 1040: } IOCAbits @ 0x098;
+"1044
+[v _WDTCON `Vuc ~T0 @X0 1 e@153 ]
+[; ;FT62FCCX.h: 1044: volatile unsigned char WDTCON @ 0x099;
+"1046
+[v _SWDTEN `Vb ~T0 @X0 1 e@1224 ]
+[; ;FT62FCCX.h: 1046: volatile bit SWDTEN @ ((unsigned)&WDTCON*8)+0;
+"1047
+[v _WDTPS0 `Vb ~T0 @X0 1 e@1225 ]
+[; ;FT62FCCX.h: 1047: volatile bit WDTPS0 @ ((unsigned)&WDTCON*8)+1;
+"1048
+[v _WDTPS1 `Vb ~T0 @X0 1 e@1226 ]
+[; ;FT62FCCX.h: 1048: volatile bit WDTPS1 @ ((unsigned)&WDTCON*8)+2;
+"1049
+[v _WDTPS2 `Vb ~T0 @X0 1 e@1227 ]
+[; ;FT62FCCX.h: 1049: volatile bit WDTPS2 @ ((unsigned)&WDTCON*8)+3;
+"1050
+[v _WDTPS3 `Vb ~T0 @X0 1 e@1228 ]
+[; ;FT62FCCX.h: 1050: volatile bit WDTPS3 @ ((unsigned)&WDTCON*8)+4;
+"1051
+[v _WCKSRC0 `Vb ~T0 @X0 1 e@1229 ]
+[; ;FT62FCCX.h: 1051: volatile bit WCKSRC0 @ ((unsigned)&WDTCON*8)+5;
+"1052
+[v _WCKSRC1 `Vb ~T0 @X0 1 e@1230 ]
+[; ;FT62FCCX.h: 1052: volatile bit WCKSRC1 @ ((unsigned)&WDTCON*8)+6;
+"1069
+[v _WDTCONbits `VS95 ~T0 @X0 1 e@153 ]
+[; ;FT62FCCX.h: 1054: volatile union {
+[; ;FT62FCCX.h: 1055: struct {
+[; ;FT62FCCX.h: 1056: unsigned : 1;
+[; ;FT62FCCX.h: 1057: unsigned WDTPS : 4;
+[; ;FT62FCCX.h: 1058: unsigned WCKSRC : 2;
+[; ;FT62FCCX.h: 1059: };
+[; ;FT62FCCX.h: 1060: struct {
+[; ;FT62FCCX.h: 1061: unsigned SWDTEN : 1;
+[; ;FT62FCCX.h: 1062: unsigned WDTPS0 : 1;
+[; ;FT62FCCX.h: 1063: unsigned WDTPS1 : 1;
+[; ;FT62FCCX.h: 1064: unsigned WDTPS2 : 1;
+[; ;FT62FCCX.h: 1065: unsigned WDTPS3 : 1;
+[; ;FT62FCCX.h: 1066: unsigned WCKSRC0 : 1;
+[; ;FT62FCCX.h: 1067: unsigned WCKSRC1 : 1;
+[; ;FT62FCCX.h: 1068: };
+[; ;FT62FCCX.h: 1069: } WDTCONbits @ 0x099;
+"1073
+[v _EEDAT `Vuc ~T0 @X0 1 e@154 ]
+[; ;FT62FCCX.h: 1073: volatile unsigned char EEDAT @ 0x09A;
+"1077
+[v _EEADR `Vuc ~T0 @X0 1 e@155 ]
+[; ;FT62FCCX.h: 1077: volatile unsigned char EEADR @ 0x09B;
+"1082
+[v _EECON1 `Vuc ~T0 @X0 1 e@156 ]
+[; ;FT62FCCX.h: 1082: volatile unsigned char EECON1 @ 0x09C;
+"1084
+[v _RD `Vb ~T0 @X0 1 e@1248 ]
+[; ;FT62FCCX.h: 1084: volatile bit RD @ ((unsigned)&EECON1*8)+0;
+"1085
+[v _PONLY `Vb ~T0 @X0 1 e@1249 ]
+[; ;FT62FCCX.h: 1085: volatile bit PONLY @ ((unsigned)&EECON1*8)+1;
+"1086
+[v _WREN1 `Vb ~T0 @X0 1 e@1250 ]
+[; ;FT62FCCX.h: 1086: volatile bit WREN1 @ ((unsigned)&EECON1*8)+2;
+"1087
+[v _WRERR `Vb ~T0 @X0 1 e@1251 ]
+[; ;FT62FCCX.h: 1087: volatile bit WRERR @ ((unsigned)&EECON1*8)+3;
+"1088
+[v _WREN2 `Vb ~T0 @X0 1 e@1252 ]
+[; ;FT62FCCX.h: 1088: volatile bit WREN2 @ ((unsigned)&EECON1*8)+4;
+"1089
+[v _WREN3 `Vb ~T0 @X0 1 e@1253 ]
+[; ;FT62FCCX.h: 1089: volatile bit WREN3 @ ((unsigned)&EECON1*8)+5;
+"1100
+[v _EECON1bits `VS98 ~T0 @X0 1 e@156 ]
+[; ;FT62FCCX.h: 1091: volatile union {
+[; ;FT62FCCX.h: 1092: struct {
+[; ;FT62FCCX.h: 1093: unsigned RD : 1;
+[; ;FT62FCCX.h: 1094: unsigned PONLY : 1;
+[; ;FT62FCCX.h: 1095: unsigned WREN1 : 1;
+[; ;FT62FCCX.h: 1096: unsigned WRERR : 1;
+[; ;FT62FCCX.h: 1097: unsigned WREN2 : 1;
+[; ;FT62FCCX.h: 1098: unsigned WREN3 : 1;
+[; ;FT62FCCX.h: 1099: };
+[; ;FT62FCCX.h: 1100: } EECON1bits @ 0x09C;
+"1104
+[v _EECON2 `Vuc ~T0 @X0 1 e@157 ]
+[; ;FT62FCCX.h: 1104: volatile unsigned char EECON2 @ 0x09D;
+"1106
+[v _WR `Vb ~T0 @X0 1 e@1256 ]
+[; ;FT62FCCX.h: 1106: volatile bit WR @ ((unsigned)&EECON2*8)+0;
+"1112
+[v _EECON2bits `VS100 ~T0 @X0 1 e@157 ]
+[; ;FT62FCCX.h: 1108: volatile union {
+[; ;FT62FCCX.h: 1109: struct {
+[; ;FT62FCCX.h: 1110: unsigned WR : 1;
+[; ;FT62FCCX.h: 1111: };
+[; ;FT62FCCX.h: 1112: } EECON2bits @ 0x09D;
+"1116
+[v _P1OE0 `Vuc ~T0 @X0 1 e@158 ]
+[; ;FT62FCCX.h: 1116: volatile unsigned char P1OE0 @ 0x09E;
+"1118
+[v _P1A0OE `Vb ~T0 @X0 1 e@1264 ]
+[; ;FT62FCCX.h: 1118: volatile bit P1A0OE @ ((unsigned)&P1OE0*8)+0;
+"1119
+[v _P1A0NOE `Vb ~T0 @X0 1 e@1265 ]
+[; ;FT62FCCX.h: 1119: volatile bit P1A0NOE @ ((unsigned)&P1OE0*8)+1;
+"1120
+[v _P1A1OE `Vb ~T0 @X0 1 e@1266 ]
+[; ;FT62FCCX.h: 1120: volatile bit P1A1OE @ ((unsigned)&P1OE0*8)+2;
+"1121
+[v _P1A1NOE `Vb ~T0 @X0 1 e@1267 ]
+[; ;FT62FCCX.h: 1121: volatile bit P1A1NOE @ ((unsigned)&P1OE0*8)+3;
+"1122
+[v _P1A2OE `Vb ~T0 @X0 1 e@1268 ]
+[; ;FT62FCCX.h: 1122: volatile bit P1A2OE @ ((unsigned)&P1OE0*8)+4;
+"1123
+[v _P1A2NOE `Vb ~T0 @X0 1 e@1269 ]
+[; ;FT62FCCX.h: 1123: volatile bit P1A2NOE @ ((unsigned)&P1OE0*8)+5;
+"1124
+[v _P1B0OE `Vb ~T0 @X0 1 e@1270 ]
+[; ;FT62FCCX.h: 1124: volatile bit P1B0OE @ ((unsigned)&P1OE0*8)+6;
+"1125
+[v _P1C0OE `Vb ~T0 @X0 1 e@1271 ]
+[; ;FT62FCCX.h: 1125: volatile bit P1C0OE @ ((unsigned)&P1OE0*8)+7;
+"1138
+[v _P1OE0bits `VS102 ~T0 @X0 1 e@158 ]
+[; ;FT62FCCX.h: 1127: volatile union {
+[; ;FT62FCCX.h: 1128: struct {
+[; ;FT62FCCX.h: 1129: unsigned P1A0OE : 1;
+[; ;FT62FCCX.h: 1130: unsigned P1A0NOE : 1;
+[; ;FT62FCCX.h: 1131: unsigned P1A1OE : 1;
+[; ;FT62FCCX.h: 1132: unsigned P1A1NOE : 1;
+[; ;FT62FCCX.h: 1133: unsigned P1A2OE : 1;
+[; ;FT62FCCX.h: 1134: unsigned P1A2NOE : 1;
+[; ;FT62FCCX.h: 1135: unsigned P1B0OE : 1;
+[; ;FT62FCCX.h: 1136: unsigned P1C0OE : 1;
+[; ;FT62FCCX.h: 1137: };
+[; ;FT62FCCX.h: 1138: } P1OE0bits @ 0x09E;
+"1143
+[v _P1OE1 `Vuc ~T0 @X0 1 e@159 ]
+[; ;FT62FCCX.h: 1143: volatile unsigned char P1OE1 @ 0x09F;
+"1145
+[v _P1B1OE `Vb ~T0 @X0 1 e@1273 ]
+[; ;FT62FCCX.h: 1145: volatile bit P1B1OE @ ((unsigned)&P1OE1*8)+1;
+"1146
+[v _P1C1OE `Vb ~T0 @X0 1 e@1274 ]
+[; ;FT62FCCX.h: 1146: volatile bit P1C1OE @ ((unsigned)&P1OE1*8)+2;
+"1147
+[v _P1D0OE `Vb ~T0 @X0 1 e@1277 ]
+[; ;FT62FCCX.h: 1147: volatile bit P1D0OE @ ((unsigned)&P1OE1*8)+5;
+"1148
+[v _P1D1OE `Vb ~T0 @X0 1 e@1278 ]
+[; ;FT62FCCX.h: 1148: volatile bit P1D1OE @ ((unsigned)&P1OE1*8)+6;
+"1149
+[v _P1D2OE `Vb ~T0 @X0 1 e@1279 ]
+[; ;FT62FCCX.h: 1149: volatile bit P1D2OE @ ((unsigned)&P1OE1*8)+7;
+"1161
+[v _P1OE1bits `VS104 ~T0 @X0 1 e@159 ]
+[; ;FT62FCCX.h: 1151: volatile union {
+[; ;FT62FCCX.h: 1152: struct {
+[; ;FT62FCCX.h: 1153: unsigned : 1;
+[; ;FT62FCCX.h: 1154: unsigned P1B1OE : 1;
+[; ;FT62FCCX.h: 1155: unsigned P1C1OE : 1;
+[; ;FT62FCCX.h: 1156: unsigned : 2;
+[; ;FT62FCCX.h: 1157: unsigned P1D0OE : 1;
+[; ;FT62FCCX.h: 1158: unsigned P1D1OE : 1;
+[; ;FT62FCCX.h: 1159: unsigned P1D2OE : 1;
+[; ;FT62FCCX.h: 1160: };
+[; ;FT62FCCX.h: 1161: } P1OE1bits @ 0x09F;
+"1168
+[v _MSCON1 `Vuc ~T0 @X0 1 e@257 ]
+[; ;FT62FCCX.h: 1168: volatile unsigned char MSCON1 @ 0x0101;
+"1170
+[v _HIRCM `Vb ~T0 @X0 1 e@2056 ]
+[; ;FT62FCCX.h: 1170: volatile bit HIRCM @ ((unsigned)&MSCON1*8)+0;
+"1171
+[v _AUXPGE `Vb ~T0 @X0 1 e@2057 ]
+[; ;FT62FCCX.h: 1171: volatile bit AUXPGE @ ((unsigned)&MSCON1*8)+1;
+"1172
+[v _LVRCKS `Vb ~T0 @X0 1 e@2058 ]
+[; ;FT62FCCX.h: 1172: volatile bit LVRCKS @ ((unsigned)&MSCON1*8)+2;
+"1173
+[v _LVRDEB `Vb ~T0 @X0 1 e@2059 ]
+[; ;FT62FCCX.h: 1173: volatile bit LVRDEB @ ((unsigned)&MSCON1*8)+3;
+"1174
+[v _AUXPGX `Vb ~T0 @X0 1 e@2060 ]
+[; ;FT62FCCX.h: 1174: volatile bit AUXPGX @ ((unsigned)&MSCON1*8)+4;
+"1175
+[v _LVRHYSEN `Vb ~T0 @X0 1 e@2061 ]
+[; ;FT62FCCX.h: 1175: volatile bit LVRHYSEN @ ((unsigned)&MSCON1*8)+5;
+"1186
+[v _MSCON1bits `VS106 ~T0 @X0 1 e@257 ]
+[; ;FT62FCCX.h: 1177: volatile union {
+[; ;FT62FCCX.h: 1178: struct {
+[; ;FT62FCCX.h: 1179: unsigned HIRCM : 1;
+[; ;FT62FCCX.h: 1180: unsigned AUXPGE : 1;
+[; ;FT62FCCX.h: 1181: unsigned LVRCKS : 1;
+[; ;FT62FCCX.h: 1182: unsigned LVRDEB : 1;
+[; ;FT62FCCX.h: 1183: unsigned AUXPGX : 1;
+[; ;FT62FCCX.h: 1184: unsigned LVRHYSEN : 1;
+[; ;FT62FCCX.h: 1185: };
+[; ;FT62FCCX.h: 1186: } MSCON1bits @ 0x0101;
+"1191
+[v _T0CON0 `Vuc ~T0 @X0 1 e@261 ]
+[; ;FT62FCCX.h: 1191: volatile unsigned char T0CON0 @ 0x0105;
+"1193
+[v _T0CKSRC0 `Vb ~T0 @X0 1 e@2088 ]
+[; ;FT62FCCX.h: 1193: volatile bit T0CKSRC0 @ ((unsigned)&T0CON0*8)+0;
+"1194
+[v _T0CKSRC1 `Vb ~T0 @X0 1 e@2089 ]
+[; ;FT62FCCX.h: 1194: volatile bit T0CKSRC1 @ ((unsigned)&T0CON0*8)+1;
+"1195
+[v _T0CKRUN `Vb ~T0 @X0 1 e@2090 ]
+[; ;FT62FCCX.h: 1195: volatile bit T0CKRUN @ ((unsigned)&T0CON0*8)+2;
+"1196
+[v _T0ON `Vb ~T0 @X0 1 e@2091 ]
+[; ;FT62FCCX.h: 1196: volatile bit T0ON @ ((unsigned)&T0CON0*8)+3;
+"1197
+[v _P0AOE `Vb ~T0 @X0 1 e@2092 ]
+[; ;FT62FCCX.h: 1197: volatile bit P0AOE @ ((unsigned)&T0CON0*8)+4;
+"1198
+[v _P0ANOE `Vb ~T0 @X0 1 e@2093 ]
+[; ;FT62FCCX.h: 1198: volatile bit P0ANOE @ ((unsigned)&T0CON0*8)+5;
+"1199
+[v _T0DZ0 `Vb ~T0 @X0 1 e@2094 ]
+[; ;FT62FCCX.h: 1199: volatile bit T0DZ0 @ ((unsigned)&T0CON0*8)+6;
+"1200
+[v _T0DZ1 `Vb ~T0 @X0 1 e@2095 ]
+[; ;FT62FCCX.h: 1200: volatile bit T0DZ1 @ ((unsigned)&T0CON0*8)+7;
+"1219
+[v _T0CON0bits `VS108 ~T0 @X0 1 e@261 ]
+[; ;FT62FCCX.h: 1203: volatile union {
+[; ;FT62FCCX.h: 1204: struct {
+[; ;FT62FCCX.h: 1205: unsigned T0CKSRC : 2;
+[; ;FT62FCCX.h: 1206: unsigned : 4;
+[; ;FT62FCCX.h: 1207: unsigned T0DZ : 2;
+[; ;FT62FCCX.h: 1208: };
+[; ;FT62FCCX.h: 1209: struct {
+[; ;FT62FCCX.h: 1210: unsigned T0CKSRC0 : 1;
+[; ;FT62FCCX.h: 1211: unsigned T0CKSRC1 : 1;
+[; ;FT62FCCX.h: 1212: unsigned T0CKRUN : 1;
+[; ;FT62FCCX.h: 1213: unsigned T0ON : 1;
+[; ;FT62FCCX.h: 1214: unsigned P0AOE : 1;
+[; ;FT62FCCX.h: 1215: unsigned P0ANOE : 1;
+[; ;FT62FCCX.h: 1216: unsigned T0DZ0 : 1;
+[; ;FT62FCCX.h: 1217: unsigned T0DZ1 : 1;
+[; ;FT62FCCX.h: 1218: };
+[; ;FT62FCCX.h: 1219: } T0CON0bits @ 0x0105;
+"1224
+[v _T1CON0 `Vuc ~T0 @X0 1 e@262 ]
+[; ;FT62FCCX.h: 1224: volatile unsigned char T1CON0 @ 0x0106;
+"1226
+[v _T1CKSRC0 `Vb ~T0 @X0 1 e@2096 ]
+[; ;FT62FCCX.h: 1226: volatile bit T1CKSRC0 @ ((unsigned)&T1CON0*8)+0;
+"1227
+[v _T1CKSRC1 `Vb ~T0 @X0 1 e@2097 ]
+[; ;FT62FCCX.h: 1227: volatile bit T1CKSRC1 @ ((unsigned)&T1CON0*8)+1;
+"1228
+[v _T1ON `Vb ~T0 @X0 1 e@2098 ]
+[; ;FT62FCCX.h: 1228: volatile bit T1ON @ ((unsigned)&T1CON0*8)+2;
+"1229
+[v _T1CKRUN `Vb ~T0 @X0 1 e@2099 ]
+[; ;FT62FCCX.h: 1229: volatile bit T1CKRUN @ ((unsigned)&T1CON0*8)+3;
+"1230
+[v _T1CKPSA `Vb ~T0 @X0 1 e@2100 ]
+[; ;FT62FCCX.h: 1230: volatile bit T1CKPSA @ ((unsigned)&T1CON0*8)+4;
+"1231
+[v _T1ECKE `Vb ~T0 @X0 1 e@2101 ]
+[; ;FT62FCCX.h: 1231: volatile bit T1ECKE @ ((unsigned)&T1CON0*8)+5;
+"1232
+[v _T1AUSTP `Vb ~T0 @X0 1 e@2102 ]
+[; ;FT62FCCX.h: 1232: volatile bit T1AUSTP @ ((unsigned)&T1CON0*8)+6;
+"1248
+[v _T1CON0bits `VS111 ~T0 @X0 1 e@262 ]
+[; ;FT62FCCX.h: 1235: volatile union {
+[; ;FT62FCCX.h: 1236: struct {
+[; ;FT62FCCX.h: 1237: unsigned T1CKSRC : 2;
+[; ;FT62FCCX.h: 1238: };
+[; ;FT62FCCX.h: 1239: struct {
+[; ;FT62FCCX.h: 1240: unsigned T1CKSRC0 : 1;
+[; ;FT62FCCX.h: 1241: unsigned T1CKSRC1 : 1;
+[; ;FT62FCCX.h: 1242: unsigned T1ON : 1;
+[; ;FT62FCCX.h: 1243: unsigned T1CKRUN : 1;
+[; ;FT62FCCX.h: 1244: unsigned T1CKPSA : 1;
+[; ;FT62FCCX.h: 1245: unsigned T1ECKE : 1;
+[; ;FT62FCCX.h: 1246: unsigned T1AUSTP : 1;
+[; ;FT62FCCX.h: 1247: };
+[; ;FT62FCCX.h: 1248: } T1CON0bits @ 0x0106;
+"1253
+[v _PR0 `Vuc ~T0 @X0 1 e@263 ]
+[; ;FT62FCCX.h: 1253: volatile unsigned char PR0 @ 0x0107;
+"1258
+[v _T0DUTY `Vuc ~T0 @X0 1 e@264 ]
+[; ;FT62FCCX.h: 1258: volatile unsigned char T0DUTY @ 0x0108;
+"1262
+[v _FOSCCALL `Vuc ~T0 @X0 1 e@265 ]
+[; ;FT62FCCX.h: 1262: volatile unsigned char FOSCCALL @ 0x0109;
+"1266
+[v _MSCON0 `Vuc ~T0 @X0 1 e@268 ]
+[; ;FT62FCCX.h: 1266: volatile unsigned char MSCON0 @ 0x010C;
+"1268
+[v _T2CKRUN `Vb ~T0 @X0 1 e@2144 ]
+[; ;FT62FCCX.h: 1268: volatile bit T2CKRUN @ ((unsigned)&MSCON0*8)+0;
+"1269
+[v _CKCNTI `Vb ~T0 @X0 1 e@2145 ]
+[; ;FT62FCCX.h: 1269: volatile bit CKCNTI @ ((unsigned)&MSCON0*8)+1;
+"1270
+[v _CKMAVG `Vb ~T0 @X0 1 e@2146 ]
+[; ;FT62FCCX.h: 1270: volatile bit CKMAVG @ ((unsigned)&MSCON0*8)+2;
+"1271
+[v _SLVREN `Vb ~T0 @X0 1 e@2147 ]
+[; ;FT62FCCX.h: 1271: volatile bit SLVREN @ ((unsigned)&MSCON0*8)+3;
+"1272
+[v _CLKOS `Vb ~T0 @X0 1 e@2148 ]
+[; ;FT62FCCX.h: 1272: volatile bit CLKOS @ ((unsigned)&MSCON0*8)+4;
+"1273
+[v _ROMLPE `Vb ~T0 @X0 1 e@2149 ]
+[; ;FT62FCCX.h: 1273: volatile bit ROMLPE @ ((unsigned)&MSCON0*8)+5;
+"1284
+[v _MSCON0bits `VS114 ~T0 @X0 1 e@268 ]
+[; ;FT62FCCX.h: 1275: volatile union {
+[; ;FT62FCCX.h: 1276: struct {
+[; ;FT62FCCX.h: 1277: unsigned T2CKRUN : 1;
+[; ;FT62FCCX.h: 1278: unsigned CKCNTI : 1;
+[; ;FT62FCCX.h: 1279: unsigned CKMAVG : 1;
+[; ;FT62FCCX.h: 1280: unsigned SLVREN : 1;
+[; ;FT62FCCX.h: 1281: unsigned CLKOS : 1;
+[; ;FT62FCCX.h: 1282: unsigned ROMLPE : 1;
+[; ;FT62FCCX.h: 1283: };
+[; ;FT62FCCX.h: 1284: } MSCON0bits @ 0x010C;
+"1288
+[v _MSCON2 `Vuc ~T0 @X0 1 e@269 ]
+[; ;FT62FCCX.h: 1288: volatile unsigned char MSCON2 @ 0x010D;
+"1290
+[v _T1EVTS0 `Vb ~T0 @X0 1 e@2152 ]
+[; ;FT62FCCX.h: 1290: volatile bit T1EVTS0 @ ((unsigned)&MSCON2*8)+0;
+"1291
+[v _T1EVTS1 `Vb ~T0 @X0 1 e@2153 ]
+[; ;FT62FCCX.h: 1291: volatile bit T1EVTS1 @ ((unsigned)&MSCON2*8)+1;
+"1292
+[v _T1EVTS2 `Vb ~T0 @X0 1 e@2154 ]
+[; ;FT62FCCX.h: 1292: volatile bit T1EVTS2 @ ((unsigned)&MSCON2*8)+2;
+"1293
+[v _STRTYP0 `Vb ~T0 @X0 1 e@2155 ]
+[; ;FT62FCCX.h: 1293: volatile bit STRTYP0 @ ((unsigned)&MSCON2*8)+3;
+"1294
+[v _STRTYP1 `Vb ~T0 @X0 1 e@2156 ]
+[; ;FT62FCCX.h: 1294: volatile bit STRTYP1 @ ((unsigned)&MSCON2*8)+4;
+"1295
+[v _CMAUSTR `Vb ~T0 @X0 1 e@2157 ]
+[; ;FT62FCCX.h: 1295: volatile bit CMAUSTR @ ((unsigned)&MSCON2*8)+5;
+"1296
+[v _P0AP `Vb ~T0 @X0 1 e@2158 ]
+[; ;FT62FCCX.h: 1296: volatile bit P0AP @ ((unsigned)&MSCON2*8)+6;
+"1297
+[v _P0ANP `Vb ~T0 @X0 1 e@2159 ]
+[; ;FT62FCCX.h: 1297: volatile bit P0ANP @ ((unsigned)&MSCON2*8)+7;
+"1314
+[v _MSCON2bits `VS116 ~T0 @X0 1 e@269 ]
+[; ;FT62FCCX.h: 1299: volatile union {
+[; ;FT62FCCX.h: 1300: struct {
+[; ;FT62FCCX.h: 1301: unsigned T1EVTS0 : 1;
+[; ;FT62FCCX.h: 1302: unsigned T1EVTS1 : 1;
+[; ;FT62FCCX.h: 1303: unsigned T1EVTS2 : 1;
+[; ;FT62FCCX.h: 1304: unsigned STRTYP0 : 1;
+[; ;FT62FCCX.h: 1305: unsigned STRTYP1 : 1;
+[; ;FT62FCCX.h: 1306: unsigned CMAUSTR : 1;
+[; ;FT62FCCX.h: 1307: unsigned P0AP : 1;
+[; ;FT62FCCX.h: 1308: unsigned P0ANP : 1;
+[; ;FT62FCCX.h: 1309: };
+[; ;FT62FCCX.h: 1310: struct {
+[; ;FT62FCCX.h: 1311: unsigned T1EVTS : 3;
+[; ;FT62FCCX.h: 1312: unsigned STRTYP : 2;
+[; ;FT62FCCX.h: 1313: };
+[; ;FT62FCCX.h: 1314: } MSCON2bits @ 0x010D;
+"1318
+[v _LEBCON `Vuc ~T0 @X0 1 e@270 ]
+[; ;FT62FCCX.h: 1318: volatile unsigned char LEBCON @ 0x010E;
+"1320
+[v _EDGS `Vb ~T0 @X0 1 e@2163 ]
+[; ;FT62FCCX.h: 1320: volatile bit EDGS @ ((unsigned)&LEBCON*8)+3;
+"1321
+[v _LEBCH0 `Vb ~T0 @X0 1 e@2165 ]
+[; ;FT62FCCX.h: 1321: volatile bit LEBCH0 @ ((unsigned)&LEBCON*8)+5;
+"1322
+[v _LEBCH1 `Vb ~T0 @X0 1 e@2166 ]
+[; ;FT62FCCX.h: 1322: volatile bit LEBCH1 @ ((unsigned)&LEBCON*8)+6;
+"1323
+[v _LEBEN `Vb ~T0 @X0 1 e@2167 ]
+[; ;FT62FCCX.h: 1323: volatile bit LEBEN @ ((unsigned)&LEBCON*8)+7;
+"1338
+[v _LEBCONbits `VS119 ~T0 @X0 1 e@270 ]
+[; ;FT62FCCX.h: 1325: volatile union {
+[; ;FT62FCCX.h: 1326: struct {
+[; ;FT62FCCX.h: 1327: unsigned : 3;
+[; ;FT62FCCX.h: 1328: unsigned EDGS : 1;
+[; ;FT62FCCX.h: 1329: unsigned : 1;
+[; ;FT62FCCX.h: 1330: unsigned LEBCH0 : 1;
+[; ;FT62FCCX.h: 1331: unsigned LEBCH1 : 1;
+[; ;FT62FCCX.h: 1332: unsigned LEBEN : 1;
+[; ;FT62FCCX.h: 1333: };
+[; ;FT62FCCX.h: 1334: struct {
+[; ;FT62FCCX.h: 1335: unsigned : 5;
+[; ;FT62FCCX.h: 1336: unsigned LEBCH : 2;
+[; ;FT62FCCX.h: 1337: };
+[; ;FT62FCCX.h: 1338: } LEBCONbits @ 0x010E;
+"1342
+[v _ADCMPH `Vuc ~T0 @X0 1 e@271 ]
+[; ;FT62FCCX.h: 1342: volatile unsigned char ADCMPH @ 0x010F;
+"1346
+[v _ADDLY `Vuc ~T0 @X0 1 e@272 ]
+[; ;FT62FCCX.h: 1346: volatile unsigned char ADDLY @ 0x0110;
+"1350
+[v _ADRESL `Vuc ~T0 @X0 1 e@273 ]
+[; ;FT62FCCX.h: 1350: volatile unsigned char ADRESL @ 0x0111;
+"1355
+[v _ADRESH `Vuc ~T0 @X0 1 e@274 ]
+[; ;FT62FCCX.h: 1355: volatile unsigned char ADRESH @ 0x0112;
+"1359
+[v _ADCON0 `Vuc ~T0 @X0 1 e@275 ]
+[; ;FT62FCCX.h: 1359: volatile unsigned char ADCON0 @ 0x0113;
+"1361
+[v _ADON `Vb ~T0 @X0 1 e@2200 ]
+[; ;FT62FCCX.h: 1361: volatile bit ADON @ ((unsigned)&ADCON0*8)+0;
+"1362
+[v _GO_DONE `Vb ~T0 @X0 1 e@2201 ]
+[; ;FT62FCCX.h: 1362: volatile bit GO_DONE @ ((unsigned)&ADCON0*8)+1;
+"1363
+[v _ADEX `Vb ~T0 @X0 1 e@2202 ]
+[; ;FT62FCCX.h: 1363: volatile bit ADEX @ ((unsigned)&ADCON0*8)+2;
+"1364
+[v _CHS0 `Vb ~T0 @X0 1 e@2203 ]
+[; ;FT62FCCX.h: 1364: volatile bit CHS0 @ ((unsigned)&ADCON0*8)+3;
+"1365
+[v _CHS1 `Vb ~T0 @X0 1 e@2204 ]
+[; ;FT62FCCX.h: 1365: volatile bit CHS1 @ ((unsigned)&ADCON0*8)+4;
+"1366
+[v _CHS2 `Vb ~T0 @X0 1 e@2205 ]
+[; ;FT62FCCX.h: 1366: volatile bit CHS2 @ ((unsigned)&ADCON0*8)+5;
+"1367
+[v _CHS3 `Vb ~T0 @X0 1 e@2206 ]
+[; ;FT62FCCX.h: 1367: volatile bit CHS3 @ ((unsigned)&ADCON0*8)+6;
+"1368
+[v _CHS4 `Vb ~T0 @X0 1 e@2207 ]
+[; ;FT62FCCX.h: 1368: volatile bit CHS4 @ ((unsigned)&ADCON0*8)+7;
+"1385
+[v _ADCON0bits `VS122 ~T0 @X0 1 e@275 ]
+[; ;FT62FCCX.h: 1370: volatile union {
+[; ;FT62FCCX.h: 1371: struct {
+[; ;FT62FCCX.h: 1372: unsigned : 3;
+[; ;FT62FCCX.h: 1373: unsigned CHS : 5;
+[; ;FT62FCCX.h: 1374: };
+[; ;FT62FCCX.h: 1375: struct {
+[; ;FT62FCCX.h: 1376: unsigned ADON : 1;
+[; ;FT62FCCX.h: 1377: unsigned GO_DONE : 1;
+[; ;FT62FCCX.h: 1378: unsigned ADEX : 1;
+[; ;FT62FCCX.h: 1379: unsigned CHS0 : 1;
+[; ;FT62FCCX.h: 1380: unsigned CHS1 : 1;
+[; ;FT62FCCX.h: 1381: unsigned CHS2 : 1;
+[; ;FT62FCCX.h: 1382: unsigned CHS3 : 1;
+[; ;FT62FCCX.h: 1383: unsigned CHS4 : 1;
+[; ;FT62FCCX.h: 1384: };
+[; ;FT62FCCX.h: 1385: } ADCON0bits @ 0x0113;
+"1389
+[v _ADCON1 `Vuc ~T0 @X0 1 e@276 ]
+[; ;FT62FCCX.h: 1389: volatile unsigned char ADCON1 @ 0x0114;
+"1391
+[v _ADPREF0 `Vb ~T0 @X0 1 e@2208 ]
+[; ;FT62FCCX.h: 1391: volatile bit ADPREF0 @ ((unsigned)&ADCON1*8)+0;
+"1392
+[v _ADPREF1 `Vb ~T0 @X0 1 e@2209 ]
+[; ;FT62FCCX.h: 1392: volatile bit ADPREF1 @ ((unsigned)&ADCON1*8)+1;
+"1393
+[v _ADNREF0 `Vb ~T0 @X0 1 e@2210 ]
+[; ;FT62FCCX.h: 1393: volatile bit ADNREF0 @ ((unsigned)&ADCON1*8)+2;
+"1394
+[v _ADNREF1 `Vb ~T0 @X0 1 e@2211 ]
+[; ;FT62FCCX.h: 1394: volatile bit ADNREF1 @ ((unsigned)&ADCON1*8)+3;
+"1395
+[v _ADCS0 `Vb ~T0 @X0 1 e@2212 ]
+[; ;FT62FCCX.h: 1395: volatile bit ADCS0 @ ((unsigned)&ADCON1*8)+4;
+"1396
+[v _ADCS1 `Vb ~T0 @X0 1 e@2213 ]
+[; ;FT62FCCX.h: 1396: volatile bit ADCS1 @ ((unsigned)&ADCON1*8)+5;
+"1397
+[v _ADCS2 `Vb ~T0 @X0 1 e@2214 ]
+[; ;FT62FCCX.h: 1397: volatile bit ADCS2 @ ((unsigned)&ADCON1*8)+6;
+"1398
+[v _ADFM `Vb ~T0 @X0 1 e@2215 ]
+[; ;FT62FCCX.h: 1398: volatile bit ADFM @ ((unsigned)&ADCON1*8)+7;
+"1416
+[v _ADCON1bits `VS125 ~T0 @X0 1 e@276 ]
+[; ;FT62FCCX.h: 1400: volatile union {
+[; ;FT62FCCX.h: 1401: struct {
+[; ;FT62FCCX.h: 1402: unsigned ADPREF : 2;
+[; ;FT62FCCX.h: 1403: unsigned ADNREF : 2;
+[; ;FT62FCCX.h: 1404: unsigned ADCS : 3;
+[; ;FT62FCCX.h: 1405: };
+[; ;FT62FCCX.h: 1406: struct {
+[; ;FT62FCCX.h: 1407: unsigned ADPREF0 : 1;
+[; ;FT62FCCX.h: 1408: unsigned ADPREF1 : 1;
+[; ;FT62FCCX.h: 1409: unsigned ADNREF0 : 1;
+[; ;FT62FCCX.h: 1410: unsigned ADNREF1 : 1;
+[; ;FT62FCCX.h: 1411: unsigned ADCS0 : 1;
+[; ;FT62FCCX.h: 1412: unsigned ADCS1 : 1;
+[; ;FT62FCCX.h: 1413: unsigned ADCS2 : 1;
+[; ;FT62FCCX.h: 1414: unsigned ADFM : 1;
+[; ;FT62FCCX.h: 1415: };
+[; ;FT62FCCX.h: 1416: } ADCON1bits @ 0x0114;
+"1421
+[v _ADCON2 `Vuc ~T0 @X0 1 e@277 ]
+[; ;FT62FCCX.h: 1421: volatile unsigned char ADCON2 @ 0x0115;
+"1423
+[v _ETGSEL0 `Vb ~T0 @X0 1 e@2216 ]
+[; ;FT62FCCX.h: 1423: volatile bit ETGSEL0 @ ((unsigned)&ADCON2*8)+0;
+"1424
+[v _ETGSEL1 `Vb ~T0 @X0 1 e@2217 ]
+[; ;FT62FCCX.h: 1424: volatile bit ETGSEL1 @ ((unsigned)&ADCON2*8)+1;
+"1425
+[v _ETGSEL2 `Vb ~T0 @X0 1 e@2218 ]
+[; ;FT62FCCX.h: 1425: volatile bit ETGSEL2 @ ((unsigned)&ADCON2*8)+2;
+"1426
+[v _ADDLY8 `Vb ~T0 @X0 1 e@2219 ]
+[; ;FT62FCCX.h: 1426: volatile bit ADDLY8 @ ((unsigned)&ADCON2*8)+3;
+"1427
+[v _ETGTYP0 `Vb ~T0 @X0 1 e@2220 ]
+[; ;FT62FCCX.h: 1427: volatile bit ETGTYP0 @ ((unsigned)&ADCON2*8)+4;
+"1428
+[v _ETGTYP1 `Vb ~T0 @X0 1 e@2221 ]
+[; ;FT62FCCX.h: 1428: volatile bit ETGTYP1 @ ((unsigned)&ADCON2*8)+5;
+"1429
+[v _ADINTREF0 `Vb ~T0 @X0 1 e@2222 ]
+[; ;FT62FCCX.h: 1429: volatile bit ADINTREF0 @ ((unsigned)&ADCON2*8)+6;
+"1430
+[v _ADINTREF1 `Vb ~T0 @X0 1 e@2223 ]
+[; ;FT62FCCX.h: 1430: volatile bit ADINTREF1 @ ((unsigned)&ADCON2*8)+7;
+"1449
+[v _ADCON2bits `VS128 ~T0 @X0 1 e@277 ]
+[; ;FT62FCCX.h: 1432: volatile union {
+[; ;FT62FCCX.h: 1433: struct {
+[; ;FT62FCCX.h: 1434: unsigned ETGSEL : 3;
+[; ;FT62FCCX.h: 1435: unsigned : 1;
+[; ;FT62FCCX.h: 1436: unsigned ETGTYP : 2;
+[; ;FT62FCCX.h: 1437: unsigned ADINTREF : 2;
+[; ;FT62FCCX.h: 1438: };
+[; ;FT62FCCX.h: 1439: struct {
+[; ;FT62FCCX.h: 1440: unsigned ETGSEL0 : 1;
+[; ;FT62FCCX.h: 1441: unsigned ETGSEL1 : 1;
+[; ;FT62FCCX.h: 1442: unsigned ETGSEL2 : 1;
+[; ;FT62FCCX.h: 1443: unsigned ADDLY8 : 1;
+[; ;FT62FCCX.h: 1444: unsigned ETGTYP0 : 1;
+[; ;FT62FCCX.h: 1445: unsigned ETGTYP1 : 1;
+[; ;FT62FCCX.h: 1446: unsigned ADINTREF0 : 1;
+[; ;FT62FCCX.h: 1447: unsigned ADINTREF1 : 1;
+[; ;FT62FCCX.h: 1448: };
+[; ;FT62FCCX.h: 1449: } ADCON2bits @ 0x0115;
+"1453
+[v _ADCON3 `Vuc ~T0 @X0 1 e@278 ]
+[; ;FT62FCCX.h: 1453: volatile unsigned char ADCON3 @ 0x0116;
+"1455
+[v _CHPCF0 `Vb ~T0 @X0 1 e@2224 ]
+[; ;FT62FCCX.h: 1455: volatile bit CHPCF0 @ ((unsigned)&ADCON3*8)+0;
+"1456
+[v _CHPCF1 `Vb ~T0 @X0 1 e@2225 ]
+[; ;FT62FCCX.h: 1456: volatile bit CHPCF1 @ ((unsigned)&ADCON3*8)+1;
+"1457
+[v _CHPCKS `Vb ~T0 @X0 1 e@2226 ]
+[; ;FT62FCCX.h: 1457: volatile bit CHPCKS @ ((unsigned)&ADCON3*8)+2;
+"1458
+[v _ADVREFEN `Vb ~T0 @X0 1 e@2227 ]
+[; ;FT62FCCX.h: 1458: volatile bit ADVREFEN @ ((unsigned)&ADCON3*8)+3;
+"1459
+[v _ADHSDEN `Vb ~T0 @X0 1 e@2228 ]
+[; ;FT62FCCX.h: 1459: volatile bit ADHSDEN @ ((unsigned)&ADCON3*8)+4;
+"1460
+[v _ADCMPE `Vb ~T0 @X0 1 e@2229 ]
+[; ;FT62FCCX.h: 1460: volatile bit ADCMPE @ ((unsigned)&ADCON3*8)+5;
+"1461
+[v _ADCMPP `Vb ~T0 @X0 1 e@2230 ]
+[; ;FT62FCCX.h: 1461: volatile bit ADCMPP @ ((unsigned)&ADCON3*8)+6;
+"1462
+[v _ADFBEN `Vb ~T0 @X0 1 e@2231 ]
+[; ;FT62FCCX.h: 1462: volatile bit ADFBEN @ ((unsigned)&ADCON3*8)+7;
+"1478
+[v _ADCON3bits `VS131 ~T0 @X0 1 e@278 ]
+[; ;FT62FCCX.h: 1464: volatile union {
+[; ;FT62FCCX.h: 1465: struct {
+[; ;FT62FCCX.h: 1466: unsigned CHPCF0 : 1;
+[; ;FT62FCCX.h: 1467: unsigned CHPCF1 : 1;
+[; ;FT62FCCX.h: 1468: unsigned CHPCKS : 1;
+[; ;FT62FCCX.h: 1469: unsigned ADVREFEN : 1;
+[; ;FT62FCCX.h: 1470: unsigned ADHSDEN : 1;
+[; ;FT62FCCX.h: 1471: unsigned ADCMPE : 1;
+[; ;FT62FCCX.h: 1472: unsigned ADCMPP : 1;
+[; ;FT62FCCX.h: 1473: unsigned ADFBEN : 1;
+[; ;FT62FCCX.h: 1474: };
+[; ;FT62FCCX.h: 1475: struct {
+[; ;FT62FCCX.h: 1476: unsigned CHPCF : 2;
+[; ;FT62FCCX.h: 1477: };
+[; ;FT62FCCX.h: 1478: } ADCON3bits @ 0x0116;
+"1482
+[v _PR1L `Vuc ~T0 @X0 1 e@279 ]
+[; ;FT62FCCX.h: 1482: volatile unsigned char PR1L @ 0x0117;
+"1486
+[v _PR1H `Vuc ~T0 @X0 1 e@280 ]
+[; ;FT62FCCX.h: 1486: volatile unsigned char PR1H @ 0x0118;
+"1490
+[v _TMR1L `Vuc ~T0 @X0 1 e@281 ]
+[; ;FT62FCCX.h: 1490: volatile unsigned char TMR1L @ 0x0119;
+"1494
+[v _TMR1H `Vuc ~T0 @X0 1 e@282 ]
+[; ;FT62FCCX.h: 1494: volatile unsigned char TMR1H @ 0x011A;
+"1500
+[v _ANSEL0 `Vuc ~T0 @X0 1 e@286 ]
+[; ;FT62FCCX.h: 1500: volatile unsigned char ANSEL0 @ 0x011E;
+"1504
+[v _ANSEL1 `Vuc ~T0 @X0 1 e@287 ]
+[; ;FT62FCCX.h: 1504: volatile unsigned char ANSEL1 @ 0x011F;
+"1511
+[v _T3CON0 `Vuc ~T0 @X0 1 e@385 ]
+[; ;FT62FCCX.h: 1511: volatile unsigned char T3CON0 @ 0x0181;
+"1514
+[v _T3ON `Vb ~T0 @X0 1 e@3080 ]
+[; ;FT62FCCX.h: 1514: volatile bit T3ON @ ((unsigned)&T3CON0*8)+0;
+"1515
+[v _T3CKRUN `Vb ~T0 @X0 1 e@3081 ]
+[; ;FT62FCCX.h: 1515: volatile bit T3CKRUN @ ((unsigned)&T3CON0*8)+1;
+"1516
+[v _T3CKSRC0 `Vb ~T0 @X0 1 e@3082 ]
+[; ;FT62FCCX.h: 1516: volatile bit T3CKSRC0 @ ((unsigned)&T3CON0*8)+2;
+"1517
+[v _T3CKSRC1 `Vb ~T0 @X0 1 e@3083 ]
+[; ;FT62FCCX.h: 1517: volatile bit T3CKSRC1 @ ((unsigned)&T3CON0*8)+3;
+"1530
+[v _T3CON01bits `VS134 ~T0 @X0 1 e@385 ]
+[; ;FT62FCCX.h: 1519: volatile union {
+[; ;FT62FCCX.h: 1520: struct {
+[; ;FT62FCCX.h: 1521: unsigned T3ON : 1;
+[; ;FT62FCCX.h: 1522: unsigned T3CKRUN : 1;
+[; ;FT62FCCX.h: 1523: unsigned T3CKSRC0 : 1;
+[; ;FT62FCCX.h: 1524: unsigned T3CKSRC1 : 1;
+[; ;FT62FCCX.h: 1525: };
+[; ;FT62FCCX.h: 1526: struct {
+[; ;FT62FCCX.h: 1527: unsigned : 2;
+[; ;FT62FCCX.h: 1528: unsigned T3CKSRC : 2;
+[; ;FT62FCCX.h: 1529: };
+[; ;FT62FCCX.h: 1530: } T3CON01bits @ 0x0181;
+"1534
+[v _UR0DATL `Vuc ~T0 @X0 1 e@389 ]
+[; ;FT62FCCX.h: 1534: volatile unsigned char UR0DATL @ 0x0185;
+"1538
+[v _UR0DATH `Vuc ~T0 @X0 1 e@390 ]
+[; ;FT62FCCX.h: 1538: volatile unsigned char UR0DATH @ 0x0186;
+"1542
+[v _UR0CR1 `Vuc ~T0 @X0 1 e@391 ]
+[; ;FT62FCCX.h: 1542: volatile unsigned char UR0CR1 @ 0x0187;
+"1544
+[v _UR0EN `Vb ~T0 @X0 1 e@3128 ]
+[; ;FT62FCCX.h: 1544: volatile bit UR0EN @ ((unsigned)&UR0CR1*8)+0;
+"1545
+[v _UR0TXEN `Vb ~T0 @X0 1 e@3129 ]
+[; ;FT62FCCX.h: 1545: volatile bit UR0TXEN @ ((unsigned)&UR0CR1*8)+1;
+"1546
+[v _UR0RXEN `Vb ~T0 @X0 1 e@3130 ]
+[; ;FT62FCCX.h: 1546: volatile bit UR0RXEN @ ((unsigned)&UR0CR1*8)+2;
+"1547
+[v _UR0PCEN `Vb ~T0 @X0 1 e@3131 ]
+[; ;FT62FCCX.h: 1547: volatile bit UR0PCEN @ ((unsigned)&UR0CR1*8)+3;
+"1548
+[v _UR0EVEN `Vb ~T0 @X0 1 e@3132 ]
+[; ;FT62FCCX.h: 1548: volatile bit UR0EVEN @ ((unsigned)&UR0CR1*8)+4;
+"1549
+[v _UR0MODE `Vb ~T0 @X0 1 e@3133 ]
+[; ;FT62FCCX.h: 1549: volatile bit UR0MODE @ ((unsigned)&UR0CR1*8)+5;
+"1550
+[v _UR0STOP `Vb ~T0 @X0 1 e@3134 ]
+[; ;FT62FCCX.h: 1550: volatile bit UR0STOP @ ((unsigned)&UR0CR1*8)+6;
+"1551
+[v _UR0HDSEL `Vb ~T0 @X0 1 e@3135 ]
+[; ;FT62FCCX.h: 1551: volatile bit UR0HDSEL @ ((unsigned)&UR0CR1*8)+7;
+"1564
+[v _UR0CR1bits `VS137 ~T0 @X0 1 e@391 ]
+[; ;FT62FCCX.h: 1553: volatile union {
+[; ;FT62FCCX.h: 1554: struct {
+[; ;FT62FCCX.h: 1555: unsigned UR0EN : 1;
+[; ;FT62FCCX.h: 1556: unsigned UR0TXEN : 1;
+[; ;FT62FCCX.h: 1557: unsigned UR0RXEN : 1;
+[; ;FT62FCCX.h: 1558: unsigned UR0PCEN : 1;
+[; ;FT62FCCX.h: 1559: unsigned UR0EVEN : 1;
+[; ;FT62FCCX.h: 1560: unsigned UR0MODE : 1;
+[; ;FT62FCCX.h: 1561: unsigned UR0STOP : 1;
+[; ;FT62FCCX.h: 1562: unsigned UR0HDSEL : 1;
+[; ;FT62FCCX.h: 1563: };
+[; ;FT62FCCX.h: 1564: } UR0CR1bits @ 0x0187;
+"1568
+[v _UR0CR2 `Vuc ~T0 @X0 1 e@392 ]
+[; ;FT62FCCX.h: 1568: volatile unsigned char UR0CR2 @ 0x0188;
+"1570
+[v _UR0TXEIE `Vb ~T0 @X0 1 e@3136 ]
+[; ;FT62FCCX.h: 1570: volatile bit UR0TXEIE @ ((unsigned)&UR0CR2*8)+0;
+"1571
+[v _UR0RXNEIE `Vb ~T0 @X0 1 e@3137 ]
+[; ;FT62FCCX.h: 1571: volatile bit UR0RXNEIE @ ((unsigned)&UR0CR2*8)+1;
+"1572
+[v _UR0ERRIE `Vb ~T0 @X0 1 e@3138 ]
+[; ;FT62FCCX.h: 1572: volatile bit UR0ERRIE @ ((unsigned)&UR0CR2*8)+2;
+"1573
+[v _UR0BRRH0 `Vb ~T0 @X0 1 e@3140 ]
+[; ;FT62FCCX.h: 1573: volatile bit UR0BRRH0 @ ((unsigned)&UR0CR2*8)+4;
+"1574
+[v _UR0BRRH1 `Vb ~T0 @X0 1 e@3141 ]
+[; ;FT62FCCX.h: 1574: volatile bit UR0BRRH1 @ ((unsigned)&UR0CR2*8)+5;
+"1575
+[v _UR0BRRH2 `Vb ~T0 @X0 1 e@3142 ]
+[; ;FT62FCCX.h: 1575: volatile bit UR0BRRH2 @ ((unsigned)&UR0CR2*8)+6;
+"1576
+[v _UR0BRRH3 `Vb ~T0 @X0 1 e@3143 ]
+[; ;FT62FCCX.h: 1576: volatile bit UR0BRRH3 @ ((unsigned)&UR0CR2*8)+7;
+"1593
+[v _UR0CR2bits `VS139 ~T0 @X0 1 e@392 ]
+[; ;FT62FCCX.h: 1578: volatile union {
+[; ;FT62FCCX.h: 1579: struct {
+[; ;FT62FCCX.h: 1580: unsigned UR0TXEIE : 1;
+[; ;FT62FCCX.h: 1581: unsigned UR0RXNEIE : 1;
+[; ;FT62FCCX.h: 1582: unsigned UR0ERRIE : 1;
+[; ;FT62FCCX.h: 1583: unsigned : 1;
+[; ;FT62FCCX.h: 1584: unsigned UR0BRRH0 : 1;
+[; ;FT62FCCX.h: 1585: unsigned UR0BRRH1 : 1;
+[; ;FT62FCCX.h: 1586: unsigned UR0BRRH2 : 1;
+[; ;FT62FCCX.h: 1587: unsigned UR0BRRH3 : 1;
+[; ;FT62FCCX.h: 1588: };
+[; ;FT62FCCX.h: 1589: struct {
+[; ;FT62FCCX.h: 1590: unsigned : 4;
+[; ;FT62FCCX.h: 1591: unsigned UR0BRRH : 4;
+[; ;FT62FCCX.h: 1592: };
+[; ;FT62FCCX.h: 1593: } UR0CR2bits @ 0x0188;
+"1598
+[v _UR0BRRL `Vuc ~T0 @X0 1 e@393 ]
+[; ;FT62FCCX.h: 1598: volatile unsigned char UR0BRRL @ 0x0189;
+"1602
+[v _SPIDAT `Vuc ~T0 @X0 1 e@396 ]
+[; ;FT62FCCX.h: 1602: volatile unsigned char SPIDAT @ 0x018C;
+"1606
+[v _SPICR0 `Vuc ~T0 @X0 1 e@397 ]
+[; ;FT62FCCX.h: 1606: volatile unsigned char SPICR0 @ 0x018D;
+"1608
+[v _SPIEN `Vb ~T0 @X0 1 e@3176 ]
+[; ;FT62FCCX.h: 1608: volatile bit SPIEN @ ((unsigned)&SPICR0*8)+0;
+"1609
+[v _TXBMT `Vb ~T0 @X0 1 e@3177 ]
+[; ;FT62FCCX.h: 1609: volatile bit TXBMT @ ((unsigned)&SPICR0*8)+1;
+"1610
+[v _NSSM0 `Vb ~T0 @X0 1 e@3178 ]
+[; ;FT62FCCX.h: 1610: volatile bit NSSM0 @ ((unsigned)&SPICR0*8)+2;
+"1611
+[v _NSSM1 `Vb ~T0 @X0 1 e@3179 ]
+[; ;FT62FCCX.h: 1611: volatile bit NSSM1 @ ((unsigned)&SPICR0*8)+3;
+"1624
+[v _SPICR0bits `VS142 ~T0 @X0 1 e@397 ]
+[; ;FT62FCCX.h: 1613: volatile union {
+[; ;FT62FCCX.h: 1614: struct {
+[; ;FT62FCCX.h: 1615: unsigned SPIEN : 1;
+[; ;FT62FCCX.h: 1616: unsigned TXBMT : 1;
+[; ;FT62FCCX.h: 1617: unsigned NSSM0 : 1;
+[; ;FT62FCCX.h: 1618: unsigned NSSM1 : 1;
+[; ;FT62FCCX.h: 1619: };
+[; ;FT62FCCX.h: 1620: struct {
+[; ;FT62FCCX.h: 1621: unsigned : 2;
+[; ;FT62FCCX.h: 1622: unsigned NSSM : 2;
+[; ;FT62FCCX.h: 1623: };
+[; ;FT62FCCX.h: 1624: } SPICR0bits @ 0x018D;
+"1629
+[v _SPICFG `Vuc ~T0 @X0 1 e@398 ]
+[; ;FT62FCCX.h: 1629: volatile unsigned char SPICFG @ 0x018E;
+"1631
+[v _RXBMT `Vb ~T0 @X0 1 e@3184 ]
+[; ;FT62FCCX.h: 1631: volatile bit RXBMT @ ((unsigned)&SPICFG*8)+0;
+"1632
+[v _SRMT `Vb ~T0 @X0 1 e@3185 ]
+[; ;FT62FCCX.h: 1632: volatile bit SRMT @ ((unsigned)&SPICFG*8)+1;
+"1633
+[v _NSSVAL `Vb ~T0 @X0 1 e@3186 ]
+[; ;FT62FCCX.h: 1633: volatile bit NSSVAL @ ((unsigned)&SPICFG*8)+2;
+"1634
+[v _SLAS `Vb ~T0 @X0 1 e@3187 ]
+[; ;FT62FCCX.h: 1634: volatile bit SLAS @ ((unsigned)&SPICFG*8)+3;
+"1635
+[v _CPOL `Vb ~T0 @X0 1 e@3188 ]
+[; ;FT62FCCX.h: 1635: volatile bit CPOL @ ((unsigned)&SPICFG*8)+4;
+"1636
+[v _CPHA `Vb ~T0 @X0 1 e@3189 ]
+[; ;FT62FCCX.h: 1636: volatile bit CPHA @ ((unsigned)&SPICFG*8)+5;
+"1637
+[v _MSTEN `Vb ~T0 @X0 1 e@3190 ]
+[; ;FT62FCCX.h: 1637: volatile bit MSTEN @ ((unsigned)&SPICFG*8)+6;
+"1638
+[v _SPIBUSY `Vb ~T0 @X0 1 e@3191 ]
+[; ;FT62FCCX.h: 1638: volatile bit SPIBUSY @ ((unsigned)&SPICFG*8)+7;
+"1652
+[v _SPICFGbits `VS145 ~T0 @X0 1 e@398 ]
+[; ;FT62FCCX.h: 1640: volatile union {
+[; ;FT62FCCX.h: 1641: struct {
+[; ;FT62FCCX.h: 1642: unsigned RXBMT : 1;
+[; ;FT62FCCX.h: 1643: unsigned SRMT : 1;
+[; ;FT62FCCX.h: 1644: unsigned NSSVAL : 1;
+[; ;FT62FCCX.h: 1645: unsigned SLAS : 1;
+[; ;FT62FCCX.h: 1646: unsigned CPOL : 1;
+[; ;FT62FCCX.h: 1647: unsigned CPHA : 1;
+[; ;FT62FCCX.h: 1648: unsigned MSTEN : 1;
+[; ;FT62FCCX.h: 1649: unsigned SPIBUSY : 1;
+[; ;FT62FCCX.h: 1650: };
+[; ;FT62FCCX.h: 1652: } SPICFGbits @ 0x018E;
+"1656
+[v _SPISCR `Vuc ~T0 @X0 1 e@399 ]
+[; ;FT62FCCX.h: 1656: volatile unsigned char SPISCR @ 0x018F;
+"1662
+[v _SPIIER `Vuc ~T0 @X0 1 e@403 ]
+[; ;FT62FCCX.h: 1662: volatile unsigned char SPIIER @ 0x0193;
+"1664
+[v _TXE `Vb ~T0 @X0 1 e@3224 ]
+[; ;FT62FCCX.h: 1664: volatile bit TXE @ ((unsigned)&SPIIER*8)+0;
+"1665
+[v _RXNE `Vb ~T0 @X0 1 e@3225 ]
+[; ;FT62FCCX.h: 1665: volatile bit RXNE @ ((unsigned)&SPIIER*8)+1;
+"1666
+[v _RXERR `Vb ~T0 @X0 1 e@3226 ]
+[; ;FT62FCCX.h: 1666: volatile bit RXERR @ ((unsigned)&SPIIER*8)+2;
+"1667
+[v _WAKUP `Vb ~T0 @X0 1 e@3227 ]
+[; ;FT62FCCX.h: 1667: volatile bit WAKUP @ ((unsigned)&SPIIER*8)+3;
+"1676
+[v _SPIIERbits `VS147 ~T0 @X0 1 e@403 ]
+[; ;FT62FCCX.h: 1669: volatile union {
+[; ;FT62FCCX.h: 1670: struct {
+[; ;FT62FCCX.h: 1671: unsigned TXE : 1;
+[; ;FT62FCCX.h: 1672: unsigned RXNE : 1;
+[; ;FT62FCCX.h: 1673: unsigned RXERR : 1;
+[; ;FT62FCCX.h: 1674: unsigned WAKUP : 1;
+[; ;FT62FCCX.h: 1675: };
+[; ;FT62FCCX.h: 1676: } SPIIERbits @ 0x0193;
+"1681
+[v _SPICR1 `Vuc ~T0 @X0 1 e@404 ]
+[; ;FT62FCCX.h: 1681: volatile unsigned char SPICR1 @ 0x0194;
+"1683
+[v _LSBFIRST `Vb ~T0 @X0 1 e@3232 ]
+[; ;FT62FCCX.h: 1683: volatile bit LSBFIRST @ ((unsigned)&SPICR1*8)+0;
+"1684
+[v _CRCEN `Vb ~T0 @X0 1 e@3233 ]
+[; ;FT62FCCX.h: 1684: volatile bit CRCEN @ ((unsigned)&SPICR1*8)+1;
+"1685
+[v _CRCNXT `Vb ~T0 @X0 1 e@3234 ]
+[; ;FT62FCCX.h: 1685: volatile bit CRCNXT @ ((unsigned)&SPICR1*8)+2;
+"1686
+[v _SSM `Vb ~T0 @X0 1 e@3235 ]
+[; ;FT62FCCX.h: 1686: volatile bit SSM @ ((unsigned)&SPICR1*8)+3;
+"1687
+[v _SSI `Vb ~T0 @X0 1 e@3236 ]
+[; ;FT62FCCX.h: 1687: volatile bit SSI @ ((unsigned)&SPICR1*8)+4;
+"1688
+[v _RXONLY `Vb ~T0 @X0 1 e@3237 ]
+[; ;FT62FCCX.h: 1688: volatile bit RXONLY @ ((unsigned)&SPICR1*8)+5;
+"1689
+[v _BDOE `Vb ~T0 @X0 1 e@3238 ]
+[; ;FT62FCCX.h: 1689: volatile bit BDOE @ ((unsigned)&SPICR1*8)+6;
+"1690
+[v _BDM `Vb ~T0 @X0 1 e@3239 ]
+[; ;FT62FCCX.h: 1690: volatile bit BDM @ ((unsigned)&SPICR1*8)+7;
+"1703
+[v _SPICR1bits `VS149 ~T0 @X0 1 e@404 ]
+[; ;FT62FCCX.h: 1692: volatile union {
+[; ;FT62FCCX.h: 1693: struct {
+[; ;FT62FCCX.h: 1694: unsigned LSBFIRST : 1;
+[; ;FT62FCCX.h: 1695: unsigned CRCEN : 1;
+[; ;FT62FCCX.h: 1696: unsigned CRCNXT : 1;
+[; ;FT62FCCX.h: 1697: unsigned SSM : 1;
+[; ;FT62FCCX.h: 1698: unsigned SSI : 1;
+[; ;FT62FCCX.h: 1699: unsigned RXONLY : 1;
+[; ;FT62FCCX.h: 1700: unsigned BDOE : 1;
+[; ;FT62FCCX.h: 1701: unsigned BDM : 1;
+[; ;FT62FCCX.h: 1702: };
+[; ;FT62FCCX.h: 1703: } SPICR1bits @ 0x0194;
+"1708
+[v _SPISTAT `Vuc ~T0 @X0 1 e@405 ]
+[; ;FT62FCCX.h: 1708: volatile unsigned char SPISTAT @ 0x0195;
+"1710
+[v _CRCERR `Vb ~T0 @X0 1 e@3240 ]
+[; ;FT62FCCX.h: 1710: volatile bit CRCERR @ ((unsigned)&SPISTAT*8)+0;
+"1711
+[v _WKF `Vb ~T0 @X0 1 e@3241 ]
+[; ;FT62FCCX.h: 1711: volatile bit WKF @ ((unsigned)&SPISTAT*8)+1;
+"1712
+[v _RXOVRN `Vb ~T0 @X0 1 e@3244 ]
+[; ;FT62FCCX.h: 1712: volatile bit RXOVRN @ ((unsigned)&SPISTAT*8)+4;
+"1713
+[v _MODF `Vb ~T0 @X0 1 e@3245 ]
+[; ;FT62FCCX.h: 1713: volatile bit MODF @ ((unsigned)&SPISTAT*8)+5;
+"1714
+[v _WCOL `Vb ~T0 @X0 1 e@3246 ]
+[; ;FT62FCCX.h: 1714: volatile bit WCOL @ ((unsigned)&SPISTAT*8)+6;
+"1715
+[v _SPIF `Vb ~T0 @X0 1 e@3247 ]
+[; ;FT62FCCX.h: 1715: volatile bit SPIF @ ((unsigned)&SPISTAT*8)+7;
+"1727
+[v _SPISTATbits `VS151 ~T0 @X0 1 e@405 ]
+[; ;FT62FCCX.h: 1717: volatile union {
+[; ;FT62FCCX.h: 1718: struct {
+[; ;FT62FCCX.h: 1719: unsigned CRCERR : 1;
+[; ;FT62FCCX.h: 1720: unsigned WKF : 1;
+[; ;FT62FCCX.h: 1721: unsigned : 2;
+[; ;FT62FCCX.h: 1722: unsigned RXOVRN : 1;
+[; ;FT62FCCX.h: 1723: unsigned MODF : 1;
+[; ;FT62FCCX.h: 1724: unsigned WCOL : 1;
+[; ;FT62FCCX.h: 1725: unsigned SPIF : 1;
+[; ;FT62FCCX.h: 1726: };
+[; ;FT62FCCX.h: 1727: } SPISTATbits @ 0x0195;
+"1731
+[v _I2CCR1 `Vuc ~T0 @X0 1 e@406 ]
+[; ;FT62FCCX.h: 1731: volatile unsigned char I2CCR1 @ 0x0196;
+"1733
+[v _I2CEN `Vb ~T0 @X0 1 e@3248 ]
+[; ;FT62FCCX.h: 1733: volatile bit I2CEN @ ((unsigned)&I2CCR1*8)+0;
+"1734
+[v _MASTER `Vb ~T0 @X0 1 e@3249 ]
+[; ;FT62FCCX.h: 1734: volatile bit MASTER @ ((unsigned)&I2CCR1*8)+1;
+"1735
+[v _START `Vb ~T0 @X0 1 e@3250 ]
+[; ;FT62FCCX.h: 1735: volatile bit START @ ((unsigned)&I2CCR1*8)+2;
+"1736
+[v _WRN `Vb ~T0 @X0 1 e@3251 ]
+[; ;FT62FCCX.h: 1736: volatile bit WRN @ ((unsigned)&I2CCR1*8)+3;
+"1737
+[v _STOP `Vb ~T0 @X0 1 e@3252 ]
+[; ;FT62FCCX.h: 1737: volatile bit STOP @ ((unsigned)&I2CCR1*8)+4;
+"1738
+[v _ADDRM `Vb ~T0 @X0 1 e@3253 ]
+[; ;FT62FCCX.h: 1738: volatile bit ADDRM @ ((unsigned)&I2CCR1*8)+5;
+"1739
+[v _STRET `Vb ~T0 @X0 1 e@3255 ]
+[; ;FT62FCCX.h: 1739: volatile bit STRET @ ((unsigned)&I2CCR1*8)+7;
+"1752
+[v _I2CCR1bits `VS153 ~T0 @X0 1 e@406 ]
+[; ;FT62FCCX.h: 1741: volatile union {
+[; ;FT62FCCX.h: 1742: struct {
+[; ;FT62FCCX.h: 1743: unsigned I2CEN : 1;
+[; ;FT62FCCX.h: 1744: unsigned MASTER : 1;
+[; ;FT62FCCX.h: 1745: unsigned START : 1;
+[; ;FT62FCCX.h: 1746: unsigned WRN : 1;
+[; ;FT62FCCX.h: 1747: unsigned STOP : 1;
+[; ;FT62FCCX.h: 1748: unsigned ADDRM : 1;
+[; ;FT62FCCX.h: 1749: unsigned : 1;
+[; ;FT62FCCX.h: 1750: unsigned STRET : 1;
+[; ;FT62FCCX.h: 1751: };
+[; ;FT62FCCX.h: 1752: } I2CCR1bits @ 0x0196;
+"1756
+[v _I2CCR2 `Vuc ~T0 @X0 1 e@407 ]
+[; ;FT62FCCX.h: 1756: volatile unsigned char I2CCR2 @ 0x0197;
+"1758
+[v _I2CIE `Vb ~T0 @X0 1 e@3256 ]
+[; ;FT62FCCX.h: 1758: volatile bit I2CIE @ ((unsigned)&I2CCR2*8)+0;
+"1759
+[v _DUTY `Vb ~T0 @X0 1 e@3260 ]
+[; ;FT62FCCX.h: 1759: volatile bit DUTY @ ((unsigned)&I2CCR2*8)+4;
+"1760
+[v _NACK `Vb ~T0 @X0 1 e@3261 ]
+[; ;FT62FCCX.h: 1760: volatile bit NACK @ ((unsigned)&I2CCR2*8)+5;
+"1761
+[v _I2CADDRH0 `Vb ~T0 @X0 1 e@3262 ]
+[; ;FT62FCCX.h: 1761: volatile bit I2CADDRH0 @ ((unsigned)&I2CCR2*8)+6;
+"1762
+[v _I2CADDRH1 `Vb ~T0 @X0 1 e@3263 ]
+[; ;FT62FCCX.h: 1762: volatile bit I2CADDRH1 @ ((unsigned)&I2CCR2*8)+7;
+"1774
+[v _I2CCR2bits `VS155 ~T0 @X0 1 e@407 ]
+[; ;FT62FCCX.h: 1764: volatile union {
+[; ;FT62FCCX.h: 1765: struct {
+[; ;FT62FCCX.h: 1766: unsigned I2CIE : 1;
+[; ;FT62FCCX.h: 1767: unsigned : 3;
+[; ;FT62FCCX.h: 1768: unsigned DUTY : 1;
+[; ;FT62FCCX.h: 1769: unsigned NACK : 1;
+[; ;FT62FCCX.h: 1770: unsigned STOP : 1;
+[; ;FT62FCCX.h: 1771: unsigned I2CADDRH0 : 1;
+[; ;FT62FCCX.h: 1772: unsigned I2CADDRH1 : 1;
+[; ;FT62FCCX.h: 1773: };
+[; ;FT62FCCX.h: 1774: } I2CCR2bits @ 0x0197;
+"1778
+[v _I2CADDR `Vuc ~T0 @X0 1 e@408 ]
+[; ;FT62FCCX.h: 1778: volatile unsigned char I2CADDR @ 0x0198;
+"1782
+[v _I2CCCR `Vuc ~T0 @X0 1 e@409 ]
+[; ;FT62FCCX.h: 1782: volatile unsigned char I2CCCR @ 0x0199;
+"1786
+[v _I2CDAT `Vuc ~T0 @X0 1 e@410 ]
+[; ;FT62FCCX.h: 1786: volatile unsigned char I2CDAT @ 0x019A;
+"1791
+[v _I2CISR `Vuc ~T0 @X0 1 e@414 ]
+[; ;FT62FCCX.h: 1791: volatile unsigned char I2CISR @ 0x019E;
+"1793
+[v _IICTXEF `Vb ~T0 @X0 1 e@3312 ]
+[; ;FT62FCCX.h: 1793: volatile bit IICTXEF @ ((unsigned)&I2CISR*8)+0;
+"1794
+[v _IICRXNEF `Vb ~T0 @X0 1 e@3313 ]
+[; ;FT62FCCX.h: 1794: volatile bit IICRXNEF @ ((unsigned)&I2CISR*8)+1;
+"1795
+[v _BUSERR `Vb ~T0 @X0 1 e@3314 ]
+[; ;FT62FCCX.h: 1795: volatile bit BUSERR @ ((unsigned)&I2CISR*8)+2;
+"1796
+[v _DIRF `Vb ~T0 @X0 1 e@3314 ]
+[; ;FT62FCCX.h: 1796: volatile bit DIRF @ ((unsigned)&I2CISR*8)+2;
+"1797
+[v _I2CBUSY `Vb ~T0 @X0 1 e@3315 ]
+[; ;FT62FCCX.h: 1797: volatile bit I2CBUSY @ ((unsigned)&I2CISR*8)+3;
+"1798
+[v _NACKF `Vb ~T0 @X0 1 e@3316 ]
+[; ;FT62FCCX.h: 1798: volatile bit NACKF @ ((unsigned)&I2CISR*8)+4;
+"1799
+[v _ADDRF `Vb ~T0 @X0 1 e@3317 ]
+[; ;FT62FCCX.h: 1799: volatile bit ADDRF @ ((unsigned)&I2CISR*8)+5;
+"1800
+[v _STOPF `Vb ~T0 @X0 1 e@3318 ]
+[; ;FT62FCCX.h: 1800: volatile bit STOPF @ ((unsigned)&I2CISR*8)+6;
+"1801
+[v _HOLDF `Vb ~T0 @X0 1 e@3319 ]
+[; ;FT62FCCX.h: 1801: volatile bit HOLDF @ ((unsigned)&I2CISR*8)+7;
+"1818
+[v _I2CISRbits `VS157 ~T0 @X0 1 e@414 ]
+[; ;FT62FCCX.h: 1803: volatile union {
+[; ;FT62FCCX.h: 1804: struct {
+[; ;FT62FCCX.h: 1805: unsigned IICTXEF : 1;
+[; ;FT62FCCX.h: 1806: unsigned IICRXNEF : 1;
+[; ;FT62FCCX.h: 1807: unsigned BUSERR : 1;
+[; ;FT62FCCX.h: 1808: unsigned I2CBUSY : 1;
+[; ;FT62FCCX.h: 1809: unsigned NACKF : 1;
+[; ;FT62FCCX.h: 1810: unsigned ADDRF : 1;
+[; ;FT62FCCX.h: 1811: unsigned STOPF : 1;
+[; ;FT62FCCX.h: 1812: unsigned HOLDF : 1;
+[; ;FT62FCCX.h: 1813: };
+[; ;FT62FCCX.h: 1814: struct {
+[; ;FT62FCCX.h: 1815: unsigned : 2;
+[; ;FT62FCCX.h: 1816: unsigned DIRF : 1;
+[; ;FT62FCCX.h: 1817: };
+[; ;FT62FCCX.h: 1818: } I2CISRbits @ 0x019E;
+"1822
+[v _UR0STAT `Vuc ~T0 @X0 1 e@415 ]
+[; ;FT62FCCX.h: 1822: volatile unsigned char UR0STAT @ 0x019F;
+"1824
+[v _UR0TXEF `Vb ~T0 @X0 1 e@3320 ]
+[; ;FT62FCCX.h: 1824: volatile bit UR0TXEF @ ((unsigned)&UR0STAT*8)+0;
+"1825
+[v _UR0RXNEF `Vb ~T0 @X0 1 e@3321 ]
+[; ;FT62FCCX.h: 1825: volatile bit UR0RXNEF @ ((unsigned)&UR0STAT*8)+1;
+"1826
+[v _UR0FEF `Vb ~T0 @X0 1 e@3322 ]
+[; ;FT62FCCX.h: 1826: volatile bit UR0FEF @ ((unsigned)&UR0STAT*8)+2;
+"1827
+[v _UR0RXFULL `Vb ~T0 @X0 1 e@3323 ]
+[; ;FT62FCCX.h: 1827: volatile bit UR0RXFULL @ ((unsigned)&UR0STAT*8)+3;
+"1828
+[v _UR0PEF `Vb ~T0 @X0 1 e@3324 ]
+[; ;FT62FCCX.h: 1828: volatile bit UR0PEF @ ((unsigned)&UR0STAT*8)+4;
+"1829
+[v _UR0OVF `Vb ~T0 @X0 1 e@3325 ]
+[; ;FT62FCCX.h: 1829: volatile bit UR0OVF @ ((unsigned)&UR0STAT*8)+5;
+"1830
+[v _UR0TXBSY `Vb ~T0 @X0 1 e@3326 ]
+[; ;FT62FCCX.h: 1830: volatile bit UR0TXBSY @ ((unsigned)&UR0STAT*8)+6;
+"1842
+[v _UR0STATbits `VS160 ~T0 @X0 1 e@415 ]
+[; ;FT62FCCX.h: 1832: volatile union {
+[; ;FT62FCCX.h: 1833: struct {
+[; ;FT62FCCX.h: 1834: unsigned UR0TXEF : 1;
+[; ;FT62FCCX.h: 1835: unsigned UR0RXNEF : 1;
+[; ;FT62FCCX.h: 1836: unsigned UR0FEF : 1;
+[; ;FT62FCCX.h: 1837: unsigned UR0RXFULL : 1;
+[; ;FT62FCCX.h: 1838: unsigned UR0PEF : 1;
+[; ;FT62FCCX.h: 1839: unsigned UR0OVF : 1;
+[; ;FT62FCCX.h: 1840: unsigned UR0TXBSY : 1;
+[; ;FT62FCCX.h: 1841: };
+[; ;FT62FCCX.h: 1842: } UR0STATbits @ 0x019F;
+"1850
+[v _ODCONA `Vuc ~T0 @X0 1 e@5 ]
+[; ;FT62FCCX.h: 1850: volatile unsigned char ODCONA @ (0x0205-0X200);
+"1852
+[v _ODCONA0 `Vb ~T0 @X0 1 e@40 ]
+[; ;FT62FCCX.h: 1852: volatile bit ODCONA0 @ ((unsigned)&ODCONA*8)+0;
+"1853
+[v _ODCONA1 `Vb ~T0 @X0 1 e@41 ]
+[; ;FT62FCCX.h: 1853: volatile bit ODCONA1 @ ((unsigned)&ODCONA*8)+1;
+"1854
+[v _ODCONA2 `Vb ~T0 @X0 1 e@42 ]
+[; ;FT62FCCX.h: 1854: volatile bit ODCONA2 @ ((unsigned)&ODCONA*8)+2;
+"1855
+[v _ODCONA3 `Vb ~T0 @X0 1 e@43 ]
+[; ;FT62FCCX.h: 1855: volatile bit ODCONA3 @ ((unsigned)&ODCONA*8)+3;
+"1856
+[v _ODCONA4 `Vb ~T0 @X0 1 e@44 ]
+[; ;FT62FCCX.h: 1856: volatile bit ODCONA4 @ ((unsigned)&ODCONA*8)+4;
+"1857
+[v _ODCONA5 `Vb ~T0 @X0 1 e@45 ]
+[; ;FT62FCCX.h: 1857: volatile bit ODCONA5 @ ((unsigned)&ODCONA*8)+5;
+"1858
+[v _ODCONA6 `Vb ~T0 @X0 1 e@46 ]
+[; ;FT62FCCX.h: 1858: volatile bit ODCONA6 @ ((unsigned)&ODCONA*8)+6;
+"1859
+[v _ODCONA7 `Vb ~T0 @X0 1 e@47 ]
+[; ;FT62FCCX.h: 1859: volatile bit ODCONA7 @ ((unsigned)&ODCONA*8)+7;
+"1875
+[v _ODCONAbits `VS162 ~T0 @X0 1 e@5 ]
+[; ;FT62FCCX.h: 1861: volatile union {
+[; ;FT62FCCX.h: 1862: struct {
+[; ;FT62FCCX.h: 1863: unsigned ODCONA0 : 1;
+[; ;FT62FCCX.h: 1864: unsigned ODCONA1 : 1;
+[; ;FT62FCCX.h: 1865: unsigned ODCONA2 : 1;
+[; ;FT62FCCX.h: 1866: unsigned ODCONA3 : 1;
+[; ;FT62FCCX.h: 1867: unsigned ODCONA4 : 1;
+[; ;FT62FCCX.h: 1868: unsigned ODCONA5 : 1;
+[; ;FT62FCCX.h: 1869: unsigned ODCONA6 : 1;
+[; ;FT62FCCX.h: 1870: unsigned ODCONA7 : 1;
+[; ;FT62FCCX.h: 1871: };
+[; ;FT62FCCX.h: 1872: struct {
+[; ;FT62FCCX.h: 1873: unsigned ODCONA : 8;
+[; ;FT62FCCX.h: 1874: };
+[; ;FT62FCCX.h: 1875: } ODCONAbits @ (0x0205-0X200);
+"1879
+[v _ODCONB `Vuc ~T0 @X0 1 e@6 ]
+[; ;FT62FCCX.h: 1879: volatile unsigned char ODCONB @ (0x0206-0X200);
+"1881
+[v _ODCONB0 `Vb ~T0 @X0 1 e@48 ]
+[; ;FT62FCCX.h: 1881: volatile bit ODCONB0 @ ((unsigned)&ODCONB*8)+0;
+"1882
+[v _ODCONB1 `Vb ~T0 @X0 1 e@49 ]
+[; ;FT62FCCX.h: 1882: volatile bit ODCONB1 @ ((unsigned)&ODCONB*8)+1;
+"1883
+[v _ODCONB2 `Vb ~T0 @X0 1 e@50 ]
+[; ;FT62FCCX.h: 1883: volatile bit ODCONB2 @ ((unsigned)&ODCONB*8)+2;
+"1884
+[v _ODCONB3 `Vb ~T0 @X0 1 e@51 ]
+[; ;FT62FCCX.h: 1884: volatile bit ODCONB3 @ ((unsigned)&ODCONB*8)+3;
+"1885
+[v _ODCONB4 `Vb ~T0 @X0 1 e@52 ]
+[; ;FT62FCCX.h: 1885: volatile bit ODCONB4 @ ((unsigned)&ODCONB*8)+4;
+"1886
+[v _ODCONB5 `Vb ~T0 @X0 1 e@53 ]
+[; ;FT62FCCX.h: 1886: volatile bit ODCONB5 @ ((unsigned)&ODCONB*8)+5;
+"1887
+[v _ODCONB6 `Vb ~T0 @X0 1 e@54 ]
+[; ;FT62FCCX.h: 1887: volatile bit ODCONB6 @ ((unsigned)&ODCONB*8)+6;
+"1888
+[v _ODCONB7 `Vb ~T0 @X0 1 e@55 ]
+[; ;FT62FCCX.h: 1888: volatile bit ODCONB7 @ ((unsigned)&ODCONB*8)+7;
+"1904
+[v _ODCONBbits `VS165 ~T0 @X0 1 e@6 ]
+[; ;FT62FCCX.h: 1890: volatile union {
+[; ;FT62FCCX.h: 1891: struct {
+[; ;FT62FCCX.h: 1892: unsigned ODCONB0 : 1;
+[; ;FT62FCCX.h: 1893: unsigned ODCONB1 : 1;
+[; ;FT62FCCX.h: 1894: unsigned ODCONB2 : 1;
+[; ;FT62FCCX.h: 1895: unsigned ODCONB3 : 1;
+[; ;FT62FCCX.h: 1896: unsigned ODCONB4 : 1;
+[; ;FT62FCCX.h: 1897: unsigned ODCONB5 : 1;
+[; ;FT62FCCX.h: 1898: unsigned ODCONB6 : 1;
+[; ;FT62FCCX.h: 1899: unsigned ODCONB7 : 1;
+[; ;FT62FCCX.h: 1900: };
+[; ;FT62FCCX.h: 1901: struct {
+[; ;FT62FCCX.h: 1902: unsigned ODCONB : 8;
+[; ;FT62FCCX.h: 1903: };
+[; ;FT62FCCX.h: 1904: } ODCONBbits @ (0x0206-0X200);
+"1908
+[v _ODCONC `Vuc ~T0 @X0 1 e@7 ]
+[; ;FT62FCCX.h: 1908: volatile unsigned char ODCONC @ (0x0207-0X200);
+"1910
+[v _ODCONC0 `Vb ~T0 @X0 1 e@56 ]
+[; ;FT62FCCX.h: 1910: volatile bit ODCONC0 @ ((unsigned)&ODCONC*8)+0;
+"1911
+[v _ODCONC1 `Vb ~T0 @X0 1 e@57 ]
+[; ;FT62FCCX.h: 1911: volatile bit ODCONC1 @ ((unsigned)&ODCONC*8)+1;
+"1912
+[v _ODCONC2 `Vb ~T0 @X0 1 e@58 ]
+[; ;FT62FCCX.h: 1912: volatile bit ODCONC2 @ ((unsigned)&ODCONC*8)+2;
+"1913
+[v _ODCONC3 `Vb ~T0 @X0 1 e@59 ]
+[; ;FT62FCCX.h: 1913: volatile bit ODCONC3 @ ((unsigned)&ODCONC*8)+3;
+"1914
+[v _ODCONC4 `Vb ~T0 @X0 1 e@60 ]
+[; ;FT62FCCX.h: 1914: volatile bit ODCONC4 @ ((unsigned)&ODCONC*8)+4;
+"1915
+[v _ODCONC5 `Vb ~T0 @X0 1 e@61 ]
+[; ;FT62FCCX.h: 1915: volatile bit ODCONC5 @ ((unsigned)&ODCONC*8)+5;
+"1916
+[v _ODCONC6 `Vb ~T0 @X0 1 e@62 ]
+[; ;FT62FCCX.h: 1916: volatile bit ODCONC6 @ ((unsigned)&ODCONC*8)+6;
+"1917
+[v _ODCONC7 `Vb ~T0 @X0 1 e@63 ]
+[; ;FT62FCCX.h: 1917: volatile bit ODCONC7 @ ((unsigned)&ODCONC*8)+7;
+"1933
+[v _ODCONCbits `VS168 ~T0 @X0 1 e@7 ]
+[; ;FT62FCCX.h: 1919: volatile union {
+[; ;FT62FCCX.h: 1920: struct {
+[; ;FT62FCCX.h: 1921: unsigned ODCONC0 : 1;
+[; ;FT62FCCX.h: 1922: unsigned ODCONC1 : 1;
+[; ;FT62FCCX.h: 1923: unsigned ODCONC2 : 1;
+[; ;FT62FCCX.h: 1924: unsigned ODCONC3 : 1;
+[; ;FT62FCCX.h: 1925: unsigned ODCONC4 : 1;
+[; ;FT62FCCX.h: 1926: unsigned ODCONC5 : 1;
+[; ;FT62FCCX.h: 1927: unsigned ODCONC6 : 1;
+[; ;FT62FCCX.h: 1928: unsigned ODCONC7 : 1;
+[; ;FT62FCCX.h: 1929: };
+[; ;FT62FCCX.h: 1930: struct {
+[; ;FT62FCCX.h: 1931: unsigned ODCONC : 8;
+[; ;FT62FCCX.h: 1932: };
+[; ;FT62FCCX.h: 1933: } ODCONCbits @ (0x0207-0X200);
+"1937
+[v _ODCOND `Vuc ~T0 @X0 1 e@8 ]
+[; ;FT62FCCX.h: 1937: volatile unsigned char ODCOND @ (0x0208-0X200);
+"1939
+[v _ODCOND0 `Vb ~T0 @X0 1 e@64 ]
+[; ;FT62FCCX.h: 1939: volatile bit ODCOND0 @ ((unsigned)&ODCOND*8)+0;
+"1940
+[v _ODCOND1 `Vb ~T0 @X0 1 e@65 ]
+[; ;FT62FCCX.h: 1940: volatile bit ODCOND1 @ ((unsigned)&ODCOND*8)+1;
+"1941
+[v _ODCOND2 `Vb ~T0 @X0 1 e@66 ]
+[; ;FT62FCCX.h: 1941: volatile bit ODCOND2 @ ((unsigned)&ODCOND*8)+2;
+"1942
+[v _ODCOND3 `Vb ~T0 @X0 1 e@67 ]
+[; ;FT62FCCX.h: 1942: volatile bit ODCOND3 @ ((unsigned)&ODCOND*8)+3;
+"1943
+[v _ODCOND4 `Vb ~T0 @X0 1 e@68 ]
+[; ;FT62FCCX.h: 1943: volatile bit ODCOND4 @ ((unsigned)&ODCOND*8)+4;
+"1944
+[v _ODCOND5 `Vb ~T0 @X0 1 e@69 ]
+[; ;FT62FCCX.h: 1944: volatile bit ODCOND5 @ ((unsigned)&ODCOND*8)+5;
+"1958
+[v _ODCONDbits `VS171 ~T0 @X0 1 e@8 ]
+[; ;FT62FCCX.h: 1946: volatile union {
+[; ;FT62FCCX.h: 1947: struct {
+[; ;FT62FCCX.h: 1948: unsigned ODCOND0 : 1;
+[; ;FT62FCCX.h: 1949: unsigned ODCOND1 : 1;
+[; ;FT62FCCX.h: 1950: unsigned ODCOND2 : 1;
+[; ;FT62FCCX.h: 1951: unsigned ODCOND3 : 1;
+[; ;FT62FCCX.h: 1952: unsigned ODCOND4 : 1;
+[; ;FT62FCCX.h: 1953: unsigned ODCOND5 : 1;
+[; ;FT62FCCX.h: 1954: };
+[; ;FT62FCCX.h: 1955: struct {
+[; ;FT62FCCX.h: 1956: unsigned ODCOND : 6;
+[; ;FT62FCCX.h: 1957: };
+[; ;FT62FCCX.h: 1958: } ODCONDbits @ (0x0208-0X200);
+"1962
+[v _SCKCFG `Vuc ~T0 @X0 1 e@9 ]
+[; ;FT62FCCX.h: 1962: volatile unsigned char SCKCFG @ (0x0209-0X200);
+"1964
+[v _SCKOE `Vb ~T0 @X0 1 e@73 ]
+[; ;FT62FCCX.h: 1964: volatile bit SCKOE @ ((unsigned)&SCKCFG*8)+1;
+"1965
+[v _SCKEN `Vb ~T0 @X0 1 e@79 ]
+[; ;FT62FCCX.h: 1965: volatile bit SCKEN @ ((unsigned)&SCKCFG*8)+7;
+"1974
+[v _SCKCFGbits `VS174 ~T0 @X0 1 e@9 ]
+[; ;FT62FCCX.h: 1967: volatile union {
+[; ;FT62FCCX.h: 1968: struct {
+[; ;FT62FCCX.h: 1969: unsigned : 1;
+[; ;FT62FCCX.h: 1970: unsigned SCKOE : 1;
+[; ;FT62FCCX.h: 1971: unsigned : 5;
+[; ;FT62FCCX.h: 1972: unsigned SCKEN : 1;
+[; ;FT62FCCX.h: 1973: };
+[; ;FT62FCCX.h: 1974: } SCKCFGbits @ (0x0209-0X200);
+"1978
+[v _PSRCAL `Vuc ~T0 @X0 1 e@12 ]
+[; ;FT62FCCX.h: 1978: volatile unsigned char PSRCAL @ (0x020C-0X200);
+"1980
+[v _PSRCAL0 `Vb ~T0 @X0 1 e@96 ]
+[; ;FT62FCCX.h: 1980: volatile bit PSRCAL0 @ ((unsigned)&PSRCAL*8)+0;
+"1981
+[v _PSRCAL1 `Vb ~T0 @X0 1 e@97 ]
+[; ;FT62FCCX.h: 1981: volatile bit PSRCAL1 @ ((unsigned)&PSRCAL*8)+1;
+"1982
+[v _PSRCAL2 `Vb ~T0 @X0 1 e@98 ]
+[; ;FT62FCCX.h: 1982: volatile bit PSRCAL2 @ ((unsigned)&PSRCAL*8)+2;
+"1983
+[v _PSRCAL3 `Vb ~T0 @X0 1 e@99 ]
+[; ;FT62FCCX.h: 1983: volatile bit PSRCAL3 @ ((unsigned)&PSRCAL*8)+3;
+"1984
+[v _PSRCAL4 `Vb ~T0 @X0 1 e@100 ]
+[; ;FT62FCCX.h: 1984: volatile bit PSRCAL4 @ ((unsigned)&PSRCAL*8)+4;
+"1985
+[v _PSRCAL5 `Vb ~T0 @X0 1 e@101 ]
+[; ;FT62FCCX.h: 1985: volatile bit PSRCAL5 @ ((unsigned)&PSRCAL*8)+5;
+"1986
+[v _PSRCAL6 `Vb ~T0 @X0 1 e@102 ]
+[; ;FT62FCCX.h: 1986: volatile bit PSRCAL6 @ ((unsigned)&PSRCAL*8)+6;
+"1987
+[v _PSRCAL7 `Vb ~T0 @X0 1 e@103 ]
+[; ;FT62FCCX.h: 1987: volatile bit PSRCAL7 @ ((unsigned)&PSRCAL*8)+7;
+"2003
+[v _PSRCALbits `VS176 ~T0 @X0 1 e@12 ]
+[; ;FT62FCCX.h: 1989: volatile union {
+[; ;FT62FCCX.h: 1990: struct {
+[; ;FT62FCCX.h: 1991: unsigned PSRCAL0 : 1;
+[; ;FT62FCCX.h: 1992: unsigned PSRCAL1 : 1;
+[; ;FT62FCCX.h: 1993: unsigned PSRCAL2 : 1;
+[; ;FT62FCCX.h: 1994: unsigned PSRCAL3 : 1;
+[; ;FT62FCCX.h: 1995: unsigned PSRCAL4 : 1;
+[; ;FT62FCCX.h: 1996: unsigned PSRCAL5 : 1;
+[; ;FT62FCCX.h: 1997: unsigned PSRCAL6 : 1;
+[; ;FT62FCCX.h: 1998: unsigned PSRCAL7 : 1;
+[; ;FT62FCCX.h: 1999: };
+[; ;FT62FCCX.h: 2000: struct {
+[; ;FT62FCCX.h: 2001: unsigned PSRCAL : 8;
+[; ;FT62FCCX.h: 2002: };
+[; ;FT62FCCX.h: 2003: } PSRCALbits @ (0x020C-0X200);
+"2007
+[v _PSRCAH `Vuc ~T0 @X0 1 e@13 ]
+[; ;FT62FCCX.h: 2007: volatile unsigned char PSRCAH @ (0x020D-0X200);
+"2009
+[v _PSRCAH0 `Vb ~T0 @X0 1 e@104 ]
+[; ;FT62FCCX.h: 2009: volatile bit PSRCAH0 @ ((unsigned)&PSRCAH*8)+0;
+"2010
+[v _PSRCAH1 `Vb ~T0 @X0 1 e@105 ]
+[; ;FT62FCCX.h: 2010: volatile bit PSRCAH1 @ ((unsigned)&PSRCAH*8)+1;
+"2011
+[v _PSRCAH2 `Vb ~T0 @X0 1 e@106 ]
+[; ;FT62FCCX.h: 2011: volatile bit PSRCAH2 @ ((unsigned)&PSRCAH*8)+2;
+"2012
+[v _PSRCAH3 `Vb ~T0 @X0 1 e@107 ]
+[; ;FT62FCCX.h: 2012: volatile bit PSRCAH3 @ ((unsigned)&PSRCAH*8)+3;
+"2013
+[v _PSRCAH4 `Vb ~T0 @X0 1 e@108 ]
+[; ;FT62FCCX.h: 2013: volatile bit PSRCAH4 @ ((unsigned)&PSRCAH*8)+4;
+"2014
+[v _PSRCAH5 `Vb ~T0 @X0 1 e@109 ]
+[; ;FT62FCCX.h: 2014: volatile bit PSRCAH5 @ ((unsigned)&PSRCAH*8)+5;
+"2015
+[v _PSRCAH6 `Vb ~T0 @X0 1 e@110 ]
+[; ;FT62FCCX.h: 2015: volatile bit PSRCAH6 @ ((unsigned)&PSRCAH*8)+6;
+"2016
+[v _PSRCAH7 `Vb ~T0 @X0 1 e@111 ]
+[; ;FT62FCCX.h: 2016: volatile bit PSRCAH7 @ ((unsigned)&PSRCAH*8)+7;
+"2032
+[v _PSRCAHbits `VS179 ~T0 @X0 1 e@13 ]
+[; ;FT62FCCX.h: 2018: volatile union {
+[; ;FT62FCCX.h: 2019: struct {
+[; ;FT62FCCX.h: 2020: unsigned PSRCAH0 : 1;
+[; ;FT62FCCX.h: 2021: unsigned PSRCAH1 : 1;
+[; ;FT62FCCX.h: 2022: unsigned PSRCAH2 : 1;
+[; ;FT62FCCX.h: 2023: unsigned PSRCAH3 : 1;
+[; ;FT62FCCX.h: 2024: unsigned PSRCAH4 : 1;
+[; ;FT62FCCX.h: 2025: unsigned PSRCAH5 : 1;
+[; ;FT62FCCX.h: 2026: unsigned PSRCAH6 : 1;
+[; ;FT62FCCX.h: 2027: unsigned PSRCAH7 : 1;
+[; ;FT62FCCX.h: 2028: };
+[; ;FT62FCCX.h: 2029: struct {
+[; ;FT62FCCX.h: 2030: unsigned PSRCAH : 8;
+[; ;FT62FCCX.h: 2031: };
+[; ;FT62FCCX.h: 2032: } PSRCAHbits @ (0x020D-0X200);
+"2037
+[v _PSRCBL `Vuc ~T0 @X0 1 e@14 ]
+[; ;FT62FCCX.h: 2037: volatile unsigned char PSRCBL @ (0x020E-0X200);
+"2039
+[v _PSRCBL0 `Vb ~T0 @X0 1 e@112 ]
+[; ;FT62FCCX.h: 2039: volatile bit PSRCBL0 @ ((unsigned)&PSRCBL*8)+0;
+"2040
+[v _PSRCBL1 `Vb ~T0 @X0 1 e@113 ]
+[; ;FT62FCCX.h: 2040: volatile bit PSRCBL1 @ ((unsigned)&PSRCBL*8)+1;
+"2041
+[v _PSRCBL2 `Vb ~T0 @X0 1 e@114 ]
+[; ;FT62FCCX.h: 2041: volatile bit PSRCBL2 @ ((unsigned)&PSRCBL*8)+2;
+"2042
+[v _PSRCBL3 `Vb ~T0 @X0 1 e@115 ]
+[; ;FT62FCCX.h: 2042: volatile bit PSRCBL3 @ ((unsigned)&PSRCBL*8)+3;
+"2043
+[v _PSRCBL4 `Vb ~T0 @X0 1 e@116 ]
+[; ;FT62FCCX.h: 2043: volatile bit PSRCBL4 @ ((unsigned)&PSRCBL*8)+4;
+"2044
+[v _PSRCBL5 `Vb ~T0 @X0 1 e@117 ]
+[; ;FT62FCCX.h: 2044: volatile bit PSRCBL5 @ ((unsigned)&PSRCBL*8)+5;
+"2045
+[v _PSRCBL6 `Vb ~T0 @X0 1 e@118 ]
+[; ;FT62FCCX.h: 2045: volatile bit PSRCBL6 @ ((unsigned)&PSRCBL*8)+6;
+"2046
+[v _PSRCBL7 `Vb ~T0 @X0 1 e@119 ]
+[; ;FT62FCCX.h: 2046: volatile bit PSRCBL7 @ ((unsigned)&PSRCBL*8)+7;
+"2062
+[v _PSRCBLbits `VS182 ~T0 @X0 1 e@14 ]
+[; ;FT62FCCX.h: 2048: volatile union {
+[; ;FT62FCCX.h: 2049: struct {
+[; ;FT62FCCX.h: 2050: unsigned PSRCBL0 : 1;
+[; ;FT62FCCX.h: 2051: unsigned PSRCBL1 : 1;
+[; ;FT62FCCX.h: 2052: unsigned PSRCBL2 : 1;
+[; ;FT62FCCX.h: 2053: unsigned PSRCBL3 : 1;
+[; ;FT62FCCX.h: 2054: unsigned PSRCBL4 : 1;
+[; ;FT62FCCX.h: 2055: unsigned PSRCBL5 : 1;
+[; ;FT62FCCX.h: 2056: unsigned PSRCBL6 : 1;
+[; ;FT62FCCX.h: 2057: unsigned PSRCBL7 : 1;
+[; ;FT62FCCX.h: 2058: };
+[; ;FT62FCCX.h: 2059: struct {
+[; ;FT62FCCX.h: 2060: unsigned PSRCBL : 8;
+[; ;FT62FCCX.h: 2061: };
+[; ;FT62FCCX.h: 2062: } PSRCBLbits @ (0x020E-0X200);
+"2066
+[v _PSRCBH `Vuc ~T0 @X0 1 e@15 ]
+[; ;FT62FCCX.h: 2066: volatile unsigned char PSRCBH @ (0x020F-0X200);
+"2068
+[v _PSRCBH0 `Vb ~T0 @X0 1 e@120 ]
+[; ;FT62FCCX.h: 2068: volatile bit PSRCBH0 @ ((unsigned)&PSRCBH*8)+0;
+"2069
+[v _PSRCBH1 `Vb ~T0 @X0 1 e@121 ]
+[; ;FT62FCCX.h: 2069: volatile bit PSRCBH1 @ ((unsigned)&PSRCBH*8)+1;
+"2070
+[v _PSRCBH2 `Vb ~T0 @X0 1 e@122 ]
+[; ;FT62FCCX.h: 2070: volatile bit PSRCBH2 @ ((unsigned)&PSRCBH*8)+2;
+"2071
+[v _PSRCBH3 `Vb ~T0 @X0 1 e@123 ]
+[; ;FT62FCCX.h: 2071: volatile bit PSRCBH3 @ ((unsigned)&PSRCBH*8)+3;
+"2072
+[v _PSRCBH4 `Vb ~T0 @X0 1 e@124 ]
+[; ;FT62FCCX.h: 2072: volatile bit PSRCBH4 @ ((unsigned)&PSRCBH*8)+4;
+"2073
+[v _PSRCBH5 `Vb ~T0 @X0 1 e@125 ]
+[; ;FT62FCCX.h: 2073: volatile bit PSRCBH5 @ ((unsigned)&PSRCBH*8)+5;
+"2074
+[v _PSRCBH6 `Vb ~T0 @X0 1 e@126 ]
+[; ;FT62FCCX.h: 2074: volatile bit PSRCBH6 @ ((unsigned)&PSRCBH*8)+6;
+"2075
+[v _PSRCBH7 `Vb ~T0 @X0 1 e@127 ]
+[; ;FT62FCCX.h: 2075: volatile bit PSRCBH7 @ ((unsigned)&PSRCBH*8)+7;
+"2091
+[v _PSRCBHbits `VS185 ~T0 @X0 1 e@15 ]
+[; ;FT62FCCX.h: 2077: volatile union {
+[; ;FT62FCCX.h: 2078: struct {
+[; ;FT62FCCX.h: 2079: unsigned PSRCBH0 : 1;
+[; ;FT62FCCX.h: 2080: unsigned PSRCBH1 : 1;
+[; ;FT62FCCX.h: 2081: unsigned PSRCBH2 : 1;
+[; ;FT62FCCX.h: 2082: unsigned PSRCBH3 : 1;
+[; ;FT62FCCX.h: 2083: unsigned PSRCBH4 : 1;
+[; ;FT62FCCX.h: 2084: unsigned PSRCBH5 : 1;
+[; ;FT62FCCX.h: 2085: unsigned PSRCBH6 : 1;
+[; ;FT62FCCX.h: 2086: unsigned PSRCBH7 : 1;
+[; ;FT62FCCX.h: 2087: };
+[; ;FT62FCCX.h: 2088: struct {
+[; ;FT62FCCX.h: 2089: unsigned PSRCBH : 8;
+[; ;FT62FCCX.h: 2090: };
+[; ;FT62FCCX.h: 2091: } PSRCBHbits @ (0x020F-0X200);
+"2096
+[v _PSRCCL `Vuc ~T0 @X0 1 e@16 ]
+[; ;FT62FCCX.h: 2096: volatile unsigned char PSRCCL @ (0x0210-0X200);
+"2098
+[v _PSRCCL0 `Vb ~T0 @X0 1 e@128 ]
+[; ;FT62FCCX.h: 2098: volatile bit PSRCCL0 @ ((unsigned)&PSRCCL*8)+0;
+"2099
+[v _PSRCCL1 `Vb ~T0 @X0 1 e@129 ]
+[; ;FT62FCCX.h: 2099: volatile bit PSRCCL1 @ ((unsigned)&PSRCCL*8)+1;
+"2100
+[v _PSRCCL2 `Vb ~T0 @X0 1 e@130 ]
+[; ;FT62FCCX.h: 2100: volatile bit PSRCCL2 @ ((unsigned)&PSRCCL*8)+2;
+"2101
+[v _PSRCCL3 `Vb ~T0 @X0 1 e@131 ]
+[; ;FT62FCCX.h: 2101: volatile bit PSRCCL3 @ ((unsigned)&PSRCCL*8)+3;
+"2102
+[v _PSRCCL4 `Vb ~T0 @X0 1 e@132 ]
+[; ;FT62FCCX.h: 2102: volatile bit PSRCCL4 @ ((unsigned)&PSRCCL*8)+4;
+"2103
+[v _PSRCCL5 `Vb ~T0 @X0 1 e@133 ]
+[; ;FT62FCCX.h: 2103: volatile bit PSRCCL5 @ ((unsigned)&PSRCCL*8)+5;
+"2104
+[v _PSRCCL6 `Vb ~T0 @X0 1 e@134 ]
+[; ;FT62FCCX.h: 2104: volatile bit PSRCCL6 @ ((unsigned)&PSRCCL*8)+6;
+"2105
+[v _PSRCCL7 `Vb ~T0 @X0 1 e@135 ]
+[; ;FT62FCCX.h: 2105: volatile bit PSRCCL7 @ ((unsigned)&PSRCCL*8)+7;
+"2121
+[v _PSRCCLbits `VS188 ~T0 @X0 1 e@16 ]
+[; ;FT62FCCX.h: 2107: volatile union {
+[; ;FT62FCCX.h: 2108: struct {
+[; ;FT62FCCX.h: 2109: unsigned PSRCCL0 : 1;
+[; ;FT62FCCX.h: 2110: unsigned PSRCCL1 : 1;
+[; ;FT62FCCX.h: 2111: unsigned PSRCCL2 : 1;
+[; ;FT62FCCX.h: 2112: unsigned PSRCCL3 : 1;
+[; ;FT62FCCX.h: 2113: unsigned PSRCCL4 : 1;
+[; ;FT62FCCX.h: 2114: unsigned PSRCCL5 : 1;
+[; ;FT62FCCX.h: 2115: unsigned PSRCCL6 : 1;
+[; ;FT62FCCX.h: 2116: unsigned PSRCCL7 : 1;
+[; ;FT62FCCX.h: 2117: };
+[; ;FT62FCCX.h: 2118: struct {
+[; ;FT62FCCX.h: 2119: unsigned PSRCCL : 8;
+[; ;FT62FCCX.h: 2120: };
+[; ;FT62FCCX.h: 2121: } PSRCCLbits @ (0x0210-0X200);
+"2125
+[v _PSRCCH `Vuc ~T0 @X0 1 e@17 ]
+[; ;FT62FCCX.h: 2125: volatile unsigned char PSRCCH @ (0x0211-0X200);
+"2127
+[v _PSRCCH0 `Vb ~T0 @X0 1 e@136 ]
+[; ;FT62FCCX.h: 2127: volatile bit PSRCCH0 @ ((unsigned)&PSRCCH*8)+0;
+"2128
+[v _PSRCCH1 `Vb ~T0 @X0 1 e@137 ]
+[; ;FT62FCCX.h: 2128: volatile bit PSRCCH1 @ ((unsigned)&PSRCCH*8)+1;
+"2129
+[v _PSRCCH2 `Vb ~T0 @X0 1 e@138 ]
+[; ;FT62FCCX.h: 2129: volatile bit PSRCCH2 @ ((unsigned)&PSRCCH*8)+2;
+"2130
+[v _PSRCCH3 `Vb ~T0 @X0 1 e@139 ]
+[; ;FT62FCCX.h: 2130: volatile bit PSRCCH3 @ ((unsigned)&PSRCCH*8)+3;
+"2131
+[v _PSRCCH4 `Vb ~T0 @X0 1 e@140 ]
+[; ;FT62FCCX.h: 2131: volatile bit PSRCCH4 @ ((unsigned)&PSRCCH*8)+4;
+"2132
+[v _PSRCCH5 `Vb ~T0 @X0 1 e@141 ]
+[; ;FT62FCCX.h: 2132: volatile bit PSRCCH5 @ ((unsigned)&PSRCCH*8)+5;
+"2133
+[v _PSRCCH6 `Vb ~T0 @X0 1 e@142 ]
+[; ;FT62FCCX.h: 2133: volatile bit PSRCCH6 @ ((unsigned)&PSRCCH*8)+6;
+"2134
+[v _PSRCCH7 `Vb ~T0 @X0 1 e@143 ]
+[; ;FT62FCCX.h: 2134: volatile bit PSRCCH7 @ ((unsigned)&PSRCCH*8)+7;
+"2150
+[v _PSRCCHbits `VS191 ~T0 @X0 1 e@17 ]
+[; ;FT62FCCX.h: 2136: volatile union {
+[; ;FT62FCCX.h: 2137: struct {
+[; ;FT62FCCX.h: 2138: unsigned PSRCCH0 : 1;
+[; ;FT62FCCX.h: 2139: unsigned PSRCCH1 : 1;
+[; ;FT62FCCX.h: 2140: unsigned PSRCCH2 : 1;
+[; ;FT62FCCX.h: 2141: unsigned PSRCCH3 : 1;
+[; ;FT62FCCX.h: 2142: unsigned PSRCCH4 : 1;
+[; ;FT62FCCX.h: 2143: unsigned PSRCCH5 : 1;
+[; ;FT62FCCX.h: 2144: unsigned PSRCCH6 : 1;
+[; ;FT62FCCX.h: 2145: unsigned PSRCCH7 : 1;
+[; ;FT62FCCX.h: 2146: };
+[; ;FT62FCCX.h: 2147: struct {
+[; ;FT62FCCX.h: 2148: unsigned PSRCCH : 8;
+[; ;FT62FCCX.h: 2149: };
+[; ;FT62FCCX.h: 2150: } PSRCCHbits @ (0x0211-0X200);
+"2154
+[v _PSRCDL `Vuc ~T0 @X0 1 e@18 ]
+[; ;FT62FCCX.h: 2154: volatile unsigned char PSRCDL @ (0x0212-0X200);
+[; ;FT62FCCX.h: 2156: volatile bit PSRCCL0 @ ((unsigned)&PSRCCL*8)+0;
+[; ;FT62FCCX.h: 2157: volatile bit PSRCCL1 @ ((unsigned)&PSRCCL*8)+1;
+[; ;FT62FCCX.h: 2158: volatile bit PSRCCL2 @ ((unsigned)&PSRCCL*8)+2;
+[; ;FT62FCCX.h: 2159: volatile bit PSRCCL3 @ ((unsigned)&PSRCCL*8)+3;
+[; ;FT62FCCX.h: 2160: volatile bit PSRCCL4 @ ((unsigned)&PSRCCL*8)+4;
+[; ;FT62FCCX.h: 2161: volatile bit PSRCCL5 @ ((unsigned)&PSRCCL*8)+5;
+[; ;FT62FCCX.h: 2162: volatile bit PSRCCL6 @ ((unsigned)&PSRCCL*8)+6;
+[; ;FT62FCCX.h: 2163: volatile bit PSRCCL7 @ ((unsigned)&PSRCCL*8)+7;
+"2179
+[v _PSRCDLbits `VS194 ~T0 @X0 1 e@18 ]
+[; ;FT62FCCX.h: 2165: volatile union {
+[; ;FT62FCCX.h: 2166: struct {
+[; ;FT62FCCX.h: 2167: unsigned PSRCCL0 : 1;
+[; ;FT62FCCX.h: 2168: unsigned PSRCCL1 : 1;
+[; ;FT62FCCX.h: 2169: unsigned PSRCCL2 : 1;
+[; ;FT62FCCX.h: 2170: unsigned PSRCCL3 : 1;
+[; ;FT62FCCX.h: 2171: unsigned PSRCCL4 : 1;
+[; ;FT62FCCX.h: 2172: unsigned PSRCCL5 : 1;
+[; ;FT62FCCX.h: 2173: unsigned PSRCCL6 : 1;
+[; ;FT62FCCX.h: 2174: unsigned PSRCCL7 : 1;
+[; ;FT62FCCX.h: 2175: };
+[; ;FT62FCCX.h: 2176: struct {
+[; ;FT62FCCX.h: 2177: unsigned PSRCDL : 8;
+[; ;FT62FCCX.h: 2178: };
+[; ;FT62FCCX.h: 2179: } PSRCDLbits @ (0x0212-0X200);
+"2183
+[v _PSRCDH `Vuc ~T0 @X0 1 e@19 ]
+[; ;FT62FCCX.h: 2183: volatile unsigned char PSRCDH @ (0x0213-0X200);
+"2185
+[v _PSRCDH0 `Vb ~T0 @X0 1 e@152 ]
+[; ;FT62FCCX.h: 2185: volatile bit PSRCDH0 @ ((unsigned)&PSRCDH*8)+0;
+"2186
+[v _PSRCDH1 `Vb ~T0 @X0 1 e@153 ]
+[; ;FT62FCCX.h: 2186: volatile bit PSRCDH1 @ ((unsigned)&PSRCDH*8)+1;
+"2187
+[v _PSRCDH2 `Vb ~T0 @X0 1 e@154 ]
+[; ;FT62FCCX.h: 2187: volatile bit PSRCDH2 @ ((unsigned)&PSRCDH*8)+2;
+"2188
+[v _PSRCDH3 `Vb ~T0 @X0 1 e@155 ]
+[; ;FT62FCCX.h: 2188: volatile bit PSRCDH3 @ ((unsigned)&PSRCDH*8)+3;
+"2202
+[v _PSRCDHbits `VS197 ~T0 @X0 1 e@19 ]
+[; ;FT62FCCX.h: 2191: volatile union {
+[; ;FT62FCCX.h: 2192: struct {
+[; ;FT62FCCX.h: 2193: unsigned PSRCDH0 : 1;
+[; ;FT62FCCX.h: 2194: unsigned PSRCDH1 : 1;
+[; ;FT62FCCX.h: 2195: unsigned PSRCDH2 : 1;
+[; ;FT62FCCX.h: 2196: unsigned PSRCDH3 : 1;
+[; ;FT62FCCX.h: 2198: };
+[; ;FT62FCCX.h: 2199: struct {
+[; ;FT62FCCX.h: 2200: unsigned PSRCDH : 4;
+[; ;FT62FCCX.h: 2201: };
+[; ;FT62FCCX.h: 2202: } PSRCDHbits @ (0x0213-0X200);
+"2206
+[v _PSINKA `Vuc ~T0 @X0 1 e@20 ]
+[; ;FT62FCCX.h: 2206: volatile unsigned char PSINKA @ (0x0214-0X200);
+"2208
+[v _PSINKA0 `Vb ~T0 @X0 1 e@160 ]
+[; ;FT62FCCX.h: 2208: volatile bit PSINKA0 @ ((unsigned)&PSINKA*8)+0;
+"2209
+[v _PSINKA1 `Vb ~T0 @X0 1 e@161 ]
+[; ;FT62FCCX.h: 2209: volatile bit PSINKA1 @ ((unsigned)&PSINKA*8)+1;
+"2210
+[v _PSINKA2 `Vb ~T0 @X0 1 e@162 ]
+[; ;FT62FCCX.h: 2210: volatile bit PSINKA2 @ ((unsigned)&PSINKA*8)+2;
+"2211
+[v _PSINKA3 `Vb ~T0 @X0 1 e@163 ]
+[; ;FT62FCCX.h: 2211: volatile bit PSINKA3 @ ((unsigned)&PSINKA*8)+3;
+"2212
+[v _PSINKA4 `Vb ~T0 @X0 1 e@164 ]
+[; ;FT62FCCX.h: 2212: volatile bit PSINKA4 @ ((unsigned)&PSINKA*8)+4;
+"2213
+[v _PSINKA5 `Vb ~T0 @X0 1 e@165 ]
+[; ;FT62FCCX.h: 2213: volatile bit PSINKA5 @ ((unsigned)&PSINKA*8)+5;
+"2214
+[v _PSINKA6 `Vb ~T0 @X0 1 e@166 ]
+[; ;FT62FCCX.h: 2214: volatile bit PSINKA6 @ ((unsigned)&PSINKA*8)+6;
+"2215
+[v _PSINKA7 `Vb ~T0 @X0 1 e@167 ]
+[; ;FT62FCCX.h: 2215: volatile bit PSINKA7 @ ((unsigned)&PSINKA*8)+7;
+"2231
+[v _PSINKAbits `VS200 ~T0 @X0 1 e@20 ]
+[; ;FT62FCCX.h: 2217: volatile union {
+[; ;FT62FCCX.h: 2218: struct {
+[; ;FT62FCCX.h: 2219: unsigned PSINKA0 : 1;
+[; ;FT62FCCX.h: 2220: unsigned PSINKA1 : 1;
+[; ;FT62FCCX.h: 2221: unsigned PSINKA2 : 1;
+[; ;FT62FCCX.h: 2222: unsigned PSINKA3 : 1;
+[; ;FT62FCCX.h: 2223: unsigned PSINKA4 : 1;
+[; ;FT62FCCX.h: 2224: unsigned PSINKA5 : 1;
+[; ;FT62FCCX.h: 2225: unsigned PSINKA6 : 1;
+[; ;FT62FCCX.h: 2226: unsigned PSINKA7 : 1;
+[; ;FT62FCCX.h: 2227: };
+[; ;FT62FCCX.h: 2228: struct {
+[; ;FT62FCCX.h: 2229: unsigned PSINKA : 8;
+[; ;FT62FCCX.h: 2230: };
+[; ;FT62FCCX.h: 2231: } PSINKAbits @ (0x0214-0X200);
+"2236
+[v _PSINKB `Vuc ~T0 @X0 1 e@21 ]
+[; ;FT62FCCX.h: 2236: volatile unsigned char PSINKB @ (0x0215-0X200);
+"2238
+[v _PSINKB0 `Vb ~T0 @X0 1 e@168 ]
+[; ;FT62FCCX.h: 2238: volatile bit PSINKB0 @ ((unsigned)&PSINKB*8)+0;
+"2239
+[v _PSINKB1 `Vb ~T0 @X0 1 e@169 ]
+[; ;FT62FCCX.h: 2239: volatile bit PSINKB1 @ ((unsigned)&PSINKB*8)+1;
+"2240
+[v _PSINKB2 `Vb ~T0 @X0 1 e@170 ]
+[; ;FT62FCCX.h: 2240: volatile bit PSINKB2 @ ((unsigned)&PSINKB*8)+2;
+"2241
+[v _PSINKB3 `Vb ~T0 @X0 1 e@171 ]
+[; ;FT62FCCX.h: 2241: volatile bit PSINKB3 @ ((unsigned)&PSINKB*8)+3;
+"2242
+[v _PSINKB4 `Vb ~T0 @X0 1 e@172 ]
+[; ;FT62FCCX.h: 2242: volatile bit PSINKB4 @ ((unsigned)&PSINKB*8)+4;
+"2243
+[v _PSINKB5 `Vb ~T0 @X0 1 e@173 ]
+[; ;FT62FCCX.h: 2243: volatile bit PSINKB5 @ ((unsigned)&PSINKB*8)+5;
+"2244
+[v _PSINKB6 `Vb ~T0 @X0 1 e@174 ]
+[; ;FT62FCCX.h: 2244: volatile bit PSINKB6 @ ((unsigned)&PSINKB*8)+6;
+"2245
+[v _PSINKB7 `Vb ~T0 @X0 1 e@175 ]
+[; ;FT62FCCX.h: 2245: volatile bit PSINKB7 @ ((unsigned)&PSINKB*8)+7;
+"2261
+[v _PSINKBbits `VS203 ~T0 @X0 1 e@21 ]
+[; ;FT62FCCX.h: 2247: volatile union {
+[; ;FT62FCCX.h: 2248: struct {
+[; ;FT62FCCX.h: 2249: unsigned PSINKB0 : 1;
+[; ;FT62FCCX.h: 2250: unsigned PSINKB1 : 1;
+[; ;FT62FCCX.h: 2251: unsigned PSINKB2 : 1;
+[; ;FT62FCCX.h: 2252: unsigned PSINKB3 : 1;
+[; ;FT62FCCX.h: 2253: unsigned PSINKB4 : 1;
+[; ;FT62FCCX.h: 2254: unsigned PSINKB5 : 1;
+[; ;FT62FCCX.h: 2255: unsigned PSINKB6 : 1;
+[; ;FT62FCCX.h: 2256: unsigned PSINKB7 : 1;
+[; ;FT62FCCX.h: 2257: };
+[; ;FT62FCCX.h: 2258: struct {
+[; ;FT62FCCX.h: 2259: unsigned PSINKB : 8;
+[; ;FT62FCCX.h: 2260: };
+[; ;FT62FCCX.h: 2261: } PSINKBbits @ (0x0215-0X200);
+"2265
+[v _PSINKC `Vuc ~T0 @X0 1 e@22 ]
+[; ;FT62FCCX.h: 2265: volatile unsigned char PSINKC @ (0x0216-0X200);
+"2267
+[v _PSINKC0 `Vb ~T0 @X0 1 e@176 ]
+[; ;FT62FCCX.h: 2267: volatile bit PSINKC0 @ ((unsigned)&PSINKC*8)+0;
+"2268
+[v _PSINKC1 `Vb ~T0 @X0 1 e@177 ]
+[; ;FT62FCCX.h: 2268: volatile bit PSINKC1 @ ((unsigned)&PSINKC*8)+1;
+"2269
+[v _PSINKC2 `Vb ~T0 @X0 1 e@178 ]
+[; ;FT62FCCX.h: 2269: volatile bit PSINKC2 @ ((unsigned)&PSINKC*8)+2;
+"2270
+[v _PSINKC3 `Vb ~T0 @X0 1 e@179 ]
+[; ;FT62FCCX.h: 2270: volatile bit PSINKC3 @ ((unsigned)&PSINKC*8)+3;
+"2271
+[v _PSINKC4 `Vb ~T0 @X0 1 e@180 ]
+[; ;FT62FCCX.h: 2271: volatile bit PSINKC4 @ ((unsigned)&PSINKC*8)+4;
+"2272
+[v _PSINKC5 `Vb ~T0 @X0 1 e@181 ]
+[; ;FT62FCCX.h: 2272: volatile bit PSINKC5 @ ((unsigned)&PSINKC*8)+5;
+"2273
+[v _PSINKC6 `Vb ~T0 @X0 1 e@182 ]
+[; ;FT62FCCX.h: 2273: volatile bit PSINKC6 @ ((unsigned)&PSINKC*8)+6;
+"2274
+[v _PSINKC7 `Vb ~T0 @X0 1 e@183 ]
+[; ;FT62FCCX.h: 2274: volatile bit PSINKC7 @ ((unsigned)&PSINKC*8)+7;
+"2290
+[v _PSINKCbits `VS206 ~T0 @X0 1 e@22 ]
+[; ;FT62FCCX.h: 2276: volatile union {
+[; ;FT62FCCX.h: 2277: struct {
+[; ;FT62FCCX.h: 2278: unsigned PSINKC0 : 1;
+[; ;FT62FCCX.h: 2279: unsigned PSINKC1 : 1;
+[; ;FT62FCCX.h: 2280: unsigned PSINKC2 : 1;
+[; ;FT62FCCX.h: 2281: unsigned PSINKC3 : 1;
+[; ;FT62FCCX.h: 2282: unsigned PSINKC4 : 1;
+[; ;FT62FCCX.h: 2283: unsigned PSINKC5 : 1;
+[; ;FT62FCCX.h: 2284: unsigned PSINKC6 : 1;
+[; ;FT62FCCX.h: 2285: unsigned PSINKC7 : 1;
+[; ;FT62FCCX.h: 2286: };
+[; ;FT62FCCX.h: 2287: struct {
+[; ;FT62FCCX.h: 2288: unsigned PSINKC : 8;
+[; ;FT62FCCX.h: 2289: };
+[; ;FT62FCCX.h: 2290: } PSINKCbits @ (0x0216-0X200);
+"2294
+[v _PSINKD `Vuc ~T0 @X0 1 e@23 ]
+[; ;FT62FCCX.h: 2294: volatile unsigned char PSINKD @ (0x0217-0X200);
+"2296
+[v _PSINKD0 `Vb ~T0 @X0 1 e@184 ]
+[; ;FT62FCCX.h: 2296: volatile bit PSINKD0 @ ((unsigned)&PSINKD*8)+0;
+"2297
+[v _PSINKD1 `Vb ~T0 @X0 1 e@185 ]
+[; ;FT62FCCX.h: 2297: volatile bit PSINKD1 @ ((unsigned)&PSINKD*8)+1;
+"2298
+[v _PSINKD2 `Vb ~T0 @X0 1 e@186 ]
+[; ;FT62FCCX.h: 2298: volatile bit PSINKD2 @ ((unsigned)&PSINKD*8)+2;
+"2299
+[v _PSINKD3 `Vb ~T0 @X0 1 e@187 ]
+[; ;FT62FCCX.h: 2299: volatile bit PSINKD3 @ ((unsigned)&PSINKD*8)+3;
+"2300
+[v _PSINKD4 `Vb ~T0 @X0 1 e@188 ]
+[; ;FT62FCCX.h: 2300: volatile bit PSINKD4 @ ((unsigned)&PSINKD*8)+4;
+"2301
+[v _PSINKD5 `Vb ~T0 @X0 1 e@189 ]
+[; ;FT62FCCX.h: 2301: volatile bit PSINKD5 @ ((unsigned)&PSINKD*8)+5;
+"2315
+[v _PSINKDbits `VS209 ~T0 @X0 1 e@23 ]
+[; ;FT62FCCX.h: 2303: volatile union {
+[; ;FT62FCCX.h: 2304: struct {
+[; ;FT62FCCX.h: 2305: unsigned PSINKD0 : 1;
+[; ;FT62FCCX.h: 2306: unsigned PSINKD1 : 1;
+[; ;FT62FCCX.h: 2307: unsigned PSINKD2 : 1;
+[; ;FT62FCCX.h: 2308: unsigned PSINKD3 : 1;
+[; ;FT62FCCX.h: 2309: unsigned PSINKD4 : 1;
+[; ;FT62FCCX.h: 2310: unsigned PSINKD5 : 1;
+[; ;FT62FCCX.h: 2311: };
+[; ;FT62FCCX.h: 2312: struct {
+[; ;FT62FCCX.h: 2313: unsigned PSINKD : 6;
+[; ;FT62FCCX.h: 2314: };
+[; ;FT62FCCX.h: 2315: } PSINKDbits @ (0x0217-0X200);
+"2319
+[v _SOSCPRL `Vuc ~T0 @X0 1 e@24 ]
+[; ;FT62FCCX.h: 2319: volatile unsigned char SOSCPRL @ (0x0218-0X200);
+"2323
+[v _SOSCPRH `Vuc ~T0 @X0 1 e@25 ]
+[; ;FT62FCCX.h: 2323: volatile unsigned char SOSCPRH @ (0x0219-0X200);
+"2327
+[v _LVDCON0 `Vuc ~T0 @X0 1 e@26 ]
+[; ;FT62FCCX.h: 2327: volatile unsigned char LVDCON0 @ (0x021A-0X200);
+"2329
+[v _LVDM0 `Vb ~T0 @X0 1 e@208 ]
+[; ;FT62FCCX.h: 2329: volatile bit LVDM0 @ ((unsigned)&LVDCON0*8)+0;
+"2330
+[v _LVDM1 `Vb ~T0 @X0 1 e@209 ]
+[; ;FT62FCCX.h: 2330: volatile bit LVDM1 @ ((unsigned)&LVDCON0*8)+1;
+"2331
+[v _LVDHYSEN `Vb ~T0 @X0 1 e@210 ]
+[; ;FT62FCCX.h: 2331: volatile bit LVDHYSEN @ ((unsigned)&LVDCON0*8)+2;
+"2332
+[v _LVDDEB `Vb ~T0 @X0 1 e@211 ]
+[; ;FT62FCCX.h: 2332: volatile bit LVDDEB @ ((unsigned)&LVDCON0*8)+3;
+"2333
+[v _LVDP `Vb ~T0 @X0 1 e@212 ]
+[; ;FT62FCCX.h: 2333: volatile bit LVDP @ ((unsigned)&LVDCON0*8)+4;
+"2334
+[v _LVDCKS0 `Vb ~T0 @X0 1 e@213 ]
+[; ;FT62FCCX.h: 2334: volatile bit LVDCKS0 @ ((unsigned)&LVDCON0*8)+5;
+"2335
+[v _LVDCKS1 `Vb ~T0 @X0 1 e@214 ]
+[; ;FT62FCCX.h: 2335: volatile bit LVDCKS1 @ ((unsigned)&LVDCON0*8)+6;
+"2336
+[v _SYSON `Vb ~T0 @X0 1 e@215 ]
+[; ;FT62FCCX.h: 2336: volatile bit SYSON @ ((unsigned)&LVDCON0*8)+7;
+"2354
+[v _LVDCON0bits `VS212 ~T0 @X0 1 e@26 ]
+[; ;FT62FCCX.h: 2338: volatile union {
+[; ;FT62FCCX.h: 2339: struct {
+[; ;FT62FCCX.h: 2340: unsigned LVDM0 : 1;
+[; ;FT62FCCX.h: 2341: unsigned LVDM1 : 1;
+[; ;FT62FCCX.h: 2342: unsigned LVDHYSEN : 1;
+[; ;FT62FCCX.h: 2343: unsigned LVDDEB : 1;
+[; ;FT62FCCX.h: 2344: unsigned LVDP : 1;
+[; ;FT62FCCX.h: 2345: unsigned LVDCKS0 : 1;
+[; ;FT62FCCX.h: 2346: unsigned LVDCKS1 : 1;
+[; ;FT62FCCX.h: 2347: unsigned SYSON : 1;
+[; ;FT62FCCX.h: 2348: };
+[; ;FT62FCCX.h: 2349: struct {
+[; ;FT62FCCX.h: 2350: unsigned LVDM : 2;
+[; ;FT62FCCX.h: 2351: unsigned : 3;
+[; ;FT62FCCX.h: 2352: unsigned LVDCKS : 2;
+[; ;FT62FCCX.h: 2353: };
+[; ;FT62FCCX.h: 2354: } LVDCON0bits @ (0x021A-0X200);
+"2358
+[v _SECCODE `Vuc ~T0 @X0 1 e@27 ]
+[; ;FT62FCCX.h: 2358: volatile unsigned char SECCODE @ (0x021B-0X200);
+"2362
+[v _LVDTRIM `Vuc ~T0 @X0 1 e@28 ]
+[; ;FT62FCCX.h: 2362: volatile unsigned char LVDTRIM @ (0x021C-0X200);
+"2364
+[v _LVRADJ0 `Vb ~T0 @X0 1 e@224 ]
+[; ;FT62FCCX.h: 2364: volatile bit LVRADJ0 @ ((unsigned)&LVDTRIM*8)+0;
+"2365
+[v _LVRADJ1 `Vb ~T0 @X0 1 e@225 ]
+[; ;FT62FCCX.h: 2365: volatile bit LVRADJ1 @ ((unsigned)&LVDTRIM*8)+1;
+"2366
+[v _LVRADJ2 `Vb ~T0 @X0 1 e@226 ]
+[; ;FT62FCCX.h: 2366: volatile bit LVRADJ2 @ ((unsigned)&LVDTRIM*8)+2;
+"2367
+[v _LVDADJ0 `Vb ~T0 @X0 1 e@227 ]
+[; ;FT62FCCX.h: 2367: volatile bit LVDADJ0 @ ((unsigned)&LVDTRIM*8)+3;
+"2368
+[v _LVDADJ1 `Vb ~T0 @X0 1 e@228 ]
+[; ;FT62FCCX.h: 2368: volatile bit LVDADJ1 @ ((unsigned)&LVDTRIM*8)+4;
+"2369
+[v _LVDADJ2 `Vb ~T0 @X0 1 e@229 ]
+[; ;FT62FCCX.h: 2369: volatile bit LVDADJ2 @ ((unsigned)&LVDTRIM*8)+5;
+"2370
+[v _LVDADJ3 `Vb ~T0 @X0 1 e@230 ]
+[; ;FT62FCCX.h: 2370: volatile bit LVDADJ3 @ ((unsigned)&LVDTRIM*8)+6;
+"2386
+[v _LVDTRIMbits `VS215 ~T0 @X0 1 e@28 ]
+[; ;FT62FCCX.h: 2372: volatile union {
+[; ;FT62FCCX.h: 2373: struct {
+[; ;FT62FCCX.h: 2374: unsigned LVRADJ0 : 1;
+[; ;FT62FCCX.h: 2375: unsigned LVRADJ1 : 1;
+[; ;FT62FCCX.h: 2376: unsigned LVRADJ2 : 1;
+[; ;FT62FCCX.h: 2377: unsigned LVDADJ0 : 1;
+[; ;FT62FCCX.h: 2378: unsigned LVDADJ1 : 1;
+[; ;FT62FCCX.h: 2379: unsigned LVDADJ2 : 1;
+[; ;FT62FCCX.h: 2380: unsigned LVDADJ3 : 1;
+[; ;FT62FCCX.h: 2381: };
+[; ;FT62FCCX.h: 2382: struct {
+[; ;FT62FCCX.h: 2383: unsigned LVRADJ : 3;
+[; ;FT62FCCX.h: 2384: unsigned LVDADJ : 4;
+[; ;FT62FCCX.h: 2385: };
+[; ;FT62FCCX.h: 2386: } LVDTRIMbits @ (0x021C-0X200);
+"2395
+[v _COMAF0 `Vuc ~T0 @X0 1 e@133 ]
+[; ;FT62FCCX.h: 2395: volatile unsigned char COMAF0 @ (0x0285-0X200);
+"2397
+[v _SCLPO0 `Vb ~T0 @X0 1 e@1064 ]
+[; ;FT62FCCX.h: 2397: volatile bit SCLPO0 @ ((unsigned)&COMAF0*8)+0;
+"2398
+[v _SCLPO1 `Vb ~T0 @X0 1 e@1065 ]
+[; ;FT62FCCX.h: 2398: volatile bit SCLPO1 @ ((unsigned)&COMAF0*8)+1;
+"2399
+[v _SDAPO0 `Vb ~T0 @X0 1 e@1066 ]
+[; ;FT62FCCX.h: 2399: volatile bit SDAPO0 @ ((unsigned)&COMAF0*8)+2;
+"2400
+[v _SDAPO1 `Vb ~T0 @X0 1 e@1067 ]
+[; ;FT62FCCX.h: 2400: volatile bit SDAPO1 @ ((unsigned)&COMAF0*8)+3;
+"2401
+[v _MISOPO `Vb ~T0 @X0 1 e@1068 ]
+[; ;FT62FCCX.h: 2401: volatile bit MISOPO @ ((unsigned)&COMAF0*8)+4;
+"2402
+[v _MOSIPO `Vb ~T0 @X0 1 e@1069 ]
+[; ;FT62FCCX.h: 2402: volatile bit MOSIPO @ ((unsigned)&COMAF0*8)+5;
+"2403
+[v _NSSPO `Vb ~T0 @X0 1 e@1070 ]
+[; ;FT62FCCX.h: 2403: volatile bit NSSPO @ ((unsigned)&COMAF0*8)+6;
+"2404
+[v _SCKPO `Vb ~T0 @X0 1 e@1071 ]
+[; ;FT62FCCX.h: 2404: volatile bit SCKPO @ ((unsigned)&COMAF0*8)+7;
+"2421
+[v _COMAF0bits `VS218 ~T0 @X0 1 e@133 ]
+[; ;FT62FCCX.h: 2406: volatile union {
+[; ;FT62FCCX.h: 2407: struct {
+[; ;FT62FCCX.h: 2408: unsigned SCLPO0 : 1;
+[; ;FT62FCCX.h: 2409: unsigned SCLPO1 : 1;
+[; ;FT62FCCX.h: 2410: unsigned SDAPO0 : 1;
+[; ;FT62FCCX.h: 2411: unsigned SDAPO1 : 1;
+[; ;FT62FCCX.h: 2412: unsigned MISOPO : 1;
+[; ;FT62FCCX.h: 2413: unsigned MOSIPO : 1;
+[; ;FT62FCCX.h: 2414: unsigned NSSPO : 1;
+[; ;FT62FCCX.h: 2415: unsigned SCKPO : 1;
+[; ;FT62FCCX.h: 2416: };
+[; ;FT62FCCX.h: 2417: struct {
+[; ;FT62FCCX.h: 2418: unsigned SCLPO : 2;
+[; ;FT62FCCX.h: 2419: unsigned SDAPO : 2;
+[; ;FT62FCCX.h: 2420: };
+[; ;FT62FCCX.h: 2421: } COMAF0bits @ (0x0285-0X200);
+"2425
+[v _COMAF1 `Vuc ~T0 @X0 1 e@134 ]
+[; ;FT62FCCX.h: 2425: volatile unsigned char COMAF1 @ (0x0286-0X200);
+"2427
+[v _RX0PO0 `Vb ~T0 @X0 1 e@1072 ]
+[; ;FT62FCCX.h: 2427: volatile bit RX0PO0 @ ((unsigned)&COMAF1*8)+0;
+"2428
+[v _RX0PO1 `Vb ~T0 @X0 1 e@1073 ]
+[; ;FT62FCCX.h: 2428: volatile bit RX0PO1 @ ((unsigned)&COMAF1*8)+1;
+"2429
+[v _RX0PO2 `Vb ~T0 @X0 1 e@1074 ]
+[; ;FT62FCCX.h: 2429: volatile bit RX0PO2 @ ((unsigned)&COMAF1*8)+2;
+"2430
+[v _TX0PO0 `Vb ~T0 @X0 1 e@1075 ]
+[; ;FT62FCCX.h: 2430: volatile bit TX0PO0 @ ((unsigned)&COMAF1*8)+3;
+"2431
+[v _TX0PO1 `Vb ~T0 @X0 1 e@1076 ]
+[; ;FT62FCCX.h: 2431: volatile bit TX0PO1 @ ((unsigned)&COMAF1*8)+4;
+"2432
+[v _TX0PO2 `Vb ~T0 @X0 1 e@1077 ]
+[; ;FT62FCCX.h: 2432: volatile bit TX0PO2 @ ((unsigned)&COMAF1*8)+5;
+"2433
+[v _INTPO0 `Vb ~T0 @X0 1 e@1078 ]
+[; ;FT62FCCX.h: 2433: volatile bit INTPO0 @ ((unsigned)&COMAF1*8)+6;
+"2434
+[v _INTPO1 `Vb ~T0 @X0 1 e@1079 ]
+[; ;FT62FCCX.h: 2434: volatile bit INTPO1 @ ((unsigned)&COMAF1*8)+7;
+"2452
+[v _COMAF1bits `VS221 ~T0 @X0 1 e@134 ]
+[; ;FT62FCCX.h: 2436: volatile union {
+[; ;FT62FCCX.h: 2437: struct {
+[; ;FT62FCCX.h: 2438: unsigned RX0PO0 : 1;
+[; ;FT62FCCX.h: 2439: unsigned RX0PO1 : 1;
+[; ;FT62FCCX.h: 2440: unsigned RX0PO2 : 1;
+[; ;FT62FCCX.h: 2441: unsigned TX0PO0 : 1;
+[; ;FT62FCCX.h: 2442: unsigned TX0PO1 : 1;
+[; ;FT62FCCX.h: 2443: unsigned TX0PO2 : 1;
+[; ;FT62FCCX.h: 2444: unsigned INTPO0 : 1;
+[; ;FT62FCCX.h: 2445: unsigned INTPO1 : 1;
+[; ;FT62FCCX.h: 2446: };
+[; ;FT62FCCX.h: 2447: struct {
+[; ;FT62FCCX.h: 2448: unsigned RX0PO : 3;
+[; ;FT62FCCX.h: 2449: unsigned TX0PO : 3;
+[; ;FT62FCCX.h: 2450: unsigned INTPO : 2;
+[; ;FT62FCCX.h: 2451: };
+[; ;FT62FCCX.h: 2452: } COMAF1bits @ (0x0286-0X200);
+"2456
+[v _COMAF2 `Vuc ~T0 @X0 1 e@135 ]
+[; ;FT62FCCX.h: 2456: volatile unsigned char COMAF2 @ (0x0287-0X200);
+"2458
+[v _RX1PO0 `Vb ~T0 @X0 1 e@1080 ]
+[; ;FT62FCCX.h: 2458: volatile bit RX1PO0 @ ((unsigned)&COMAF2*8)+0;
+"2459
+[v _RX1PO1 `Vb ~T0 @X0 1 e@1081 ]
+[; ;FT62FCCX.h: 2459: volatile bit RX1PO1 @ ((unsigned)&COMAF2*8)+1;
+"2460
+[v _INTFIXB `Vb ~T0 @X0 1 e@1082 ]
+[; ;FT62FCCX.h: 2460: volatile bit INTFIXB @ ((unsigned)&COMAF2*8)+2;
+"2461
+[v _TX1PO0 `Vb ~T0 @X0 1 e@1083 ]
+[; ;FT62FCCX.h: 2461: volatile bit TX1PO0 @ ((unsigned)&COMAF2*8)+3;
+"2462
+[v _TX1PO1 `Vb ~T0 @X0 1 e@1084 ]
+[; ;FT62FCCX.h: 2462: volatile bit TX1PO1 @ ((unsigned)&COMAF2*8)+4;
+"2463
+[v _UR0SW `Vb ~T0 @X0 1 e@1086 ]
+[; ;FT62FCCX.h: 2463: volatile bit UR0SW @ ((unsigned)&COMAF2*8)+6;
+"2464
+[v _UR1SW `Vb ~T0 @X0 1 e@1087 ]
+[; ;FT62FCCX.h: 2464: volatile bit UR1SW @ ((unsigned)&COMAF2*8)+7;
+"2482
+[v _COMAF2bits `VS224 ~T0 @X0 1 e@135 ]
+[; ;FT62FCCX.h: 2466: volatile union {
+[; ;FT62FCCX.h: 2467: struct {
+[; ;FT62FCCX.h: 2468: unsigned RX1PO0 : 1;
+[; ;FT62FCCX.h: 2469: unsigned RX1PO1 : 1;
+[; ;FT62FCCX.h: 2470: unsigned INTFIXB : 1;
+[; ;FT62FCCX.h: 2471: unsigned TX1PO0 : 1;
+[; ;FT62FCCX.h: 2472: unsigned TX1PO1 : 1;
+[; ;FT62FCCX.h: 2473: unsigned : 1;
+[; ;FT62FCCX.h: 2474: unsigned UR0SW : 1;
+[; ;FT62FCCX.h: 2475: unsigned UR1SW : 1;
+[; ;FT62FCCX.h: 2476: };
+[; ;FT62FCCX.h: 2477: struct {
+[; ;FT62FCCX.h: 2478: unsigned RX1PO : 2;
+[; ;FT62FCCX.h: 2479: unsigned : 1;
+[; ;FT62FCCX.h: 2480: unsigned TX1PO : 2;
+[; ;FT62FCCX.h: 2481: };
+[; ;FT62FCCX.h: 2482: } COMAF2bits @ (0x0287-0X200);
+"2486
+[v _ANSEL2 `Vuc ~T0 @X0 1 e@140 ]
+[; ;FT62FCCX.h: 2486: volatile unsigned char ANSEL2 @ (0x028C-0X200);
+"2490
+[v _ANSEL3 `Vuc ~T0 @X0 1 e@141 ]
+[; ;FT62FCCX.h: 2490: volatile unsigned char ANSEL3 @ (0x028D-0X200);
+"2495
+[v _LVDCON1 `Vuc ~T0 @X0 1 e@143 ]
+[; ;FT62FCCX.h: 2495: volatile unsigned char LVDCON1 @ (0x28F-0X200);
+"2497
+[v _LVDRS0 `Vb ~T0 @X0 1 e@1144 ]
+[; ;FT62FCCX.h: 2497: volatile bit LVDRS0 @ ((unsigned)&LVDCON1*8)+0;
+"2498
+[v _LVDRS1 `Vb ~T0 @X0 1 e@1145 ]
+[; ;FT62FCCX.h: 2498: volatile bit LVDRS1 @ ((unsigned)&LVDCON1*8)+1;
+"2499
+[v _LVDRS2 `Vb ~T0 @X0 1 e@1146 ]
+[; ;FT62FCCX.h: 2499: volatile bit LVDRS2 @ ((unsigned)&LVDCON1*8)+2;
+"2510
+[v _LVDCON1bits `VS227 ~T0 @X0 1 e@143 ]
+[; ;FT62FCCX.h: 2501: volatile union {
+[; ;FT62FCCX.h: 2502: struct {
+[; ;FT62FCCX.h: 2503: unsigned LVDRS0 : 1;
+[; ;FT62FCCX.h: 2504: unsigned LVDRS1 : 1;
+[; ;FT62FCCX.h: 2505: unsigned LVDRS2 : 1;
+[; ;FT62FCCX.h: 2506: };
+[; ;FT62FCCX.h: 2507: struct {
+[; ;FT62FCCX.h: 2508: unsigned LVDRS : 3;
+[; ;FT62FCCX.h: 2509: };
+[; ;FT62FCCX.h: 2510: } LVDCON1bits @ (0x028F-0X200);
+"2514
+[v _WPDA `Vuc ~T0 @X0 1 e@144 ]
+[; ;FT62FCCX.h: 2514: volatile unsigned char WPDA @ (0x0290-0X200);
+"2516
+[v _WPDA0 `Vb ~T0 @X0 1 e@1152 ]
+[; ;FT62FCCX.h: 2516: volatile bit WPDA0 @ ((unsigned)&WPDA*8)+0;
+"2517
+[v _WPDA1 `Vb ~T0 @X0 1 e@1153 ]
+[; ;FT62FCCX.h: 2517: volatile bit WPDA1 @ ((unsigned)&WPDA*8)+1;
+"2518
+[v _WPDA2 `Vb ~T0 @X0 1 e@1154 ]
+[; ;FT62FCCX.h: 2518: volatile bit WPDA2 @ ((unsigned)&WPDA*8)+2;
+"2519
+[v _WPDA3 `Vb ~T0 @X0 1 e@1155 ]
+[; ;FT62FCCX.h: 2519: volatile bit WPDA3 @ ((unsigned)&WPDA*8)+3;
+"2520
+[v _WPDA4 `Vb ~T0 @X0 1 e@1156 ]
+[; ;FT62FCCX.h: 2520: volatile bit WPDA4 @ ((unsigned)&WPDA*8)+4;
+"2521
+[v _WPDA5 `Vb ~T0 @X0 1 e@1157 ]
+[; ;FT62FCCX.h: 2521: volatile bit WPDA5 @ ((unsigned)&WPDA*8)+5;
+"2522
+[v _WPDA6 `Vb ~T0 @X0 1 e@1158 ]
+[; ;FT62FCCX.h: 2522: volatile bit WPDA6 @ ((unsigned)&WPDA*8)+6;
+"2523
+[v _WPDA7 `Vb ~T0 @X0 1 e@1159 ]
+[; ;FT62FCCX.h: 2523: volatile bit WPDA7 @ ((unsigned)&WPDA*8)+7;
+"2539
+[v _WPDAbits `VS230 ~T0 @X0 1 e@144 ]
+[; ;FT62FCCX.h: 2525: volatile union {
+[; ;FT62FCCX.h: 2526: struct {
+[; ;FT62FCCX.h: 2527: unsigned WPDA0 : 1;
+[; ;FT62FCCX.h: 2528: unsigned WPDA1 : 1;
+[; ;FT62FCCX.h: 2529: unsigned WPDA2 : 1;
+[; ;FT62FCCX.h: 2530: unsigned WPDA3 : 1;
+[; ;FT62FCCX.h: 2531: unsigned WPDA4 : 1;
+[; ;FT62FCCX.h: 2532: unsigned WPDA5 : 1;
+[; ;FT62FCCX.h: 2533: unsigned WPDA6 : 1;
+[; ;FT62FCCX.h: 2534: unsigned WPDA7 : 1;
+[; ;FT62FCCX.h: 2535: };
+[; ;FT62FCCX.h: 2536: struct {
+[; ;FT62FCCX.h: 2537: unsigned WPDA : 8;
+[; ;FT62FCCX.h: 2538: };
+[; ;FT62FCCX.h: 2539: } WPDAbits @ (0x0290-0X200);
+"2543
+[v _WPDB `Vuc ~T0 @X0 1 e@145 ]
+[; ;FT62FCCX.h: 2543: volatile unsigned char WPDB @ (0x0291-0X200);
+"2545
+[v _WPDB0 `Vb ~T0 @X0 1 e@1160 ]
+[; ;FT62FCCX.h: 2545: volatile bit WPDB0 @ ((unsigned)&WPDB*8)+0;
+"2546
+[v _WPDB1 `Vb ~T0 @X0 1 e@1161 ]
+[; ;FT62FCCX.h: 2546: volatile bit WPDB1 @ ((unsigned)&WPDB*8)+1;
+"2547
+[v _WPDB2 `Vb ~T0 @X0 1 e@1162 ]
+[; ;FT62FCCX.h: 2547: volatile bit WPDB2 @ ((unsigned)&WPDB*8)+2;
+"2548
+[v _WPDB3 `Vb ~T0 @X0 1 e@1163 ]
+[; ;FT62FCCX.h: 2548: volatile bit WPDB3 @ ((unsigned)&WPDB*8)+3;
+"2549
+[v _WPDB4 `Vb ~T0 @X0 1 e@1164 ]
+[; ;FT62FCCX.h: 2549: volatile bit WPDB4 @ ((unsigned)&WPDB*8)+4;
+"2550
+[v _WPDB5 `Vb ~T0 @X0 1 e@1165 ]
+[; ;FT62FCCX.h: 2550: volatile bit WPDB5 @ ((unsigned)&WPDB*8)+5;
+"2551
+[v _WPDB6 `Vb ~T0 @X0 1 e@1166 ]
+[; ;FT62FCCX.h: 2551: volatile bit WPDB6 @ ((unsigned)&WPDB*8)+6;
+"2552
+[v _WPDB7 `Vb ~T0 @X0 1 e@1167 ]
+[; ;FT62FCCX.h: 2552: volatile bit WPDB7 @ ((unsigned)&WPDB*8)+7;
+"2568
+[v _WPDBbits `VS233 ~T0 @X0 1 e@145 ]
+[; ;FT62FCCX.h: 2554: volatile union {
+[; ;FT62FCCX.h: 2555: struct {
+[; ;FT62FCCX.h: 2556: unsigned WPDB0 : 1;
+[; ;FT62FCCX.h: 2557: unsigned WPDB1 : 1;
+[; ;FT62FCCX.h: 2558: unsigned WPDB2 : 1;
+[; ;FT62FCCX.h: 2559: unsigned WPDB3 : 1;
+[; ;FT62FCCX.h: 2560: unsigned WPDB4 : 1;
+[; ;FT62FCCX.h: 2561: unsigned WPDB5 : 1;
+[; ;FT62FCCX.h: 2562: unsigned WPDB6 : 1;
+[; ;FT62FCCX.h: 2563: unsigned WPDB7 : 1;
+[; ;FT62FCCX.h: 2564: };
+[; ;FT62FCCX.h: 2565: struct {
+[; ;FT62FCCX.h: 2566: unsigned WPDB : 8;
+[; ;FT62FCCX.h: 2567: };
+[; ;FT62FCCX.h: 2568: } WPDBbits @ (0x0291-0X200);
+"2573
+[v _WPDC `Vuc ~T0 @X0 1 e@146 ]
+[; ;FT62FCCX.h: 2573: volatile unsigned char WPDC @ (0x0292-0X200);
+"2575
+[v _WPDC0 `Vb ~T0 @X0 1 e@1168 ]
+[; ;FT62FCCX.h: 2575: volatile bit WPDC0 @ ((unsigned)&WPDC*8)+0;
+"2576
+[v _WPDC1 `Vb ~T0 @X0 1 e@1169 ]
+[; ;FT62FCCX.h: 2576: volatile bit WPDC1 @ ((unsigned)&WPDC*8)+1;
+"2577
+[v _WPDC2 `Vb ~T0 @X0 1 e@1170 ]
+[; ;FT62FCCX.h: 2577: volatile bit WPDC2 @ ((unsigned)&WPDC*8)+2;
+"2578
+[v _WPDC3 `Vb ~T0 @X0 1 e@1171 ]
+[; ;FT62FCCX.h: 2578: volatile bit WPDC3 @ ((unsigned)&WPDC*8)+3;
+"2579
+[v _WPDC4 `Vb ~T0 @X0 1 e@1172 ]
+[; ;FT62FCCX.h: 2579: volatile bit WPDC4 @ ((unsigned)&WPDC*8)+4;
+"2580
+[v _WPDC5 `Vb ~T0 @X0 1 e@1173 ]
+[; ;FT62FCCX.h: 2580: volatile bit WPDC5 @ ((unsigned)&WPDC*8)+5;
+"2581
+[v _WPDC6 `Vb ~T0 @X0 1 e@1174 ]
+[; ;FT62FCCX.h: 2581: volatile bit WPDC6 @ ((unsigned)&WPDC*8)+6;
+"2582
+[v _WPDC7 `Vb ~T0 @X0 1 e@1175 ]
+[; ;FT62FCCX.h: 2582: volatile bit WPDC7 @ ((unsigned)&WPDC*8)+7;
+"2598
+[v _WPDCbits `VS236 ~T0 @X0 1 e@146 ]
+[; ;FT62FCCX.h: 2584: volatile union {
+[; ;FT62FCCX.h: 2585: struct {
+[; ;FT62FCCX.h: 2586: unsigned WPDC0 : 1;
+[; ;FT62FCCX.h: 2587: unsigned WPDC1 : 1;
+[; ;FT62FCCX.h: 2588: unsigned WPDC2 : 1;
+[; ;FT62FCCX.h: 2589: unsigned WPDC3 : 1;
+[; ;FT62FCCX.h: 2590: unsigned WPDC4 : 1;
+[; ;FT62FCCX.h: 2591: unsigned WPDC5 : 1;
+[; ;FT62FCCX.h: 2592: unsigned WPDC6 : 1;
+[; ;FT62FCCX.h: 2593: unsigned WPDC7 : 1;
+[; ;FT62FCCX.h: 2594: };
+[; ;FT62FCCX.h: 2595: struct {
+[; ;FT62FCCX.h: 2596: unsigned WPDC : 8;
+[; ;FT62FCCX.h: 2597: };
+[; ;FT62FCCX.h: 2598: } WPDCbits @ (0x0292-0X200);
+"2603
+[v _WPDD `Vuc ~T0 @X0 1 e@147 ]
+[; ;FT62FCCX.h: 2603: volatile unsigned char WPDD @ (0x0293-0X200);
+"2605
+[v _WPDD0 `Vb ~T0 @X0 1 e@1176 ]
+[; ;FT62FCCX.h: 2605: volatile bit WPDD0 @ ((unsigned)&WPDD*8)+0;
+"2606
+[v _WPDD1 `Vb ~T0 @X0 1 e@1177 ]
+[; ;FT62FCCX.h: 2606: volatile bit WPDD1 @ ((unsigned)&WPDD*8)+1;
+"2607
+[v _WPDD2 `Vb ~T0 @X0 1 e@1178 ]
+[; ;FT62FCCX.h: 2607: volatile bit WPDD2 @ ((unsigned)&WPDD*8)+2;
+"2608
+[v _WPDD3 `Vb ~T0 @X0 1 e@1179 ]
+[; ;FT62FCCX.h: 2608: volatile bit WPDD3 @ ((unsigned)&WPDD*8)+3;
+"2609
+[v _WPDD4 `Vb ~T0 @X0 1 e@1180 ]
+[; ;FT62FCCX.h: 2609: volatile bit WPDD4 @ ((unsigned)&WPDD*8)+4;
+"2610
+[v _WPDD5 `Vb ~T0 @X0 1 e@1181 ]
+[; ;FT62FCCX.h: 2610: volatile bit WPDD5 @ ((unsigned)&WPDD*8)+5;
+"2624
+[v _WPDDbits `VS239 ~T0 @X0 1 e@147 ]
+[; ;FT62FCCX.h: 2612: volatile union {
+[; ;FT62FCCX.h: 2613: struct {
+[; ;FT62FCCX.h: 2614: unsigned WPDD0 : 1;
+[; ;FT62FCCX.h: 2615: unsigned WPDD1 : 1;
+[; ;FT62FCCX.h: 2616: unsigned WPDD2 : 1;
+[; ;FT62FCCX.h: 2617: unsigned WPDD3 : 1;
+[; ;FT62FCCX.h: 2618: unsigned WPDD4 : 1;
+[; ;FT62FCCX.h: 2619: unsigned WPDD5 : 1;
+[; ;FT62FCCX.h: 2620: };
+[; ;FT62FCCX.h: 2621: struct {
+[; ;FT62FCCX.h: 2622: unsigned WPDD : 6;
+[; ;FT62FCCX.h: 2623: };
+[; ;FT62FCCX.h: 2624: } WPDDbits @ (0x0293-0X200);
+"2629
+[v _WPUA `Vuc ~T0 @X0 1 e@148 ]
+[; ;FT62FCCX.h: 2629: volatile unsigned char WPUA @ (0x0294-0X200);
+"2631
+[v _WPUA0 `Vb ~T0 @X0 1 e@1184 ]
+[; ;FT62FCCX.h: 2631: volatile bit WPUA0 @ ((unsigned)&WPUA*8)+0;
+"2632
+[v _WPUA1 `Vb ~T0 @X0 1 e@1185 ]
+[; ;FT62FCCX.h: 2632: volatile bit WPUA1 @ ((unsigned)&WPUA*8)+1;
+"2633
+[v _WPUA2 `Vb ~T0 @X0 1 e@1186 ]
+[; ;FT62FCCX.h: 2633: volatile bit WPUA2 @ ((unsigned)&WPUA*8)+2;
+"2634
+[v _WPUA3 `Vb ~T0 @X0 1 e@1187 ]
+[; ;FT62FCCX.h: 2634: volatile bit WPUA3 @ ((unsigned)&WPUA*8)+3;
+"2635
+[v _WPUA4 `Vb ~T0 @X0 1 e@1188 ]
+[; ;FT62FCCX.h: 2635: volatile bit WPUA4 @ ((unsigned)&WPUA*8)+4;
+"2636
+[v _WPUA5 `Vb ~T0 @X0 1 e@1189 ]
+[; ;FT62FCCX.h: 2636: volatile bit WPUA5 @ ((unsigned)&WPUA*8)+5;
+"2637
+[v _WPUA6 `Vb ~T0 @X0 1 e@1190 ]
+[; ;FT62FCCX.h: 2637: volatile bit WPUA6 @ ((unsigned)&WPUA*8)+6;
+"2638
+[v _WPUA7 `Vb ~T0 @X0 1 e@1191 ]
+[; ;FT62FCCX.h: 2638: volatile bit WPUA7 @ ((unsigned)&WPUA*8)+7;
+"2654
+[v _WPUAbits `VS242 ~T0 @X0 1 e@148 ]
+[; ;FT62FCCX.h: 2640: volatile union {
+[; ;FT62FCCX.h: 2641: struct {
+[; ;FT62FCCX.h: 2642: unsigned WPUA0 : 1;
+[; ;FT62FCCX.h: 2643: unsigned WPUA1 : 1;
+[; ;FT62FCCX.h: 2644: unsigned WPUA2 : 1;
+[; ;FT62FCCX.h: 2645: unsigned WPUA3 : 1;
+[; ;FT62FCCX.h: 2646: unsigned WPUA4 : 1;
+[; ;FT62FCCX.h: 2647: unsigned WPUA5 : 1;
+[; ;FT62FCCX.h: 2648: unsigned WPUA6 : 1;
+[; ;FT62FCCX.h: 2649: unsigned WPUA7 : 1;
+[; ;FT62FCCX.h: 2650: };
+[; ;FT62FCCX.h: 2651: struct {
+[; ;FT62FCCX.h: 2652: unsigned WPUA : 8;
+[; ;FT62FCCX.h: 2653: };
+[; ;FT62FCCX.h: 2654: } WPUAbits @ (0x0294-0X200);
+"2658
+[v _WPUB `Vuc ~T0 @X0 1 e@149 ]
+[; ;FT62FCCX.h: 2658: volatile unsigned char WPUB @ (0x0295-0X200);
+"2660
+[v _WPUB0 `Vb ~T0 @X0 1 e@1192 ]
+[; ;FT62FCCX.h: 2660: volatile bit WPUB0 @ ((unsigned)&WPUB*8)+0;
+"2661
+[v _WPUB1 `Vb ~T0 @X0 1 e@1193 ]
+[; ;FT62FCCX.h: 2661: volatile bit WPUB1 @ ((unsigned)&WPUB*8)+1;
+"2662
+[v _WPUB2 `Vb ~T0 @X0 1 e@1194 ]
+[; ;FT62FCCX.h: 2662: volatile bit WPUB2 @ ((unsigned)&WPUB*8)+2;
+"2663
+[v _WPUB3 `Vb ~T0 @X0 1 e@1195 ]
+[; ;FT62FCCX.h: 2663: volatile bit WPUB3 @ ((unsigned)&WPUB*8)+3;
+"2664
+[v _WPUB4 `Vb ~T0 @X0 1 e@1196 ]
+[; ;FT62FCCX.h: 2664: volatile bit WPUB4 @ ((unsigned)&WPUB*8)+4;
+"2665
+[v _WPUB5 `Vb ~T0 @X0 1 e@1197 ]
+[; ;FT62FCCX.h: 2665: volatile bit WPUB5 @ ((unsigned)&WPUB*8)+5;
+"2666
+[v _WPUB6 `Vb ~T0 @X0 1 e@1198 ]
+[; ;FT62FCCX.h: 2666: volatile bit WPUB6 @ ((unsigned)&WPUB*8)+6;
+"2667
+[v _WPUB7 `Vb ~T0 @X0 1 e@1199 ]
+[; ;FT62FCCX.h: 2667: volatile bit WPUB7 @ ((unsigned)&WPUB*8)+7;
+"2683
+[v _WPUBbits `VS245 ~T0 @X0 1 e@149 ]
+[; ;FT62FCCX.h: 2669: volatile union {
+[; ;FT62FCCX.h: 2670: struct {
+[; ;FT62FCCX.h: 2671: unsigned WPUB0 : 1;
+[; ;FT62FCCX.h: 2672: unsigned WPUB1 : 1;
+[; ;FT62FCCX.h: 2673: unsigned WPUB2 : 1;
+[; ;FT62FCCX.h: 2674: unsigned WPUB3 : 1;
+[; ;FT62FCCX.h: 2675: unsigned WPUB4 : 1;
+[; ;FT62FCCX.h: 2676: unsigned WPUB5 : 1;
+[; ;FT62FCCX.h: 2677: unsigned WPUB6 : 1;
+[; ;FT62FCCX.h: 2678: unsigned WPUB7 : 1;
+[; ;FT62FCCX.h: 2679: };
+[; ;FT62FCCX.h: 2680: struct {
+[; ;FT62FCCX.h: 2681: unsigned WPUB : 8;
+[; ;FT62FCCX.h: 2682: };
+[; ;FT62FCCX.h: 2683: } WPUBbits @ (0x0295-0X200);
+"2688
+[v _WPUC `Vuc ~T0 @X0 1 e@150 ]
+[; ;FT62FCCX.h: 2688: volatile unsigned char WPUC @ (0x0296-0X200);
+"2690
+[v _WPUC0 `Vb ~T0 @X0 1 e@1200 ]
+[; ;FT62FCCX.h: 2690: volatile bit WPUC0 @ ((unsigned)&WPUC*8)+0;
+"2691
+[v _WPUC1 `Vb ~T0 @X0 1 e@1201 ]
+[; ;FT62FCCX.h: 2691: volatile bit WPUC1 @ ((unsigned)&WPUC*8)+1;
+"2692
+[v _WPUC2 `Vb ~T0 @X0 1 e@1202 ]
+[; ;FT62FCCX.h: 2692: volatile bit WPUC2 @ ((unsigned)&WPUC*8)+2;
+"2693
+[v _WPUC3 `Vb ~T0 @X0 1 e@1203 ]
+[; ;FT62FCCX.h: 2693: volatile bit WPUC3 @ ((unsigned)&WPUC*8)+3;
+"2694
+[v _WPUC4 `Vb ~T0 @X0 1 e@1204 ]
+[; ;FT62FCCX.h: 2694: volatile bit WPUC4 @ ((unsigned)&WPUC*8)+4;
+"2695
+[v _WPUC5 `Vb ~T0 @X0 1 e@1205 ]
+[; ;FT62FCCX.h: 2695: volatile bit WPUC5 @ ((unsigned)&WPUC*8)+5;
+"2696
+[v _WPUC6 `Vb ~T0 @X0 1 e@1206 ]
+[; ;FT62FCCX.h: 2696: volatile bit WPUC6 @ ((unsigned)&WPUC*8)+6;
+"2697
+[v _WPUC7 `Vb ~T0 @X0 1 e@1207 ]
+[; ;FT62FCCX.h: 2697: volatile bit WPUC7 @ ((unsigned)&WPUC*8)+7;
+"2713
+[v _WPUCbits `VS248 ~T0 @X0 1 e@150 ]
+[; ;FT62FCCX.h: 2699: volatile union {
+[; ;FT62FCCX.h: 2700: struct {
+[; ;FT62FCCX.h: 2701: unsigned WPUC0 : 1;
+[; ;FT62FCCX.h: 2702: unsigned WPUC1 : 1;
+[; ;FT62FCCX.h: 2703: unsigned WPUC2 : 1;
+[; ;FT62FCCX.h: 2704: unsigned WPUC3 : 1;
+[; ;FT62FCCX.h: 2705: unsigned WPUC4 : 1;
+[; ;FT62FCCX.h: 2706: unsigned WPUC5 : 1;
+[; ;FT62FCCX.h: 2707: unsigned WPUC6 : 1;
+[; ;FT62FCCX.h: 2708: unsigned WPUC7 : 1;
+[; ;FT62FCCX.h: 2709: };
+[; ;FT62FCCX.h: 2710: struct {
+[; ;FT62FCCX.h: 2711: unsigned WPUC : 8;
+[; ;FT62FCCX.h: 2712: };
+[; ;FT62FCCX.h: 2713: } WPUCbits @ (0x0296-0X200);
+"2718
+[v _WPUD `Vuc ~T0 @X0 1 e@151 ]
+[; ;FT62FCCX.h: 2718: volatile unsigned char WPUD @ (0x0297-0X200);
+"2720
+[v _WPUD0 `Vb ~T0 @X0 1 e@1208 ]
+[; ;FT62FCCX.h: 2720: volatile bit WPUD0 @ ((unsigned)&WPUD*8)+0;
+"2721
+[v _WPUD1 `Vb ~T0 @X0 1 e@1209 ]
+[; ;FT62FCCX.h: 2721: volatile bit WPUD1 @ ((unsigned)&WPUD*8)+1;
+"2722
+[v _WPUD2 `Vb ~T0 @X0 1 e@1210 ]
+[; ;FT62FCCX.h: 2722: volatile bit WPUD2 @ ((unsigned)&WPUD*8)+2;
+"2723
+[v _WPUD3 `Vb ~T0 @X0 1 e@1211 ]
+[; ;FT62FCCX.h: 2723: volatile bit WPUD3 @ ((unsigned)&WPUD*8)+3;
+"2724
+[v _WPUD4 `Vb ~T0 @X0 1 e@1212 ]
+[; ;FT62FCCX.h: 2724: volatile bit WPUD4 @ ((unsigned)&WPUD*8)+4;
+"2725
+[v _WPUD5 `Vb ~T0 @X0 1 e@1213 ]
+[; ;FT62FCCX.h: 2725: volatile bit WPUD5 @ ((unsigned)&WPUD*8)+5;
+"2739
+[v _WPUDbits `VS251 ~T0 @X0 1 e@151 ]
+[; ;FT62FCCX.h: 2727: volatile union {
+[; ;FT62FCCX.h: 2728: struct {
+[; ;FT62FCCX.h: 2729: unsigned WPUD0 : 1;
+[; ;FT62FCCX.h: 2730: unsigned WPUD1 : 1;
+[; ;FT62FCCX.h: 2731: unsigned WPUD2 : 1;
+[; ;FT62FCCX.h: 2732: unsigned WPUD3 : 1;
+[; ;FT62FCCX.h: 2733: unsigned WPUD4 : 1;
+[; ;FT62FCCX.h: 2734: unsigned WPUD5 : 1;
+[; ;FT62FCCX.h: 2735: };
+[; ;FT62FCCX.h: 2736: struct {
+[; ;FT62FCCX.h: 2737: unsigned WPUD : 6;
+[; ;FT62FCCX.h: 2738: };
+[; ;FT62FCCX.h: 2739: } WPUDbits @ (0x0297-0X200);
+"2743
+[v _TMR3 `Vuc ~T0 @X0 1 e@152 ]
+[; ;FT62FCCX.h: 2743: volatile unsigned char TMR3 @ (0x298-0X200);
+"2746
+[v _PR3 `Vuc ~T0 @X0 1 e@153 ]
+[; ;FT62FCCX.h: 2746: volatile unsigned char PR3 @ (0x299-0X200);
+"2749
+[v _DAC1DAT `Vuc ~T0 @X0 1 e@154 ]
+[; ;FT62FCCX.h: 2749: volatile unsigned char DAC1DAT @ (0x029A-0X200);
+"2752
+[v _DAC2DAT `Vuc ~T0 @X0 1 e@155 ]
+[; ;FT62FCCX.h: 2752: volatile unsigned char DAC2DAT @ (0x029B-0X200);
+"2755
+[v _DACCON0 `Vuc ~T0 @X0 1 e@156 ]
+[; ;FT62FCCX.h: 2755: volatile unsigned char DACCON0 @ (0x029C-0X200);
+"2757
+[v _DACVREF0 `Vb ~T0 @X0 1 e@1248 ]
+[; ;FT62FCCX.h: 2757: volatile bit DACVREF0 @ ((unsigned)&DACCON0*8)+0;
+"2758
+[v _DACVREF1 `Vb ~T0 @X0 1 e@1249 ]
+[; ;FT62FCCX.h: 2758: volatile bit DACVREF1 @ ((unsigned)&DACCON0*8)+1;
+"2759
+[v _DACEN `Vb ~T0 @X0 1 e@1250 ]
+[; ;FT62FCCX.h: 2759: volatile bit DACEN @ ((unsigned)&DACCON0*8)+2;
+"2760
+[v _WNDEN `Vb ~T0 @X0 1 e@1251 ]
+[; ;FT62FCCX.h: 2760: volatile bit WNDEN @ ((unsigned)&DACCON0*8)+3;
+"2761
+[v _DEBPR0 `Vb ~T0 @X0 1 e@1253 ]
+[; ;FT62FCCX.h: 2761: volatile bit DEBPR0 @ ((unsigned)&DACCON0*8)+5;
+"2762
+[v _DEBPR1 `Vb ~T0 @X0 1 e@1254 ]
+[; ;FT62FCCX.h: 2762: volatile bit DEBPR1 @ ((unsigned)&DACCON0*8)+6;
+"2763
+[v _CMDEBS `Vb ~T0 @X0 1 e@1255 ]
+[; ;FT62FCCX.h: 2763: volatile bit CMDEBS @ ((unsigned)&DACCON0*8)+7;
+"2781
+[v _DACCON0bits `VS254 ~T0 @X0 1 e@156 ]
+[; ;FT62FCCX.h: 2765: volatile union {
+[; ;FT62FCCX.h: 2766: struct {
+[; ;FT62FCCX.h: 2767: unsigned DACVREF0 : 1;
+[; ;FT62FCCX.h: 2768: unsigned DACVREF1 : 1;
+[; ;FT62FCCX.h: 2769: unsigned DACEN : 1;
+[; ;FT62FCCX.h: 2770: unsigned WNDEN : 1;
+[; ;FT62FCCX.h: 2771: unsigned : 1;
+[; ;FT62FCCX.h: 2772: unsigned DEBPR0 : 1;
+[; ;FT62FCCX.h: 2773: unsigned DEBPR1 : 1;
+[; ;FT62FCCX.h: 2774: unsigned CMDEBS : 1;
+[; ;FT62FCCX.h: 2775: };
+[; ;FT62FCCX.h: 2776: struct {
+[; ;FT62FCCX.h: 2777: unsigned DACVREF : 2;
+[; ;FT62FCCX.h: 2778: unsigned : 3;
+[; ;FT62FCCX.h: 2779: unsigned DEBPR : 2;
+[; ;FT62FCCX.h: 2780: };
+[; ;FT62FCCX.h: 2781: } DACCON0bits @ (0x029C-0X200);
+"2786
+[v _CM0CON0 `Vuc ~T0 @X0 1 e@157 ]
+[; ;FT62FCCX.h: 2786: volatile unsigned char CM0CON0 @ (0x029D-0X200);
+"2788
+[v _CM0NSEL0 `Vb ~T0 @X0 1 e@1256 ]
+[; ;FT62FCCX.h: 2788: volatile bit CM0NSEL0 @ ((unsigned)&CM0CON0*8)+0;
+"2789
+[v _CM0NSEL1 `Vb ~T0 @X0 1 e@1257 ]
+[; ;FT62FCCX.h: 2789: volatile bit CM0NSEL1 @ ((unsigned)&CM0CON0*8)+1;
+"2790
+[v _CM0PSEL0 `Vb ~T0 @X0 1 e@1258 ]
+[; ;FT62FCCX.h: 2790: volatile bit CM0PSEL0 @ ((unsigned)&CM0CON0*8)+2;
+"2791
+[v _CM0PSEL1 `Vb ~T0 @X0 1 e@1259 ]
+[; ;FT62FCCX.h: 2791: volatile bit CM0PSEL1 @ ((unsigned)&CM0CON0*8)+3;
+"2792
+[v _C0OUT `Vb ~T0 @X0 1 e@1260 ]
+[; ;FT62FCCX.h: 2792: volatile bit C0OUT @ ((unsigned)&CM0CON0*8)+4;
+"2793
+[v _CM0OE `Vb ~T0 @X0 1 e@1261 ]
+[; ;FT62FCCX.h: 2793: volatile bit CM0OE @ ((unsigned)&CM0CON0*8)+5;
+"2794
+[v _CM0POL `Vb ~T0 @X0 1 e@1262 ]
+[; ;FT62FCCX.h: 2794: volatile bit CM0POL @ ((unsigned)&CM0CON0*8)+6;
+"2795
+[v _CM0EN `Vb ~T0 @X0 1 e@1263 ]
+[; ;FT62FCCX.h: 2795: volatile bit CM0EN @ ((unsigned)&CM0CON0*8)+7;
+"2812
+[v _CM0CON0bits `VS257 ~T0 @X0 1 e@157 ]
+[; ;FT62FCCX.h: 2797: volatile union {
+[; ;FT62FCCX.h: 2798: struct {
+[; ;FT62FCCX.h: 2799: unsigned CM0NSEL0 : 1;
+[; ;FT62FCCX.h: 2800: unsigned CM0NSEL1 : 1;
+[; ;FT62FCCX.h: 2801: unsigned CM0PSEL0 : 1;
+[; ;FT62FCCX.h: 2802: unsigned CM0PSEL1 : 1;
+[; ;FT62FCCX.h: 2803: unsigned C0OUT : 1;
+[; ;FT62FCCX.h: 2804: unsigned CM0OE : 1;
+[; ;FT62FCCX.h: 2805: unsigned CM0POL : 1;
+[; ;FT62FCCX.h: 2806: unsigned CM0EN : 1;
+[; ;FT62FCCX.h: 2807: };
+[; ;FT62FCCX.h: 2808: struct {
+[; ;FT62FCCX.h: 2809: unsigned CM0NSEL : 2;
+[; ;FT62FCCX.h: 2810: unsigned CM0PSEL : 2;
+[; ;FT62FCCX.h: 2811: };
+[; ;FT62FCCX.h: 2812: } CM0CON0bits @ (0x029D-0X200);
+"2816
+[v _CM1CON0 `Vuc ~T0 @X0 1 e@158 ]
+[; ;FT62FCCX.h: 2816: volatile unsigned char CM1CON0 @ (0x029E-0X200);
+"2818
+[v _CM1NSEL0 `Vb ~T0 @X0 1 e@1264 ]
+[; ;FT62FCCX.h: 2818: volatile bit CM1NSEL0 @ ((unsigned)&CM1CON0*8)+0;
+"2819
+[v _CM1NSEL1 `Vb ~T0 @X0 1 e@1265 ]
+[; ;FT62FCCX.h: 2819: volatile bit CM1NSEL1 @ ((unsigned)&CM1CON0*8)+1;
+"2820
+[v _CM1PSEL0 `Vb ~T0 @X0 1 e@1266 ]
+[; ;FT62FCCX.h: 2820: volatile bit CM1PSEL0 @ ((unsigned)&CM1CON0*8)+2;
+"2821
+[v _CM1PSEL1 `Vb ~T0 @X0 1 e@1267 ]
+[; ;FT62FCCX.h: 2821: volatile bit CM1PSEL1 @ ((unsigned)&CM1CON0*8)+3;
+"2822
+[v _C1OUT `Vb ~T0 @X0 1 e@1268 ]
+[; ;FT62FCCX.h: 2822: volatile bit C1OUT @ ((unsigned)&CM1CON0*8)+4;
+"2823
+[v _CM1OE `Vb ~T0 @X0 1 e@1269 ]
+[; ;FT62FCCX.h: 2823: volatile bit CM1OE @ ((unsigned)&CM1CON0*8)+5;
+"2824
+[v _CM1POL `Vb ~T0 @X0 1 e@1270 ]
+[; ;FT62FCCX.h: 2824: volatile bit CM1POL @ ((unsigned)&CM1CON0*8)+6;
+"2825
+[v _CM1EN `Vb ~T0 @X0 1 e@1271 ]
+[; ;FT62FCCX.h: 2825: volatile bit CM1EN @ ((unsigned)&CM1CON0*8)+7;
+"2842
+[v _CM1CON0bits `VS260 ~T0 @X0 1 e@158 ]
+[; ;FT62FCCX.h: 2827: volatile union {
+[; ;FT62FCCX.h: 2828: struct {
+[; ;FT62FCCX.h: 2829: unsigned CM1NSEL0 : 1;
+[; ;FT62FCCX.h: 2830: unsigned CM1NSEL1 : 1;
+[; ;FT62FCCX.h: 2831: unsigned CM1PSEL0 : 1;
+[; ;FT62FCCX.h: 2832: unsigned CM1PSEL1 : 1;
+[; ;FT62FCCX.h: 2833: unsigned C1OUT : 1;
+[; ;FT62FCCX.h: 2834: unsigned CM1OE : 1;
+[; ;FT62FCCX.h: 2835: unsigned CM1POL : 1;
+[; ;FT62FCCX.h: 2836: unsigned CM1EN : 1;
+[; ;FT62FCCX.h: 2837: };
+[; ;FT62FCCX.h: 2838: struct {
+[; ;FT62FCCX.h: 2839: unsigned CM1NSEL : 2;
+[; ;FT62FCCX.h: 2840: unsigned CM1PSEL : 2;
+[; ;FT62FCCX.h: 2841: };
+[; ;FT62FCCX.h: 2842: } CM1CON0bits @ (0x029E-0X200);
+"2851
+[v _FOSCCALH `Vuc ~T0 @X0 1 e@265 ]
+[; ;FT62FCCX.h: 2851: volatile unsigned char FOSCCALH @ (0x0309-0X200);
+"2853
+[v _FOSCCALL8 `Vb ~T0 @X0 1 e@2120 ]
+[; ;FT62FCCX.h: 2853: volatile bit FOSCCALL8 @ ((unsigned)&FOSCCALH*8)+0;
+"2854
+[v _FOSCCALl9 `Vb ~T0 @X0 1 e@2121 ]
+[; ;FT62FCCX.h: 2854: volatile bit FOSCCALl9 @ ((unsigned)&FOSCCALH*8)+1;
+"2856
+[v _FOSCCAL8 `Vb ~T0 @X0 1 e@2120 ]
+[; ;FT62FCCX.h: 2856: volatile bit FOSCCAL8 @ ((unsigned)&FOSCCALH*8)+0;
+"2857
+[v _FOSCCAL9 `Vb ~T0 @X0 1 e@2121 ]
+[; ;FT62FCCX.h: 2857: volatile bit FOSCCAL9 @ ((unsigned)&FOSCCALH*8)+1;
+"2858
+[v _FOSCCAL10 `Vb ~T0 @X0 1 e@2122 ]
+[; ;FT62FCCX.h: 2858: volatile bit FOSCCAL10 @ ((unsigned)&FOSCCALH*8)+2;
+"2859
+[v _FOSCCAL11 `Vb ~T0 @X0 1 e@2123 ]
+[; ;FT62FCCX.h: 2859: volatile bit FOSCCAL11 @ ((unsigned)&FOSCCALH*8)+3;
+"2860
+[v _FOSCCAL12 `Vb ~T0 @X0 1 e@2124 ]
+[; ;FT62FCCX.h: 2860: volatile bit FOSCCAL12 @ ((unsigned)&FOSCCALH*8)+4;
+"2867
+[v _FOSCCALHbits `VS263 ~T0 @X0 1 e@265 ]
+[; ;FT62FCCX.h: 2862: volatile union {
+[; ;FT62FCCX.h: 2863: struct {
+[; ;FT62FCCX.h: 2864: unsigned FOSCCALL8 : 1;
+[; ;FT62FCCX.h: 2865: unsigned FOSCCALL9 : 1;
+[; ;FT62FCCX.h: 2866: };
+[; ;FT62FCCX.h: 2867: } FOSCCALHbits @ (0x0309-0X200);
+"15 pwm.c
+[v _PWM3_BuzzerMode_Init `(v ~T0 @X0 1 ef ]
+"16
+{
+[; ;pwm.c: 15: void PWM3_BuzzerMode_Init(void)
+[; ;pwm.c: 16: {
+[e :U _PWM3_BuzzerMode_Init ]
+[f ]
+[; ;pwm.c: 17: TRISA &= ~(1 << 6);
+"17
+[e =& _TRISA -> ~ << -> 1 `i -> 6 `i `uc ]
+[; ;pwm.c: 18: ANSEL1 &= ~(1 << 6);
+"18
+[e =& _ANSEL1 -> ~ << -> 1 `i -> 6 `i `uc ]
+[; ;pwm.c: 21: T2CON1 |= (1 << 3);
+"21
+[e =| _T2CON1 -> << -> 1 `i -> 3 `i `uc ]
+[; ;pwm.c: 22: T2CON1 &= ~0x07;
+"22
+[e =& _T2CON1 -> ~ -> 7 `i `uc ]
+[; ;pwm.c: 23: T2CON0 &= ~0x03;
+"23
+[e =& _T2CON0 -> ~ -> 3 `i `uc ]
+[; ;pwm.c: 24: T2CON0 |= (1 << 0);
+"24
+[e =| _T2CON0 -> << -> 1 `i -> 0 `i `uc ]
+[; ;pwm.c: 25: T2CON0 |= (1 << 2);
+"25
+[e =| _T2CON0 -> << -> 1 `i -> 2 `i `uc ]
+[; ;pwm.c: 29: }
+"29
+[e :UE 265 ]
+}
+"31
+[v _PWM3_BuzzerMode_SetFreq `(v ~T0 @X0 1 ef1`ui ]
+"32
+{
+[; ;pwm.c: 31: void PWM3_BuzzerMode_SetFreq(uint16_t pr2)
+[; ;pwm.c: 32: {
+[e :U _PWM3_BuzzerMode_SetFreq ]
+"31
+[v _pr2 `ui ~T0 @X0 1 r1 ]
+"32
+[f ]
+[; ;pwm.c: 33: PR2H = (pr2 >> 8) & 0xFF;
+"33
+[e = _PR2H -> & >> _pr2 -> 8 `i -> -> 255 `i `ui `uc ]
+[; ;pwm.c: 34: PR2L = pr2 & 0xFF;
+"34
+[e = _PR2L -> & _pr2 -> -> 255 `i `ui `uc ]
+[; ;pwm.c: 35: }
+"35
+[e :UE 266 ]
+}
+"36
+[v _PWM3_SetFreq_3100Hz `(v ~T0 @X0 1 ef ]
+{
+[; ;pwm.c: 36: void PWM3_SetFreq_3100Hz(void) { PWM3_BuzzerMode_SetFreq(634); }
+[e :U _PWM3_SetFreq_3100Hz ]
+[f ]
+[e ( _PWM3_BuzzerMode_SetFreq (1 -> -> 634 `i `ui ]
+[e :UE 267 ]
+}
+"37
+[v _PWM3_SetFreq_2400Hz `(v ~T0 @X0 1 ef ]
+{
+[; ;pwm.c: 37: void PWM3_SetFreq_2400Hz(void) { PWM3_BuzzerMode_SetFreq(832); }
+[e :U _PWM3_SetFreq_2400Hz ]
+[f ]
+[e ( _PWM3_BuzzerMode_SetFreq (1 -> -> 832 `i `ui ]
+[e :UE 268 ]
+}
+"38
+[v _PWM3_SetFreq_1900Hz `(v ~T0 @X0 1 ef ]
+{
+[; ;pwm.c: 38: void PWM3_SetFreq_1900Hz(void) { PWM3_BuzzerMode_SetFreq(1051); }
+[e :U _PWM3_SetFreq_1900Hz ]
+[f ]
+[e ( _PWM3_BuzzerMode_SetFreq (1 -> -> 1051 `i `ui ]
+[e :UE 269 ]
+}
+"39
+[v _PWM3_SetFreq_1600Hz `(v ~T0 @X0 1 ef ]
+{
+[; ;pwm.c: 39: void PWM3_SetFreq_1600Hz(void) { PWM3_BuzzerMode_SetFreq(1249); }
+[e :U _PWM3_SetFreq_1600Hz ]
+[f ]
+[e ( _PWM3_BuzzerMode_SetFreq (1 -> -> 1249 `i `ui ]
+[e :UE 270 ]
+}
+"40
+[v _PWM3_SetFreq_38100Hz `(v ~T0 @X0 1 ef ]
+{
+[; ;pwm.c: 40: void PWM3_SetFreq_38100Hz(void) { PWM3_BuzzerMode_SetFreq(25); }
+[e :U _PWM3_SetFreq_38100Hz ]
+[f ]
+[e ( _PWM3_BuzzerMode_SetFreq (1 -> -> 25 `i `ui ]
+[e :UE 271 ]
+}
